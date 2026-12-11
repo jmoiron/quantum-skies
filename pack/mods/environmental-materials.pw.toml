@@ -1,13 +1,13 @@
 name = "Environmental Materials"
-filename = "enviromats-forge-1.20.1-2.1.5.0.jar"
+filename = "enviromats-neoforge-1.20.1-2.2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c7f705d3c999cdcede1d28bc3bf5aae73628715e"
+hash = "ab3760f632eb477f565048cf92400c738d8cf534"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7004452
+file-id = 9514279
 project-id = 278825

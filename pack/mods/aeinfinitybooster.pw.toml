@@ -1,13 +1,13 @@
 name = "AEInfinityBooster"
-filename = "AEInfinityBooster-1.20.1-1.0.0+51.jar"
+filename = "aeinfinitybooster-forge-2.1.2-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "75a5e5d6b656034f0e33f627899c58de5b7c6e12"
+hash = "450f27d4892f9e0b82df135be728acfa437812ba"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6482257
+file-id = 9483350
 project-id = 559313

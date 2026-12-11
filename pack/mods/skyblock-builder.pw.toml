@@ -1,13 +1,13 @@
 name = "Skyblock Builder"
-filename = "SkyblockBuilder-1.20.1-5.1.33.jar"
+filename = "SkyblockBuilder-1.20.1-5.1.34.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "620ae88776fdd3b43ca7cbaacdda0a3b6f2e7d8c"
+hash = "af63f554be028f2b3bdab3c40470c16823205851"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8209496
+file-id = 9908465
 project-id = 446691

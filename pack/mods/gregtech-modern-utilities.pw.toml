@@ -1,13 +1,13 @@
 name = "GregTech Modern Utilities"
-filename = "gtmutils-2.10.1.jar"
+filename = "gtmutils-2.10.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ebe84671afefd206081908638f24db0e566af6a3"
+hash = "859349b3259d8b121e9017ae13b664bd39ce7925"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8564192
+file-id = 9661078
 project-id = 1235020

@@ -1,13 +1,13 @@
 name = "GT--"
-filename = "gtnn-1.20.1-1.3.9.jar"
+filename = "gtnn-1.20.1-1.3.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b5b894da1c302c9c361ad4fd729438e16ea61e00"
+hash = "d8a37bf7abcca2c3665510318e94b03e28e9f4f4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8312911
+file-id = 8830195
 project-id = 985872
