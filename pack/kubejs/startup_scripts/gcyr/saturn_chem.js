@@ -14,7 +14,6 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         return event.create(name).gas().color(color);
     }
 
-    // ─────────────────────────────────────────────────────────────────────────
     // Saturn — gas collector products
     //
     // Saturn's atmosphere is ~96% H2 / ~3% He with trace CH4, NH3, H2S.
@@ -25,7 +24,6 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
     // atmospheric gas collection — no drilling required.
     //
     // Dimension ID: TODO — confirm gcyr dimension ID for Saturn once registered.
-    // ─────────────────────────────────────────────────────────────────────────
 
     gas("saturnian_atmospheric_mix", 0xD4C060);
     fluid("liquid_saturnian_atmospheric_mix", 0xC8B050);
@@ -161,6 +159,7 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
     // Nichrome-tier EBF coils. The "ingot" represents a cast glass blank ready
     // for fiber drawing.
     event.create("chalcogenide_glass")
+        .dust()
         .ingot()
         .color(0x7B2A18)
         .secondaryColor(0x3A1008)
@@ -168,9 +167,14 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         .formula("As₂Se₃(GeTe)ₓ")
         .flags(
             GTMaterialFlags.GENERATE_FINE_WIRE,
+            GTMaterialFlags.GENERATE_LENS,
+            GTMaterialFlags.GENERATE_PLATE,
+            GTMaterialFlags.NO_WORKING,
             GTMaterialFlags.NO_SMELTING,
-            GTMaterialFlags.DISABLE_DECOMPOSITION
+            GTMaterialFlags.DISABLE_DECOMPOSITION,
+            GTMaterialFlags.EXCLUDE_BLOCK_CRAFTING_RECIPES
         )
-        .blastTemp(900, "low", GTValues.VA[GTValues.HV], 20 * 60);
+        // blast temps 5000K+ automatically trigger helium cooling recipes
+        .blastTemp(5000, "low", GTValues.VA[GTValues.LuV], 20 * 60);
 
 });

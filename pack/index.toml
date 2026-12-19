@@ -350,7 +350,7 @@ hash = "c3cca3adb01f742e77fddc780f7adfeeb1c1849b1e16c1bcc9c877b7c3716bff"
 
 [[files]]
 file = "config/skyblockbuilder/inventory.json5"
-hash = "d465f8cbbd7f7db5abab87d998e3c026c5717cf359d5c575f8f5b1e2be5ec668"
+hash = "f85faf7047f7fd6a72ba534d239fa5ef17859cb33e64c618141ebdfba958fef9"
 
 [[files]]
 file = "config/skyblockbuilder/permissions.json5"
@@ -514,7 +514,11 @@ hash = "28025753c5bd7ff0396973671453f29a09915d619f48726217e9f388eac13cba"
 
 [[files]]
 file = "kubejs/assets/gtceu/lang/en_us.json"
-hash = "01e7bd7bd4eab37ce45d46074c1706d07e56ccb203265f09d1af860601c8a28a"
+hash = "6590ac7da653926e65c2a2a2f698c4f0da041bd4db40b4e988b7a18c5f1dbbd0"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/hot_chalcogenide_glass_plate.json"
+hash = "46d86b67f220945a1d7741ad717f4a73051e4f974c56eb7229756139f73e78c4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/callisto_compact_regolith.png"
@@ -675,6 +679,10 @@ hash = "2658a265586b8ae37a1f4ac10e9074fe96d60fdd7340e3f940080eebd47ae76d"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/aluminium_mesh.png"
 hash = "3aa231929fd56b2d6f6b98f2f931da53c408f967cba82af5f0d979da11f9f615"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/hot_plate_overlay.png"
+hash = "9cc491ae2021382f7bd6f1706c78fd909f095b2dbfd2df2f643ac1e576e19384"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/jovian_icy_moon_adapter.png"
@@ -1126,7 +1134,7 @@ hash = "4c94cc9742bc8fd2bb9b0d9db460c89a65066e9e9b906f6d599bf915dac29967"
 
 [[files]]
 file = "kubejs/server_scripts/enviromats.js"
-hash = "68c830632eb7367fa84c7c3497ac5d8034a541018fd586349ee680f155828029"
+hash = "a648a6adae8d39e874f53561995babd227d7462be1d04611ecfc36b457b4e63e"
 
 [[files]]
 file = "kubejs/server_scripts/ex_nihilo/croptopia.js"
@@ -1150,7 +1158,7 @@ hash = "e408f5a947b0c3fbd80a6edb42f12b801946fdf9531409c9f91e7e4c226dabc7"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/jovian_chem.js"
-hash = "bbea46b78ce4daeec30cb7c0d4d04697531f4c690c6c62a4daf99545c0d0b32e"
+hash = "a9c1274996492ab37b4bfdcca4f78c89549cf055c71b005698763b7abd4f2334"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/lunar_chem.js"
@@ -1162,7 +1170,7 @@ hash = "8c482ee4cbeb32fedd1d75c4c54fe6e45481c02161a9c07d8ff575bc462b2726"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/saturn_chem.js"
-hash = "03aa78cce637f6767bf3a1dd71593476410a8e48858473b3d5f8d77db26a651e"
+hash = "4c25c9d18586345acc1cffcf8570148ec24dc035154eb4b2a5e472731ecec718"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/saturn_progression.js"
@@ -1305,6 +1313,10 @@ file = "kubejs/server_scripts/simplification.js"
 hash = "2dfed45c244145c9af7c8867368aea34e481d8b3e23360ae1893c2329d08fb27"
 
 [[files]]
+file = "kubejs/server_scripts/starting_inventory.js"
+hash = "e14096f699780f3b94eabad7a7940a6410ad43a9418723bf1ecb00c17bda54cb"
+
+[[files]]
 file = "kubejs/server_scripts/tags/ae2.js"
 hash = "500ff54ac5b987caaad2240c2731cda2d2200c13200571e3d60c4987a0a3edb2"
 
@@ -1334,7 +1346,7 @@ hash = "3de3ddac8a1dc3996e28da832402c2fe167d06cd8fc710e728977399519db3da"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/items.js"
-hash = "12c013c9e3f6474bced7ce08344d347609ab8a0bee958b4b94a6d56f9a83212f"
+hash = "28a14c3f95085183e81b112d77e8d75c4281e76d63d1c36c0b0201a10a733ed4"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/lunar_chem.js"
@@ -1342,11 +1354,11 @@ hash = "170dc1f8aec4f6d334ddd0557f03c093813b65fd920c8e50dbff19546fd939ef"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/materials.js"
-hash = "e07b12041d96f9c9fe0b5bcfa01f9bd739f1d3f4f06b4936b4dadc100f40fb46"
+hash = "761e00cc89ba3ada51c18966ff35e41822eb8c8efb8caa8d1afcb74ea5b23f58"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/saturn_chem.js"
-hash = "34344739a221369ff60d28bf4182e313e96f73d480bdda09493034121be71209"
+hash = "419dc3de685f2f45facd9a980e137c075506cb770163ceb1d430a2f6b5b4817c"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/titan.js"

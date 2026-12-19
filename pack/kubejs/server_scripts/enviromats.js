@@ -44,17 +44,17 @@ ServerEvents.recipes(event => {
         );
 
         // create a chem bath recipe for dying alabaster
-        greg.chemical_bath(`${color}_alabaster`)
+        greg.chemical_bath(`alabaster_${color}`)
             .itemInputs("#enviromats:alabaster")
             .inputFluids(`gtceu:${color}_dye 18`)
-            .itemOutputs(`enviromats:${color}_alabaster`)
+            .itemOutputs(`enviromats:alabaster_${color}`)
             .EUt(7)
             .duration(10);
 
     });
 
     // missing magenta alabaster recipe
-    event.shaped("enviromats:magenta_alabaster",
+    event.shaped("enviromats:alabaster_magenta",
         ["AAA", "AMA", "AAA"],
         {
             A: "#enviromats:alabaster",

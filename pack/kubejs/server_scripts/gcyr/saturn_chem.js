@@ -1,6 +1,24 @@
 ServerEvents.recipes(event => {
     const greg = event.recipes.gtceu;
     const extras = event.recipes.gcyrextras;
+
+    // GTCEu generates the hot-ingot freezer recipe from the material blast
+    // property. Replace it so the entire chalcogenide cooling path consumes
+    // liquid helium, including the custom hot-plate intermediate below.
+    event.remove({id: "gtceu:vacuum_freezer/cool_hot_chalcogenide_glass_ingot"});
+    // Chalcogenide glass is a process material, not a storage/building block.
+    // GTCEu still registers a block for ingot materials, so remove both its
+    // compression recipes and any generated block-to-plate cutting recipe.
+    event.remove({output: "gtceu:chalcogenide_glass_block"});
+    event.remove({input: "gtceu:chalcogenide_glass_block"});
+
+    greg.vacuum_freezer("cool_hot_chalcogenide_glass_ingot")
+        .itemInputs("gtceu:hot_chalcogenide_glass_ingot")
+        .inputFluids("gtceu:liquid_helium 500")
+        .itemOutputs("gtceu:chalcogenide_glass_ingot")
+        .outputFluids("gtceu:helium 250")
+        .EUt(GTValues.VA[GTValues.IV])
+        .duration(20 * 8);
     const SATURN_ORBIT = "gcyr:saturn_orbit";
 
     // ─────────────────────────────────────────────────────────────────────────
@@ -208,7 +226,6 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.LuV])
         .duration(480);
 
-    // ─────────────────────────────────────────────────────────────────────────
     // Chalcogenide glass — optical fiber core from Titan laser mining
     //
     // The laser miner operates on Titan's icy-silicate surface, drilling through
@@ -217,13 +234,13 @@ ServerEvents.recipes(event => {
     // and tellurium — all three chalcogen-containing elements present in a single ore.
     //
     // TODO: titanean_selenide needs worldgen data (ore vein) for Titan's surface.
-    // ─────────────────────────────────────────────────────────────────────────
 
     // Ore → dust (standard laser miner output processing)
     greg.macerator("titanean_selenide_ore_to_dust")
         .itemInputs("gtceu:titanean_selenide_ore")
         .itemOutputs("2x gtceu:titanean_selenide_dust")
         .chancedOutput("gtceu:titanean_selenide_dust", 5000, 500)
+        .chancedOutput("gtceu:germanium_additive_dust", 1000, 500)
         .EUt(GTValues.VA[GTValues.IV])
         .duration(200);
 
@@ -232,9 +249,6 @@ ServerEvents.recipes(event => {
     // shifts the glass-forming window and extends IR transparency further into the
     // mid-IR. The ratio is intentionally simple for gameplay.
     //
-    // TODO: germanium source — currently using gtceu:germanium_additive_dust as a
-    // placeholder. Either extend GTMaterials.Germanium with GENERATE_DUST or source
-    // germanium from an existing ZPM-tier process (galena byproduct, etc.).
     greg.mixer("chalcogenide_glass_mix")
         .itemInputs("4x gtceu:titanean_selenide_dust")
         .itemInputs("gtceu:germanium_additive_dust")
@@ -242,10 +256,50 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.IV])
         .duration(200);
 
-    // Fuse the powder blend into a glass blank in the EBF.
-    // 900K coil requirement (Nichrome is sufficient). The LuV-gate here comes from
-    // the ore source (Titan laser mining) not from thermal requirements.
-    // Recipe is auto-generated from blastTemp(900) in the material definition.
+    // Fuse the powder blend into a glass blank in the EBF. This explicit recipe
+    // is required because the feedstock is a separate mix material rather than
+    // the chalcogenide glass material's own dust form.
+    greg.electric_blast_furnace("chalcogenide_glass_fusion")
+        .itemInputs("5x gtceu:chalcogenide_glass_mix_dust")
+        .itemOutputs("gtceu:hot_chalcogenide_glass_ingot")
+        .blastFurnaceTemp(5000)
+        .EUt(GTValues.VA[GTValues.LuV])
+        .duration(20 * 20);
+
+    // Chalcogenide glass is worked while hot. There is no standard GT hot-plate
+    // prefix, so the intermediate plate is a dedicated item and is cooled in
+    // the vacuum freezer into the normal GT material plate.
+    greg.bender("hot_chalcogenide_glass_to_plate")
+        .itemInputs("gtceu:hot_chalcogenide_glass_ingot")
+        .itemOutputs("kubejs:hot_chalcogenide_glass_plate")
+        .circuit(1)
+        .EUt(GTValues.VA[GTValues.IV])
+        .duration(20 * 8);
+
+    greg.extruder("extrude_hot_chalcogenide_glass_to_plate")
+        .itemInputs("gtceu:hot_chalcogenide_glass_ingot")
+        .notConsumable("gtceu:plate_extruder_mold")
+        .itemOutputs("kubejs:hot_chalcogenide_glass_plate")
+        .EUt(GTValues.VA[GTValues.IV])
+        .duration(20 * 4);
+
+    greg.vacuum_freezer("cool_hot_chalcogenide_glass_plate")
+        .itemInputs("kubejs:hot_chalcogenide_glass_plate")
+        .inputFluids("gtceu:liquid_helium 500")
+        .itemOutputs("gtceu:chalcogenide_glass_plate")
+        .outputFluids("gtceu:helium 250")
+        .EUt(GTValues.VA[GTValues.IV])
+        .duration(20 * 8);
+
+    // Lens generation is explicit because chalcogenide glass is an ingot/dust
+    // material rather than a gem material, while the lens remains a standard
+    // GTCEu material item.
+    greg.lathe("lathe_chalcogenide_glass_plate_to_lens")
+        .itemInputs("gtceu:chalcogenide_glass_plate")
+        .itemOutputs("gtceu:chalcogenide_glass_lens")
+        .itemOutputs("gtceu:chalcogenide_glass_dust")
+        .EUt(GTValues.VA[GTValues.MV])
+        .duration(20 * 12);
 
     // Draw the glass blank into fine fiber for optical fiber cable assembly.
     // Chalcogenide glasses are thermoplastic above Tg (~170-250°C) and drawable.

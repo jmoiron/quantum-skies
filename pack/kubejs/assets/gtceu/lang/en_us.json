@@ -157,6 +157,8 @@
     "level.gcyr.saturn_orbit": "Saturn Orbit",
     "level.gcyr.titan": "Titan",
 
+    "material.gtceu.jovian_atmospheric_mix": "Jovian Atmospheric Mix",
+    "material.gtceu.liquid_jovian_atmospheric_mix": "Liquid Jovian Atmospheric Mix",
     "biome.gcyr.titan_dune_seas": "Titan Dune Seas",
     "biome.gcyr.titan_lake_lowlands": "Titan Lake Lowlands",
     "biome.gcyr.titan_interdune_plains": "Titan Interdune Plains",

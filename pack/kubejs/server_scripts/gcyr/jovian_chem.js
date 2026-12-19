@@ -1,5 +1,56 @@
 ServerEvents.recipes(event => {
   const greg = event.recipes.gtceu;
+  const extras = event.recipes.gcyrextras;
+
+  // Jupiter orbit gas mining is the supply line for the orbital laser.  The
+  // laser recipes below deliberately consume only a trace of this gas: the
+  // atmosphere is a targeting/ablation medium, not the source of the ore.
+  extras.orbital_gas_miner("collect_jovian_atmosphere")
+    .dimension("gcyr:jupiter_orbit")
+    .outputFluids("gtceu:jovian_atmospheric_mix 10000")
+    .circuit(7)
+    .EUt(GTValues.VA[GTValues.EV])
+    .duration(20 * 5);
+
+  greg.vacuum_freezer("freeze_jovian_atmosphere")
+    .inputFluids("gtceu:jovian_atmospheric_mix 4000")
+    .outputFluids("gtceu:liquid_jovian_atmospheric_mix 4000")
+    .EUt(GTValues.VA[GTValues.LuV])
+    .duration(80);
+
+  greg.distillation_tower("distill_liquid_jovian_atmosphere")
+    .inputFluids("gtceu:liquid_jovian_atmospheric_mix 100000")
+    .outputFluids("gtceu:hydrogen 70000")
+    .outputFluids("gtceu:helium 20000")
+    .outputFluids("gtceu:methane 5000")
+    .outputFluids("gtceu:ammonia 3000")
+    .outputFluids("gtceu:argon 1000")
+    .EUt(GTValues.VA[GTValues.LuV])
+    .duration(2000);
+
+  // Bootstrap replacement: once the orbital machines exist, a basic lens and
+  // Jovian atmosphere produce low-grade Naquadah directly.  This removes the
+  // need to repeat the moon-drill leachate chain for bulk low-grade ore.
+  extras.orbital_miner("jupiter_orbit_low_grade_naquadah")
+    .dimension("gcyr:jupiter_orbit")
+    .notConsumable("gtceu:nether_star_lens")
+    .inputFluids("gtceu:jovian_atmospheric_mix 5")
+    .chancedOutput("gtceu:crushed_low_grade_naquadah_ore", 4000, 500)
+    .circuit(7)
+    .EUt(GTValues.VA[GTValues.EV])
+    .duration(20 * 15);
+
+  // Saturn/Titan-gated upgrade: chalcogenide glass is produced by the Titan
+  // chemistry chain, and its lens focuses the orbital beam tightly enough to
+  // recover normal Naquadah ore without the low-grade processing chain.
+  extras.orbital_miner("jupiter_orbit_naquadah")
+    .dimension("gcyr:jupiter_orbit")
+    .notConsumable("gtceu:chalcogenide_glass_lens")
+    .inputFluids("gtceu:jovian_atmospheric_mix 5")
+    .chancedOutput("gtceu:crushed_naquadah_ore", 3000, 500)
+    .circuit(8)
+    .EUt(GTValues.VA[GTValues.LuV])
+    .duration(20 * 15);
 
   // Ionian Air collection and separation
   greg.gas_collector("collect_ionian_air")

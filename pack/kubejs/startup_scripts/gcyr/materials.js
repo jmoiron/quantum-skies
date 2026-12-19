@@ -37,6 +37,11 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
     gas("europan_air", 0x668a8a);
     fluid("liquid_europan_air", 0x5a7b7b);
 
+    // Jupiter's deep atmosphere is collected from orbit and used as the
+    // working medium for the Jovian orbital laser routes.
+    gas("jovian_atmospheric_mix", 0x9b7f4f);
+    fluid("liquid_jovian_atmospheric_mix", 0x80683f);
+
     // Tholin processing
     fluid("tholin_solution", 0x8d6a7a);
     fluid("tholin_extract", 0x9b7f88);
