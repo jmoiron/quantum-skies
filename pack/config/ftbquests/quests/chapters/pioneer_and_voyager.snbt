@@ -19,7 +19,6 @@
 			dependencies: [
 				"5221311FA700DC44"
 				"34F25AE7C7AF7EF4"
-				"0A25E7021B2E0FDC"
 			]
 			id: "2B466B45DB2BDD4B"
 			tasks: [{
@@ -124,6 +123,7 @@
 		{
 			dependencies: ["0C0D7CDDCDC717FB"]
 			id: "55C548E4F04F1D8D"
+			subtitle: "Brinepunk"
 			tasks: [{
 				dimension: "gcyr:ganymede"
 				icon: "kubejs:heart_of_ganymede"
@@ -175,7 +175,10 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["3C6FCB52A3FB05BE"]
+			dependencies: [
+				"3C6FCB52A3FB05BE"
+				"4CD35CAEE04B7B31"
+			]
 			description: [
 				"Before &6Pioneer 10&r did the first ever fly by of &cJupiter&r in 1973, it was assumed that the planet had a rocky core, but instruments aboard the probe suggested that the core was &aliquid&r."
 				""
@@ -239,7 +242,7 @@
 			id: "14B5F6AA4063EDDF"
 			tasks: [{
 				id: "1114165A87788A11"
-				item: "gtceu:oleum_substrate_dust"
+				item: "gtceu:su35_dust"
 				type: "item"
 			}]
 			x: 6.0d
@@ -247,6 +250,7 @@
 		}
 		{
 			dependencies: ["14B5F6AA4063EDDF"]
+			description: ["&6Oleum&r, also known as \"fuming sulfuric acid\", is made by dissolving &esulfur trioxide&r in &6sulfuric acid&r."]
 			id: "7218EC6E06DE085F"
 			tasks: [{
 				consume_fluid: "FALSE"
@@ -495,17 +499,6 @@
 			}]
 			x: 6.0d
 			y: -1.5d
-		}
-		{
-			dependencies: ["3C6FCB52A3FB05BE"]
-			id: "0A25E7021B2E0FDC"
-			tasks: [{
-				id: "3458EE5D83B91EE4"
-				item: "gtceu:gravitation_engine_unit"
-				type: "item"
-			}]
-			x: -3.0d
-			y: 0.0d
 		}
 		{
 			description: [

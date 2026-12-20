@@ -50,6 +50,13 @@
 			x: 7.0d
 			y: 0.5d
 		}
+		{
+			id: "093D0ADB84363D3B"
+			linked_quest: "4C8D9E0C8525C09A"
+			size: 1.25d
+			x: 5.5d
+			y: -5.5d
+		}
 	]
 	quests: [
 		{
@@ -429,6 +436,15 @@
 				"1B4FF273257F4829"
 				"4B7E5E56A0612B52"
 			]
+			description: [
+				"&5HSS-S&r is a high speed steel that is a combination of &9Osmiridium&r and &2HSS-G&r, easily producible in &5IV&r because you do not need to mix or cook the &9osmiridium&r."
+				""
+				"&5HSS-S&r is a very useful material:"
+				""
+				"* You need &5HSS-S&r frames for tier 3 rocket parts."
+				"* You need it to make &aadvanced SMDs&r"
+				"* &5HSS-S&r is a very good material for &2turbines&r."
+			]
 			id: "4CD35CAEE04B7B31"
 			tasks: [{
 				id: "77030F5FDDF575A1"
@@ -509,6 +525,13 @@
 			y: -4.0d
 		}
 		{
+			description: [
+				"Slightly less exotic than &5HSS-S&r, &9HSS-E&r is another high speed steel that is used for a variety of late game applications."
+				""
+				"Most pressingly, &9HSS-E&r is used in small amounts for &aadvanced SMDs&r."
+				""
+				"Along with &5HSS-S&r, &9HSS-E&r is probably the best &2turbine rotor&r material until you get &ctritanium&r."
+			]
 			id: "7A7AC2A686303133"
 			tasks: [{
 				id: "49732ED92CF2C689"

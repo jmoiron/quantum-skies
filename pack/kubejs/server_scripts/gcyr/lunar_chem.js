@@ -36,6 +36,35 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.HV])
         .duration(300);
 
+    // Oleum is a faster alternative etchant for the standard epoxy and
+    // fiber-reinforced circuit board recipes.
+    greg.chemical_reactor("epoxy_board_oleum")
+        .itemInputs("gtceu:epoxy_plate")
+        .itemInputs("8x gtceu:gold_foil")
+        .inputFluids("gtceu:oleum 500")
+        .itemOutputs("gtceu:epoxy_circuit_board")
+        .EUt(GTValues.VA[GTValues.LV])
+        .duration(300);
+
+    greg.chemical_reactor("fiber_board_oleum")
+        .itemInputs("gtceu:reinforced_epoxy_resin_plate")
+        .itemInputs("8x gtceu:annealed_copper_foil")
+        .inputFluids("gtceu:oleum 125")
+        .itemOutputs("gtceu:fiber_reinforced_circuit_board")
+        .EUt(10)
+        .duration(250);
+
+    // The multilayer board now requires oleum in place of sulfuric acid.
+    event.remove({ id: "gtceu:chemical_reactor/multilayer_fiber_board" });
+    greg.chemical_reactor("multilayer_fiber_board")
+        .itemInputs("2x gtceu:fiber_reinforced_circuit_board")
+        .itemInputs("8x gtceu:palladium_foil")
+        .inputFluids("gtceu:oleum 500")
+        .itemOutputs("gtceu:multilayer_fiber_reinforced_circuit_board")
+        .cleanroom(CleanroomType.CLEANROOM)
+        .EUt(GTValues.VA[GTValues.HV])
+        .duration(500);
+
     // SiC foil replaces the metal foil layer, doubling yield due to superior
     // thermal conductivity and lower defect rate during acid etching.
 
@@ -48,6 +77,14 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.LV])
         .duration(600);
 
+    greg.chemical_reactor("sic_epoxy_board_oleum")
+        .itemInputs("gtceu:epoxy_plate")
+        .itemInputs("8x gtceu:silicon_carbide_foil")
+        .inputFluids("gtceu:oleum 500")
+        .itemOutputs("2x gtceu:epoxy_circuit_board")
+        .EUt(GTValues.VA[GTValues.LV])
+        .duration(300);
+
     // fiber_board: SiC foil instead of annealed copper foil → 2x fiber reinforced circuit board
     greg.chemical_reactor("sic_fiber_board")
         .itemInputs("gtceu:reinforced_epoxy_resin_plate")
@@ -56,6 +93,14 @@ ServerEvents.recipes(event => {
         .itemOutputs("2x gtceu:fiber_reinforced_circuit_board")
         .EUt(10)
         .duration(500);
+
+    greg.chemical_reactor("sic_fiber_board_oleum")
+        .itemInputs("gtceu:reinforced_epoxy_resin_plate")
+        .itemInputs("8x gtceu:silicon_carbide_foil")
+        .inputFluids("gtceu:oleum 125")
+        .itemOutputs("2x gtceu:fiber_reinforced_circuit_board")
+        .EUt(10)
+        .duration(250);
 
     // -------------------------------------------------------------------------
     // Acheson Process — alternative SiC synthesis (IV mixer, not available at HV)

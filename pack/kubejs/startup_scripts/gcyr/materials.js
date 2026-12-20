@@ -17,19 +17,39 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
 
     gas("ionian_air", 0x9a8b4f);
     fluid("liquid_ionian_air", 0x8b7e49);
-    gas("ionized_sulfur_dioxide", 0xb08f5a);
+    event.create("ionized_sulfur_dioxide")
+        .gas()
+        .color(0xb08f5a)
+        .formula("SO₂⁺");
 
-    // oleum is a stronger version of sulfuric acid
-    fluid("oleum", 0x9a907e);
+    // Oleum is represented by its disulfuric acid formula.
+    event.create("oleum")
+        .fluid()
+        .color(0xD98C3B)
+        .formula("H₂S₂O₇");
 
     // Quench product from Io sulfuric lava, further separable
     fluid("quenched_ionian_lava", 0x6e5b3c);
 
-    // Substrate recovered from quenched slurry, used in catalysis later
-    dust("oleum_substrate", 0xC7B99A);
+    // Irradiated sulfur-35 recovered from quenched Ionian lava.
+    event.create("su35")
+        .dust()
+        .color(0xD0C66A)
+        .iconSet(GTMaterialIconSet.RADIOACTIVE)
+        .formula("S³⁵");
+
+    // Sulfur-35-labelled sulfur trioxide intermediate. Keep the same signature
+    // and electrolyzer decomposition as ordinary sulfur trioxide.
+    event.create("heavy_sulfur_trioxide")
+        .fluid()
+        .color(0xB5A87A)
+        .formula("SO₃")
+        .components("1x sulfur", "3x oxygen")
+        .flags(GTMaterialFlags.DECOMPOSITION_BY_ELECTROLYZING);
 
     // Callisto olivine substrate chain
-    dust("olivine_salt", 0x9A8E6B);
+    dust("olivine_salt", 0x9A8E6B)
+        .components("21x olivine", "4x silicon_dioxide", "3x sodium");
     dust("enriched_olivine_salt", 0x8A7E5B);
     dust("olivine_substrate", 0x7A9A6B);
 

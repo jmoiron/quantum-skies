@@ -186,7 +186,7 @@ hash = "5beac5d9daee219fb987f50074080d1f172d99f482ee4dbcd38cce60d933c03b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pioneer_and_voyager.snbt"
-hash = "24af0c7ddeec9fa750cfbb4049f44a279944ffebcc1d829cc7ea3e7baabff4d2"
+hash = "82a6cf495535f56a34a1b6e112d2aef46b0281f261f1ad1c57a0c1925b8e92cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sieving.snbt"
@@ -514,7 +514,7 @@ hash = "28025753c5bd7ff0396973671453f29a09915d619f48726217e9f388eac13cba"
 
 [[files]]
 file = "kubejs/assets/gtceu/lang/en_us.json"
-hash = "6590ac7da653926e65c2a2a2f698c4f0da041bd4db40b4e988b7a18c5f1dbbd0"
+hash = "37124d3db6a95b3cdc9670b221a5f939dd875ad7e165f631dffdabc4ec804bfe"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/hot_chalcogenide_glass_plate.json"
@@ -1158,7 +1158,7 @@ hash = "e408f5a947b0c3fbd80a6edb42f12b801946fdf9531409c9f91e7e4c226dabc7"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/jovian_chem.js"
-hash = "a9c1274996492ab37b4bfdcca4f78c89549cf055c71b005698763b7abd4f2334"
+hash = "4b4891d5f1fa96d3b338eade36114fa1fd5739249d6570a35037cd964e0d5ac1"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/lunar_chem.js"
@@ -1354,7 +1354,7 @@ hash = "170dc1f8aec4f6d334ddd0557f03c093813b65fd920c8e50dbff19546fd939ef"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/materials.js"
-hash = "761e00cc89ba3ada51c18966ff35e41822eb8c8efb8caa8d1afcb74ea5b23f58"
+hash = "2905ae3dd3ae0a8dcb06a1972a311ccd174e4fcacea2b4882350e9af5689fe8d"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/saturn_chem.js"

@@ -80,7 +80,7 @@ ServerEvents.recipes(event => {
     .inputFluids("gtceu:ganymede_brine 1000")
     .itemInputs("gtceu:quicklime_dust")
     .outputFluids("gtceu:conditioned_ganymede_brine 1000")
-    .EUt(GTValues.VA[GTValues.MV])
+    .EUt(GTValues.VA[GTValues.IV])
     .duration(160);
 
   greg.chemical_reactor("ganymede_brine_clarify")
@@ -88,14 +88,14 @@ ServerEvents.recipes(event => {
     .itemInputs("2x gtceu:silicon_dioxide_dust")
     .outputFluids("gtceu:clarified_ganymede_brine 750")
     .outputFluids("gtceu:oxygen 250")
-    .EUt(GTValues.VA[GTValues.MV])
+    .EUt(GTValues.VA[GTValues.IV])
     .duration(200);
 
   greg.chemical_reactor("ganymede_brine_refine")
     .inputFluids("gtceu:clarified_ganymede_brine 1000")
     .inputFluids("gtceu:carbon_monoxide 1000")
     .outputFluids("gtceu:refined_ganymede_brine 1000")
-    .EUt(GTValues.VA[GTValues.MV])
+    .EUt(GTValues.VA[GTValues.IV])
     .duration(200);
 
   // Chlorinated water for Jovian drilling muds
@@ -118,7 +118,7 @@ ServerEvents.recipes(event => {
     .itemInputs("5x gtceu:ganymede_regolith_dust")
     .inputFluids("gtceu:raw_brine 1000")
     .outputFluids("gtceu:ganymede_brine 1000")
-    .EUt(GTValues.VHA[GTValues.EV])
+    .EUt(GTValues.VA[GTValues.IV])
     .duration(200);
 
     // Quench Io sulfuric lava to a metastable slurry for further separation
@@ -130,10 +130,10 @@ ServerEvents.recipes(event => {
     .duration(100);
 
   greg.centrifuge("io_sulfuric_lava_decomposition")
-    .inputFluids("gtceu:io_sulfuric_lava 100")
-    .outputFluids("minecraft:lava 50")
-    .outputFluids("gtceu:sulfuric_nickel_solution 20")
-    .outputFluids("gtceu:diluted_sulfuric_acid 30")
+    .inputFluids("gtceu:io_sulfuric_lava 1000")
+    .outputFluids("minecraft:lava 500")
+    .outputFluids("gtceu:sulfuric_nickel_solution 200")
+    .outputFluids("gtceu:diluted_sulfuric_acid 300")
     .chancedOutput("1x gtceu:platinum_dust", 500, 500)
     .chancedOutput("3x gtceu:olivine_dust", 1500, 500)
     .EUt(GTValues.VA[GTValues.HV])
@@ -141,12 +141,12 @@ ServerEvents.recipes(event => {
 
   // Separate quenched slurry into useful byproducts
   greg.centrifuge("quenched_ionian_lava_separation")
-    .inputFluids("gtceu:quenched_ionian_lava 100")
-    .outputFluids("minecraft:lava 50")
-    .outputFluids("gtceu:sulfuric_nickel_solution 20")
-    .outputFluids("gtceu:diluted_sulfuric_acid 30")
+    .inputFluids("gtceu:quenched_ionian_lava 1000")
+    .outputFluids("minecraft:lava 500")
+    .outputFluids("gtceu:sulfuric_nickel_solution 200")
+    .outputFluids("gtceu:diluted_sulfuric_acid 300")
     .chancedOutput("1x gtceu:platinum_dust", 2500, 500)
-    .chancedOutput("1x gtceu:oleum_substrate_dust", 2500, 300)
+    .chancedOutput("1x gtceu:su35_dust", 2500, 300)
     .EUt(GTValues.VA[GTValues.HV])
     .duration(30);
 
@@ -158,14 +158,40 @@ ServerEvents.recipes(event => {
     .EUt(GTValues.VA[GTValues.HV])
     .duration(200);
 
-  // Oxidize IO-SO2i -> SO3 already above, then make oleum (SO3 in H2SO4)
+  // Irradiated sulfur reacts with ionized sulfur dioxide to form a heavy,
+  // sulfur-35-labelled sulfur trioxide intermediate.
+  greg.chemical_reactor("su35_to_heavy_sulfur_trioxide")
+    .itemInputs("1x gtceu:su35_dust")
+    .inputFluids("gtceu:ionized_sulfur_dioxide 1000")
+    .outputFluids("gtceu:heavy_sulfur_trioxide 1000")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(200);
+
+  // Match the standard sulfur-trioxide hydration route.
+  greg.chemical_reactor("sulfuric_acid_from_heavy_trioxide")
+    .inputFluids("gtceu:heavy_sulfur_trioxide 1000")
+    .inputFluids("minecraft:water 1000")
+    .outputFluids("gtceu:sulfuric_acid 1000")
+    .EUt(GTValues.VA[GTValues.ULV])
+    .duration(160);
+
+  // Oleum is concentrated sulfuric acid with dissolved sulfur trioxide.
+  greg.chemical_reactor("heavy_sulfur_trioxide_to_oleum")
+    .inputFluids("gtceu:heavy_sulfur_trioxide 1000")
+    .inputFluids("gtceu:sulfuric_acid 1000")
+    .outputFluids("gtceu:oleum 2000")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(200);
+
+  // High-tier batch route combines both IV reactions in a single reactor run.
   greg.chemical_reactor("synthesize_oleum")
-    .itemInputs("1x gtceu:oleum_substrate_dust")
+    .circuit(24)
+    .itemInputs("1x gtceu:su35_dust")
     .inputFluids("gtceu:ionized_sulfur_dioxide 1000")
     .inputFluids("gtceu:sulfuric_acid 1000")
     .outputFluids("gtceu:oleum 2000")
-    .EUt(GTValues.VA[GTValues.HV])
-    .duration(160);
+    .EUt(GTValues.VA[GTValues.LuV])
+    .duration(20 * 10);
 
   // Europa air collection and separation
   greg.gas_collector("collect_europan_air")
@@ -242,8 +268,8 @@ ServerEvents.recipes(event => {
     .itemInputs("3x gtceu:sodium_hydroxide_dust")
     .inputFluids("gtceu:oleum 1000")
     .itemOutputs("gtceu:olivine_salt_dust")
-    .itemOutputs("3x gtceu:sodium_dust")
-    .outputFluids("gtceu:diluted_sulfuric_acid 750")
+    .itemOutputs("3x gtceu:silicon_dioxide_dust")
+    .outputFluids("gtceu:diluted_sulfuric_acid 1000")
     .EUt(GTValues.VA[GTValues.MV])
     .duration(160);
 
