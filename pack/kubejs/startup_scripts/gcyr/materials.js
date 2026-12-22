@@ -28,6 +28,34 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         .color(0xD98C3B)
         .formula("H₂S₂O₇");
 
+    // Jovian/Io chemistry intermediates for the ammonium hydrosulfide route.
+    event.create("hydrogen_iodide")
+        .gas()
+        .color(0x8187a6)
+        .formula("HI");
+    event.create("ammonium_iodide")
+        .dust()
+        .color(0xe4e0d8)
+        .formula("NH₄I");
+    fluid("ammonium_iodide_solution", 0xc9c4b6).formula("NH₄I·H₂O");
+    fluid("ammonium_iodide_antisolvent_mix", 0xa99b83);
+    event.create("wet_ammonium_iodide")
+        .dust()
+        .color(0xc9c4b6)
+        .formula("NH₄I·H₂O");
+    event.create("crude_ammonium_iodide")
+        .dust()
+        .color(0xb8ad96)
+        .formula("NH₄I");
+    event.create("sodium_iodide")
+        .dust()
+        .color(0xd8d2c0)
+        .formula("NaI")
+        .components("1x sodium", "1x iodine")
+        .flags(GTMaterialFlags.DECOMPOSITION_BY_ELECTROLYZING);
+    fluid("sodium_hydrosulfide", 0xd2c76a).formula("NaHS");
+    fluid("ammonium_hydrosulfide", 0xc9bd58).formula("NH₄HS");
+
     // Quench product from Io sulfuric lava, further separable
     fluid("quenched_ionian_lava", 0x6e5b3c);
 

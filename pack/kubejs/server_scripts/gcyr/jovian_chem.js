@@ -25,8 +25,98 @@ ServerEvents.recipes(event => {
     .outputFluids("gtceu:methane 5000")
     .outputFluids("gtceu:ammonia 3000")
     .outputFluids("gtceu:argon 1000")
+    .outputFluids("gtceu:hydrogen_iodide 1000")
     .EUt(GTValues.VA[GTValues.LuV])
     .duration(2000);
+
+  // Capture Jovian hydrogen iodide and react it with ammonia to make
+  // ammonium iodide liquor for the crystallization line below.
+  greg.chemical_reactor("jovian_ammonium_iodide_solution")
+    .inputFluids("gtceu:ammonia 1000")
+    .inputFluids("gtceu:hydrogen_iodide 1000")
+    .inputFluids("gtceu:distilled_water 1000")
+    .outputFluids("gtceu:ammonium_iodide_solution 1000")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(200);
+
+  // Ethanol shifts the aqueous liquor toward salt precipitation.
+  greg.mixer("condition_ammonium_iodide_for_crystallization")
+    .inputFluids("gtceu:ammonium_iodide_solution 2000")
+    .inputFluids("gtceu:ethanol 1000")
+    .outputFluids("gtceu:ammonium_iodide_antisolvent_mix 3000")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(160);
+
+  // Separate wet crystals from the ethanol/water mother liquor.
+  greg.centrifuge("separate_crude_ammonium_iodide_crystals")
+    .inputFluids("gtceu:ammonium_iodide_antisolvent_mix 3000")
+    .itemOutputs("2x gtceu:wet_ammonium_iodide_dust")
+    .outputFluids("gtceu:ethanol 500")
+    .outputFluids("minecraft:water 500")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(240);
+
+  // Dry the wet crystal cake and recover its remaining water.
+  greg.dehydrator("dry_wet_ammonium_iodide_crystals")
+    .itemInputs("2x gtceu:wet_ammonium_iodide_dust")
+    .itemOutputs("2x gtceu:crude_ammonium_iodide_dust")
+    .outputFluids("minecraft:water 500")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(160);
+
+  // Sift the dried crystals to recover ammonium iodide and a small iodine
+  // fraction from the crude batch.
+  greg.sifter("purify_ammonium_iodide_crystals")
+    .itemInputs("2x gtceu:crude_ammonium_iodide_dust")
+    .itemOutputs("gtceu:ammonium_iodide_dust")
+    .chancedOutput("gtceu:ammonium_iodide_dust", 5000, 0)
+    .chancedOutput("gtceu:iodine_dust", 1000, 0)
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(240);
+
+  // Io sulfur branch: ionized sulfur dioxide is essential to convert the
+  // existing hydrogen sulfide supply into sodium hydrosulfide.
+  greg.chemical_reactor("ionian_sodium_hydrosulfide")
+    .inputFluids("gtceu:ionized_sulfur_dioxide 1000")
+    .inputFluids("gtceu:hydrogen_sulfide 3000")
+    .itemInputs("gtceu:sodium_hydroxide_dust")
+    .outputFluids("gtceu:sodium_hydrosulfide 1000")
+    .itemOutputs("3x gtceu:sulfur_dust")
+    .outputFluids("minecraft:water 3000")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(240);
+
+  // Join the Jovian ammonium iodide and Ionian hydrosulfide branches.
+  greg.chemical_reactor("ammonium_hydrosulfide_synthesis")
+    .inputFluids("gtceu:sodium_hydrosulfide 1000")
+    .itemInputs("gtceu:ammonium_iodide_dust")
+    .outputFluids("gtceu:ammonium_hydrosulfide 1000")
+    .itemOutputs("gtceu:sodium_iodide_dust")
+    .EUt(GTValues.VA[GTValues.IV])
+    .duration(200);
+
+  // Replace helium with the Jovian/Io product in both 5000 K crystal-chip
+  // engraving routes, retaining their original materials and tier settings.
+  event.remove({
+    type: "gtceu:electric_blast_furnace",
+    output: "gtceu:engraved_crystal_chip"
+  });
+
+  greg.electric_blast_furnace("engraved_crystal_chip_from_emerald_jovian")
+    .itemInputs("gtceu:emerald_plate", "gtceu:raw_crystal_chip")
+    .inputFluids("gtceu:ammonium_hydrosulfide 1000")
+    .itemOutputs("gtceu:engraved_crystal_chip")
+    .blastFurnaceTemp(5000)
+    .EUt(GTValues.VA[GTValues.HV])
+    .duration(900);
+
+  greg.electric_blast_furnace("engraved_crystal_chip_from_olivine_jovian")
+    .itemInputs("gtceu:olivine_plate", "gtceu:raw_crystal_chip")
+    .inputFluids("gtceu:ammonium_hydrosulfide 1000")
+    .itemOutputs("gtceu:engraved_crystal_chip")
+    .blastFurnaceTemp(5000)
+    .EUt(GTValues.VA[GTValues.HV])
+    .duration(900);
 
   // Bootstrap replacement: once the orbital machines exist, a basic lens and
   // Jovian atmosphere produce low-grade Naquadah directly.  This removes the
