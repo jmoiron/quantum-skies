@@ -8,7 +8,7 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
     }
 
     function gas(name, color) {
-        event.create(name).gas().color(color);
+        return event.create(name).gas().color(color);
     }
 
     event.create("io_sulfuric_lava")

@@ -1402,7 +1402,7 @@ hash = "170dc1f8aec4f6d334ddd0557f03c093813b65fd920c8e50dbff19546fd939ef"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/materials.js"
-hash = "75c04a604b90ad46a089f298bbdb3584b6b057c0aa973062ba53f4a9e3249319"
+hash = "155262b15140c5d5d35d0ab41c478edb3d24215b402daf985cf0d3fbced266b0"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/saturn_chem.js"
