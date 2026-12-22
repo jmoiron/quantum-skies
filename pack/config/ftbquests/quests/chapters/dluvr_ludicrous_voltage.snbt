@@ -242,14 +242,24 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["5786299144B4FB87"]
+			dependencies: [
+				"5786299144B4FB87"
+				"7238C6562FFA9BFA"
+			]
 			id: "157EEF244AD2425F"
 			subtitle: "The crystal chip, is being filled"
-			tasks: [{
-				id: "06BB9C0853D1429E"
-				item: "gtceu:raw_crystal_chip"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "06BB9C0853D1429E"
+					item: "gtceu:raw_crystal_chip"
+					type: "item"
+				}
+				{
+					id: "1F63A4CC4EEDD93A"
+					item: "gtceu:engraved_crystal_chip"
+					type: "item"
+				}
+			]
 			x: 11.5d
 			y: -0.5d
 		}
@@ -676,8 +686,8 @@
 				item: "gtceu:me_pattern_buffer"
 				type: "item"
 			}]
-			x: 11.5d
-			y: -2.0d
+			x: 10.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -700,6 +710,22 @@
 				type: "item"
 			}]
 			x: 1.0d
+			y: -2.0d
+		}
+		{
+			description: ["Necessary for processing &araw crystal chips&r in your &2EBF&r, &eammonium iodide&r can be crafted from trace gasses in the atmosphere's of Io and Jupiter."]
+			id: "7238C6562FFA9BFA"
+			tasks: [{
+				consume_fluid: "FALSE"
+				fluid: "gtceu:ammonium_hydrosulfide"
+				fluids: [{
+					Amount: 1000
+					FluidName: "gtceu:ammonium_hydrosulfide"
+				}]
+				id: "3FEFDDFC0BCF5157"
+				type: "ftbq_better_fluids:fluid_plus"
+			}]
+			x: 11.5d
 			y: -2.0d
 		}
 	]
