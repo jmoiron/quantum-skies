@@ -17,6 +17,7 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
 
     gas("ionian_air", 0x9a8b4f);
     fluid("liquid_ionian_air", 0x8b7e49);
+    gas("sulfur_monoxide", 0xa89070).formula("SO");
     event.create("ionized_sulfur_dioxide")
         .gas()
         .color(0xb08f5a)
