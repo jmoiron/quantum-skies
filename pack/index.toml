@@ -1422,7 +1422,7 @@ hash = "766ab4dc2c3001cb27bc16fad889a051b8a06435080b3bf8eec72c6dd98228b4"
 
 [[files]]
 file = "kubejs/startup_scripts/materials.js"
-hash = "ea94a500c5f1d2802dcd56b5334ababd9e06ccc7af2ca3527715d3908bba91a5"
+hash = "9c0ddb43e08918c7b7f81cee2e1237a64657db3481ab969b6ba6587fe2589f2c"
 
 [[files]]
 file = "kubejs/startup_scripts/multiblocks/bonsai.js"

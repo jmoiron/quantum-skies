@@ -119,3 +119,7 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
     GTMaterials.PolyvinylButyral.addFlags(GTMaterialFlags.GENERATE_ROD);
 
 })
+
+GTCEuStartupEvents.materialModification(() => {
+    GTMaterials.Osmium.addFlags(GTMaterialFlags.GENERATE_FINE_WIRE);
+});
