@@ -110,11 +110,11 @@ hash = "eca11a34dd45e58b78ab1aba4d4d9abd67b3298824119c372f7824e9763bec8f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/1ivr_insane_voltage.snbt"
-hash = "0d062f2dba0ecd2faddc24a6c81dc1c3f69ed31e48bc3799db7bb661e4eff2f4"
+hash = "6041f61860f2f186cc52f35e450e7b18592b4e83caa935fd467482186bcbbf1a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3uvr_ultimate_voltage.snbt"
-hash = "ea42632036799f41695059a79429b6b71369ace845d81565cd3109d2cd12d869"
+hash = "b6282f4a79443544afb7b44c05c0573275ec0f5858b783da7f4544648abbf2d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5evr_extreme_voltage.snbt"
@@ -162,11 +162,15 @@ hash = "7945c7d27068441419f093c5b0bc38a0a4fba6af83fc4467c504ed9be05a4919"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dluvr_ludicrous_voltage.snbt"
-hash = "f811d17ad9172e88e55b464118f7c1464c236508ec6ad3606a9df815243d75e1"
+hash = "ad099b0b6eb728b44cbb4c09b347766e5cf9eb95089c0e2dbf2b21f7cc9a364f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/from_nothing.snbt"
 hash = "285297ae10e71d354174ecf3176c710563049fa362ba7772dc3d281a81fd49e2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ice_giant_survey.snbt"
+hash = "9dc741c2ce8eb0a57fee17d3e7c6a99bf94c41b09d78d804de962dfa9ecb8083"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/introduction.snbt"
@@ -186,7 +190,7 @@ hash = "5beac5d9daee219fb987f50074080d1f172d99f482ee4dbcd38cce60d933c03b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pioneer_and_voyager.snbt"
-hash = "82a6cf495535f56a34a1b6e112d2aef46b0281f261f1ad1c57a0c1925b8e92cb"
+hash = "83daa2d960da9359adfc5d2d20ad2a7350865cb862690d932d8f2f5969a6bbc9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sieving.snbt"
@@ -207,6 +211,14 @@ hash = "b9285b494c323efa227eec5573f31b871c8adc17ad982e2cd9439a68c2453452"
 [[files]]
 file = "config/ftbquests/quests/chapters/the_platinum_chain.snbt"
 hash = "70f674e20cdf4578d5833c8e39cc28a50b39320e1e36be2a747d105222837491"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/uev_ultra_excessive_voltage.snbt"
+hash = "117021295ddfa3172f6a172969c9d79a327cc59f38f1252a4975f1a3fb49893d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/uhv_ultra_high_voltage.snbt"
+hash = "df248452a2d3d899f7e0d4ae5dab3550af6eeb68069ae81ffb06c98ce18ccd52"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wooden.snbt"
@@ -230,11 +242,11 @@ hash = "692765f425b906c18766ca28800d64c0693759fd1a72e94c84c2b9670d3bfd93"
 
 [[files]]
 file = "config/gtceu.yaml"
-hash = "3ea93b4667a7dc523f794359a0cff0cc1283ff0838cb29d689768c3425ce91ec"
+hash = "0de8319d4f20352b3033bf494c0a930fb0df87017a0cb1ac2fbb735e7e508364"
 
 [[files]]
 file = "config/gtmutils.yaml"
-hash = "de5079b0d202c2b5a669d49250eb28ada84be83c2174cd76d27058bad5fc5704"
+hash = "8969f9d6bf87292dfc3bffcccaa5d528c80f23d1921dcb6cfa33fd46364861fb"
 
 [[files]]
 file = "config/gtnn.json"
@@ -258,11 +270,11 @@ hash = "8951063f399e5ebeece66336e01daaceacfba10cf4823243635a34db2bff4066"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "16de0de256c710d61ede395d5d7cdd180883d7130dafc9d299a7b09451c38f53"
+hash = "4caf17e5d9ac9fd282e0d06eb6948fbc2715e5eba758a513757a95397f732276"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "df939913a17df141a759f9ae511589426765c5d6c083c713043a9e31a2e6c4f4"
+hash = "1031494aa758d34ba835e37b57903c5a2de9b8dcb50328286d05c966405d3a1c"
 
 [[files]]
 file = "config/jei/blacklist.cfg"
@@ -394,7 +406,7 @@ hash = "b377e97ca3d8ae8560448b92ab820872d7c11bef0ca52dcf3f4901b44c6ddca7"
 
 [[files]]
 file = "config/sophisticatedcore-common.toml"
-hash = "29ea9d127591fc56f2bab14a03d81635344dd29eac63c70590cc377c484bed94"
+hash = "f29eee43663a88f57291433a1d405c9582167337a6d8f7d4c76477bb520b7b6d"
 
 [[files]]
 file = "config/squatgrow-common.yaml"
@@ -422,7 +434,7 @@ hash = "968522483c909cd663b133543c10aae4c5b5d7dca693ef2bf611c8a55278a51c"
 
 [[files]]
 file = "config/trashcans-common.toml"
-hash = "fe5a6b7611945c20c356f34813150e9893ab1a2ea9694740c3cc5d0367d96ad1"
+hash = "03b79dc660c077c387a54efe57b7e49cf2416019b320d8cab0bb81ae83490da9"
 
 [[files]]
 file = "config/travelanchors/client.json5"
@@ -514,7 +526,7 @@ hash = "28025753c5bd7ff0396973671453f29a09915d619f48726217e9f388eac13cba"
 
 [[files]]
 file = "kubejs/assets/gtceu/lang/en_us.json"
-hash = "37124d3db6a95b3cdc9670b221a5f939dd875ad7e165f631dffdabc4ec804bfe"
+hash = "d380effedc1f0b16658b45ea7de56d1250231c0efba06adb2f8814db52259688"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/hot_chalcogenide_glass_plate.json"
@@ -729,6 +741,10 @@ file = "kubejs/assets/kubejs/textures/sky/titan.png"
 hash = "bcd0ec7172561ae13e21a89749427f0848154ac847a46ac452e0021eb67562d5"
 
 [[files]]
+file = "kubejs/client_scripts/endgame_lang.js"
+hash = "1a04173c52f0daef653c91ce0acba6c08e927a75fa7b77d2020be171100a89f6"
+
+[[files]]
 file = "kubejs/client_scripts/example.js"
 hash = "1412fdc0d28df8c03f17653e162f1b17114ca316148c11a0aa5c08e57dd6f571"
 
@@ -838,11 +854,15 @@ hash = "b3bd7c64f02c026661ab57d79b7c559e6e1ac8c17be6cf2e5fd18eddfbcdaebd"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/neptune.json"
-hash = "e6f12e552f14f2080f47e40d3bcf4f230a28d1cf06a731f71fc42704a784b8b4"
+hash = "0af779c72254f7c72a8cec0c1554ac3f16ebe2fe8266c961435d6270dcfbeab0"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/oberon.json"
-hash = "8dbf09476d4ad0cb599320ac59d54dbc9a7ee060342dbca386028ebd0b4b2d22"
+hash = "8660b0cd10a4f10feba37775126c56d69a30e708a309fac2e5ac97bdd3e466dd"
+
+[[files]]
+file = "kubejs/data/gcyr/gcyr/planets/proxima_centauri_b.json"
+hash = "b076cd873fc8171cf145eab317056223d2d806fdfaf87af6162e19040559d705"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/saturn.json"
@@ -854,15 +874,15 @@ hash = "cb9ca63e20b70b955dfbb5fb1727442e0be39b858d64073937010223cc7b64d2"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/titania.json"
-hash = "7632e094534f1a5ece3394eeef710cebafdf3c4c9b7589b739fe8ad7b6d14b01"
+hash = "37c5109dba10f08229d7e4f9c9e4b936818fde4597d258bfec9f858da70fd7df"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/triton.json"
-hash = "04c753105cd6c9e27ad40c8c10201d5d917397a1e9d980c12d866944977785e4"
+hash = "19556e2a9d7d945cae5e88c49bfd59bbb562a4dfb34ddbd854247f54d99f2267"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/uranus.json"
-hash = "93ee2d8bd10420fa93864a2e240c05e07e2fe73c3982a337da905a76b6c58545"
+hash = "04a975dca45281fdd14e2477a3b07781dc00f6b1f476c710df065dba226ad856"
 
 [[files]]
 file = "kubejs/data/gcyr/tags/blocks/infiniburn_icymoon.json"
@@ -1133,6 +1153,26 @@ file = "kubejs/server_scripts/croptopia-for-blockheads.js"
 hash = "4c94cc9742bc8fd2bb9b0d9db460c89a65066e9e9b906f6d599bf915dac29967"
 
 [[files]]
+file = "kubejs/server_scripts/endgame/circuits.js"
+hash = "2560cb35ceb17b2d36ba053faff839466d37e825e5117248342e64fbfb82bd44"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/infrastructure.js"
+hash = "0f3e43b82a46ef5129edab8bd173fcda5c3d79b96d3fd49abbc1de32c2ca777d"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/interstellar.js"
+hash = "7e053712ae01a56b53102e953d7035b09c5fae7814321e3e77df44deca5a2e5b"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/observatory.js"
+hash = "44fd34e9127fde19f6af1364ba634742dd7dd29d18ae76c931ece3610b0c2cf0"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/outer_system.js"
+hash = "e60681b811a84105874180adb3e31b95058bf8df96108aa865887187a093a6cb"
+
+[[files]]
 file = "kubejs/server_scripts/enviromats.js"
 hash = "a648a6adae8d39e874f53561995babd227d7462be1d04611ecfc36b457b4e63e"
 
@@ -1158,11 +1198,11 @@ hash = "e408f5a947b0c3fbd80a6edb42f12b801946fdf9531409c9f91e7e4c226dabc7"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/jovian_chem.js"
-hash = "4b4891d5f1fa96d3b338eade36114fa1fd5739249d6570a35037cd964e0d5ac1"
+hash = "38306b75263ba4b735b81fd5b74024e61bb04849f41d54550769db6c6dd2fb65"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/lunar_chem.js"
-hash = "d5f9b3ee05ce9b469c65455aea476534d18e8151005f092ebbc287667ff4bf95"
+hash = "6a89b8be618405fce8446e88c1a0a445d21e306134e46938a7d6332cc54c5406"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/naquadah_chain.js"
@@ -1337,6 +1377,14 @@ file = "kubejs/startup_scripts/brine-chain.js"
 hash = "4e297a3cd15c5ed594aeba88360d97444f96a9df89f49c8378ab80aa7cae0f2d"
 
 [[files]]
+file = "kubejs/startup_scripts/endgame/machines.js"
+hash = "e6a39eb9ceabfe1fc17b6ab96fd23ce4a228a52016b519a816a2fbdea82a4caf"
+
+[[files]]
+file = "kubejs/startup_scripts/endgame/materials.js"
+hash = "1ee56271461194955a71d847eb04891ae8efa6f3da9a01dddb542b40613fb4c8"
+
+[[files]]
 file = "kubejs/startup_scripts/fluxnet.js"
 hash = "b7464fcd830bd66631931fd98fb3619a9fa4a1e317a9e67f2a793a2f69e72a71"
 
@@ -1354,7 +1402,7 @@ hash = "170dc1f8aec4f6d334ddd0557f03c093813b65fd920c8e50dbff19546fd939ef"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/materials.js"
-hash = "2905ae3dd3ae0a8dcb06a1972a311ccd174e4fcacea2b4882350e9af5689fe8d"
+hash = "75c04a604b90ad46a089f298bbdb3584b6b057c0aa973062ba53f4a9e3249319"
 
 [[files]]
 file = "kubejs/startup_scripts/gcyr/saturn_chem.js"

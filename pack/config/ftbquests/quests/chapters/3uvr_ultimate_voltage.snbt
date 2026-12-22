@@ -247,7 +247,7 @@
 			description: [
 				"You can technically use these, with your new &4UHV&r superconductors and some &3UV&r &2transformers&r to transmit and terminate large amounts of power to your multiblocks."
 				""
-				"But..  should you?"
+				"The ice-giant survey leads to the optical circuits and Quantium needed to build this hatch."
 			]
 			id: "0E4AFDB5DEAC07B9"
 			subtitle: "So preoccupied with whether they could.."
@@ -308,9 +308,9 @@
 			description: [
 				"If you've made it here, then you've done something few have the &mpatience&r &aperseverence&r to do and finished the progression in &2GTCEu&r."
 				""
-				"There is post-&3UV&r content planned that involves more &2GCYR&r (rocketry), some more advanced material synthesis (&4i&r&6n&r&ef&r&ai&r&1n&r&9i&dt&5y&r), and a conclusion to the story presented in the chapter lore."
+				"The &bHerschel and Le Verrier&r survey takes Stellar rockets beyond Saturn. What you bring back from the ice giants will open &4UHV&r and eventually point the way to Proxima."
 				""
-				"Thank you for playing!"
+				"The outer-system survey can begin as soon as you have UV fusion and a Titan sampling site."
 			]
 			icon: "ftbquests:barrier"
 			id: "7BCCEC70A21F946E"
@@ -322,7 +322,7 @@
 				title: "The End..?"
 				type: "checkmark"
 			}]
-			title: "The End..."
+			title: "Beyond Ultimate"
 			x: 13.5d
 			y: -3.0d
 		}

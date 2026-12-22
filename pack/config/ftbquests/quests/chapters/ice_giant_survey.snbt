@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "ice_giant_survey"
+	group: "3F9DCC5BE002E182"
+	icon: "kubejs:heart_of_neptune"
+	id: "6200EB0000000001"
+	order_index: 5
+	quest_links: [
+		{
+			id: "6200EB0000000017"
+			linked_quest: "21AC2A75676ED514"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6200EB0000000018"
+			linked_quest: "345EB2C11A6B5C8E"
+			x: 0.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["21AC2A75676ED514"]
+			description: [
+				"Land on Titan. Run the &2Planetary Core Drill&r with circuit 7 and superheated sterilized water to bring up dirty ice. Bring that ice home to build the sampling head. Keep Titan producing selenium for optical components and tholins for Kapton-E."
+			]
+			id: "6200EB0000000002"
+			title: "Below the Haze"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB0000000003"
+					dimension: "gcyr:titan"
+					type: "dimension"
+				}
+				{
+					id: "6200EB0000000004"
+					item: "kubejs:titan_dirty_ice"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000002", "345EB2C11A6B5C8E"]
+			description: [
+				"Copy this array to each destination and give it a &3UV&r energy hatch, item and fluid hatches, and a cryogenic sampling head. Supply liquid helium and export the returned helium. The array checks its own dimension."
+			]
+			id: "6200EB0000000005"
+			title: "Planetary Sampling Array"
+			tasks: [
+				{
+					id: "6200EB0000000006"
+					item: "gtceu:planetary_sampling_array"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000007"
+					item: "kubejs:cryogenic_sampler"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000005"]
+			description: [
+				"Fly a tier 4 Stellar rocket to Uranus orbit. Put the sampler on an orbital platform to collect the cloud fraction."
+			]
+			id: "6200EB0000000008"
+			title: "Uranian Cloud Deck"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB0000000009"
+					dimension: "gcyr:uranus_orbit"
+					type: "dimension"
+				}
+				{
+					id: "6200EB000000000A"
+					fluid: "gtceu:uranian_cloud_condensate"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:uranian_cloud_condensate" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6200EB0000000008"]
+			description: [
+				"Core ice provides the seed structure for superionic water. The same flight hardware can reach Titania from Uranus."
+			]
+			id: "6200EB000000000B"
+			title: "Titanian Core Ice"
+			tasks: [
+				{
+					id: "6200EB000000000C"
+					dimension: "gcyr:titania"
+					type: "dimension"
+				}
+				{
+					id: "6200EB000000000D"
+					item: "gtceu:titanian_core_ice_dust"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6200EB0000000008"]
+			description: [
+				"Oberon's sand contains a magnetic fraction. Leach it with Ionian oleum for alloying and spin-sensitive electronics."
+			]
+			id: "6200EB000000000E"
+			title: "Oberonian Magnetic Sand"
+			tasks: [
+				{
+					id: "6200EB000000000F"
+					dimension: "gcyr:oberon"
+					type: "dimension"
+				}
+				{
+					id: "6200EB0000000010"
+					item: "gtceu:oberonian_magnetic_sand_dust"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6200EB0000000005"]
+			description: [
+				"Run a second orbital sampling site at Neptune. Keep its output separate from the Uranian condensate."
+			]
+			id: "6200EB0000000011"
+			title: "Neptunian Cloud Deck"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB0000000012"
+					dimension: "gcyr:neptune_orbit"
+					type: "dimension"
+				}
+				{
+					id: "6200EB0000000013"
+					fluid: "gtceu:neptunian_cloud_condensate"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:neptunian_cloud_condensate" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6200EB0000000011"]
+			description: [
+				"Triton's ice and Neptune's condensate supply different fractions of the ammonia pressure cycle."
+			]
+			id: "6200EB0000000014"
+			title: "Triton Nitride Ice"
+			tasks: [
+				{
+					id: "6200EB0000000015"
+					dimension: "gcyr:triton"
+					type: "dimension"
+				}
+				{
+					id: "6200EB0000000016"
+					item: "gtceu:triton_nitride_ice_dust"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+	]
+	subtitle: ["The Ice-Giant Survey"]
+	title: "Herschel and Le Verrier"
+}

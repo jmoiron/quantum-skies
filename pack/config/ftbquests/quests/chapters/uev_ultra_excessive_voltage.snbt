@@ -1,0 +1,260 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "uev_ultra_excessive_voltage"
+	group: "693226878D58638A"
+	icon: "gtceu:uev_machine_hull"
+	id: "6200EB0000000051"
+	order_index: 10
+	quest_links: [
+		{
+			id: "6200EB000000006F"
+			linked_quest: "6200EB0000000045"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			id: "6200EB0000000070"
+			linked_quest: "6200EB0000000048"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6200EB0000000071"
+			linked_quest: "6200EB0000000042"
+			x: -2.0d
+			y: 1.5d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["6200EB0000000045", "6200EB0000000048"]
+			description: [
+				"Build a UEV energy hatch and a UHV transformer on your UHV line. Put the transformer in step-up mode and give it four UHV amps. One way to supply it is four independently fed UV step-up transformers on a UHV-rated trunk. Use Stellar Flux Conductor on the UEV side. Add a UEV hatch to the chamber, compressor, assembly line, and eventually the observatory."
+			]
+			id: "6200EB0000000052"
+			title: "Four UHV Amps"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB0000000053"
+					item: "gtceu:uev_machine_hull"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000054"
+					item: "gtceu:uev_energy_input_hatch"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000055"
+					item: "gtceu:uhv_transformer_1a"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000052", "6200EB0000000042"]
+			description: [
+				"Use neutron seeds, neutronium, a fresh charge of plasma and metallic hydrogen to sustain the chamber's first UEV reaction. Split the degenerate fluid from the mass-defect residue. Centrifuge the residue to recover a fraction of the isotope and neutronium feed."
+			]
+			id: "6200EB0000000056"
+			title: "Degenerate Matter"
+			tasks: [
+				{
+					id: "6200EB0000000057"
+					fluid: "gtceu:degenerate_neutron_fluid"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:degenerate_neutron_fluid" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+				{
+					id: "6200EB0000000058"
+					item: "gtceu:mass_defect_residue_dust"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000056"]
+			description: [
+				"Stabilize the degenerate fluid in the UEV-powered compressor with both superionic phases. Reserve some unquenched fluid for the circuit line and observatory."
+			]
+			id: "6200EB0000000059"
+			title: "Cosmic Neutronium"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB000000005A"
+					item: "gtceu:cosmic_neutronium_ingot"
+					type: "item"
+				}
+				{
+					id: "6200EB000000005B"
+					item: "gtceu:cosmic_neutronium_plate"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000059"]
+			description: [
+				"Write logic into the Cosmic Neutronium lattice, then use cosmic SMDs and a spintronic board to assemble an eight-chip batch of UEV processors."
+			]
+			id: "6200EB000000005C"
+			title: "Cosmic Computing"
+			tasks: [
+				{
+					id: "6200EB000000005D"
+					item: "gtceu:uev_circuit_assembler"
+					type: "item"
+				}
+				{
+					id: "6200EB000000005E"
+					item: "kubejs:cosmic_logic_die"
+					type: "item"
+				}
+				{
+					id: "6200EB000000005F"
+					item: "gtnn:cosmic_processor"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB000000005C"]
+			description: [
+				"Upgrade UHV hardware using Cosmic Neutronium and native Cosmic Processors. Research each UHV part before loading the UEV assembly line."
+			]
+			id: "6200EB0000000060"
+			title: "Precision at UEV"
+			tasks: [
+				{
+					id: "6200EB0000000061"
+					item: "gtceu:uev_sensor"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000062"
+					item: "gtceu:uev_emitter"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000063"
+					item: "gtceu:uev_field_generator"
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB0000000060"]
+			description: [
+				"Phase-match a bank of UEV sensors and fusion glass to open a clean measurement window."
+			]
+			id: "6200EB0000000064"
+			title: "Gravitational Aperture"
+			tasks: [
+				{
+					id: "6200EB0000000065"
+					item: "kubejs:observatory_aperture"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6200EB0000000060"]
+			description: [
+				"Lock the interferometer clock to a bank of UEV emitters and cosmic logic dies."
+			]
+			id: "6200EB0000000066"
+			title: "Gravitational Clock"
+			tasks: [
+				{
+					id: "6200EB0000000067"
+					item: "kubejs:observatory_clock"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000060"]
+			description: [
+				"Use UEV fields to hold the reference baseline steady long enough to measure a displacement."
+			]
+			id: "6200EB0000000068"
+			title: "Gravitational Baseline"
+			tasks: [
+				{
+					id: "6200EB0000000069"
+					item: "kubejs:observatory_baseline"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6200EB0000000064", "6200EB0000000066", "6200EB0000000068"]
+			description: [
+				"Research the cosmic logic die and assemble the controller with one of each instrument. Make a second set for the observation run. Build the observatory in Proxima b orbit. Supply three independent fluid inputs, a UEV power line, and an item bus."
+			]
+			id: "6200EB000000006A"
+			title: "Gravitational Observatory"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB000000006B"
+					item: "gtceu:gravitational_observatory"
+					type: "item"
+				}
+				{
+					id: "6200EB000000006C"
+					item: "kubejs:gravitational_casing"
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB000000006A"]
+			description: [
+				"Load a blank data module, cosmic processors, the three instrument modules and 16 buckets each of neutron-rich plasma, superionic water and superionic ammonia. Maintain UEV for five minutes."
+				""
+				"The displacement trace points to the same sky you remember and a gravitational well beyond Proxima. You now have a bearing for a future expedition."
+			]
+			id: "6200EB000000006D"
+			title: "The Homeward Ephemeris"
+			shape: "heart"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB000000006E"
+					item: "kubejs:homeward_ephemeris"
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["A bearing for home"]
+	title: "[&aUEV&r] Ultra Excessive Voltage"
+}

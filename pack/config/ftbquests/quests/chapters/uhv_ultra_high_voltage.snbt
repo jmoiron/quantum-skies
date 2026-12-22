@@ -1,0 +1,417 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "uhv_ultra_high_voltage"
+	group: "693226878D58638A"
+	icon: "gtceu:uhv_machine_hull"
+	id: "6200EB0000000019"
+	order_index: 9
+	quest_links: [
+		{
+			id: "6200EB000000004D"
+			linked_quest: "6200EB0000000005"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6200EB000000004E"
+			linked_quest: "6200EB000000000B"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			id: "6200EB000000004F"
+			linked_quest: "6200EB0000000014"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "6200EB0000000050"
+			linked_quest: "6200EB000000000E"
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["6200EB0000000005", "4C73AD46B5A75CAE"]
+			description: [
+				"Research the Sampling Array at the Research Station. Build the compressor with stable titanium casing, fusion glass, and a fusion coil. Give it separate output tanks for each fluid. Upgrade its energy hatch again as you move into UHV and UEV."
+			]
+			id: "6200EB000000001A"
+			title: "Superionic Phase Compressor"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB000000001B"
+					item: "gtceu:phase_compressor"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB000000001A", "6200EB000000000B"]
+			description: [
+				"Compress water and Uranian condensate around Titanian ice. Route hydrogen from this recipe toward the metallic hydrogen line."
+			]
+			id: "6200EB000000001C"
+			title: "A Lattice That Flows"
+			tasks: [
+				{
+					id: "6200EB000000001D"
+					fluid: "gtceu:superionic_water"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:superionic_water" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6200EB000000001A", "6200EB0000000014"]
+			description: [
+				"Triton ice and Neptune condensate meet ammonia and Jovian ammonium hydrosulfide. Pull out the hydrogen sulfide so it cannot stall the pressure cycle."
+			]
+			id: "6200EB000000001E"
+			title: "The Ammonia Pressure Cycle"
+			tasks: [
+				{
+					id: "6200EB000000001F"
+					fluid: "gtceu:superionic_ammonia"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:superionic_ammonia" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB000000001A", "6200EB000000000E"]
+			description: [
+				"Use oleum from the Ionian sulfur chain. The leach returns sulfuric acid to that supply line."
+			]
+			id: "6200EB0000000020"
+			title: "Oberonian Leachate"
+			tasks: [
+				{
+					id: "6200EB0000000021"
+					item: "gtceu:ferrimagnetic_concentrate_dust"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6200EB000000001C", "6200EB000000001E", "6200EB0000000020"]
+			description: [
+				"Blend the magnetic concentrate with Saturn ring silicate, trinium and naquadria. Press the precursor with both superionic fluids. Return the recovered water and ammonia to their feed lines."
+			]
+			id: "6200EB0000000022"
+			title: "Quantium"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB0000000023"
+					item: "gtceu:quantium_ingot"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000024"
+					item: "kubejs:phase_lock_cell"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000025"
+					item: "kubejs:phase_pressure_casing"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000022"]
+			description: [
+				"Etch the optical board with oleum and engrave neutronium wafers into photoelectron SoCs. The optical IMC board and UV optical processor become the UHV Optical Assembly."
+			]
+			id: "6200EB0000000026"
+			title: "Light Between Boards"
+			tasks: [
+				{
+					id: "6200EB0000000027"
+					item: "gtnn:photoelectron_soc"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000028"
+					item: "gtnn:optical_imc_board"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000029"
+					item: "gtnn:optical_processor"
+					type: "item"
+				}
+				{
+					id: "6200EB000000002A"
+					item: "gtnn:optical_assembly"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB0000000026"]
+			description: [
+				"Build the first UHV hatch on a UV assembly line. A UV transformer in step-up mode takes four amps of UV and outputs one amp of UHV. Connect its high side to the hatch using Ruthenium Trinium Americium Neutronate superconducting wire. The transformer needs sustained UV generation and storage."
+			]
+			id: "6200EB000000002B"
+			title: "Four UV Amps"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB000000002C"
+					item: "gtceu:uhv_machine_hull"
+					type: "item"
+				}
+				{
+					id: "6200EB000000002D"
+					item: "gtceu:uhv_energy_input_hatch"
+					type: "item"
+				}
+				{
+					id: "6200EB000000002E"
+					item: "gtceu:uv_transformer_1a"
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB000000002B", "6200EB0000000022"]
+			description: [
+				"Put the UHV hatch on the Phase Compressor and use a reusable Phase-Lock Cell to compress hydrogen with superionic ammonia. Send the metallic phase to an isolated tank. Motors, electronics, rocket hardware and orbital collection all draw from it."
+			]
+			id: "6200EB000000002F"
+			title: "Metallic Hydrogen"
+			tasks: [
+				{
+					id: "6200EB0000000030"
+					fluid: "gtceu:metallic_hydrogen"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:metallic_hydrogen" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6200EB000000002F"]
+			description: [
+				"Research the corresponding UV parts. Upgrade the assemblies with Quantium, optical control and metallic hydrogen. Set up UHV Voltage for both the VAB and your assembly line."
+			]
+			id: "6200EB0000000031"
+			title: "UHV Drive and Field Hardware"
+			tasks: [
+				{
+					id: "6200EB0000000032"
+					item: "gtceu:uhv_electric_motor"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000033"
+					item: "gtceu:uhv_electric_pump"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000034"
+					item: "gtceu:uhv_sensor"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000035"
+					item: "gtceu:uhv_field_generator"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000036"
+					item: "gtceu:uhv_robot_arm"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6200EB0000000031"]
+			description: [
+				"Upgrade Stellar hardware in a UHV-powered Vehicle Assembly Building. Load the Galactic rocket with UDMH rocket fuel. Pack a sampling array, stellar head, power, oleum and metallic hydrogen for the two Proxima sites."
+			]
+			id: "6200EB0000000037"
+			title: "Galactic Rocketry"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB0000000038"
+					item: "gcyrextras:galactic_rocket_motor"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000039"
+					item: "gcyrextras:galactic_fuel_tank"
+					type: "item"
+				}
+				{
+					id: "6200EB000000003A"
+					item: "kubejs:stellar_sampling_head"
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000037"]
+			description: [
+				"Run a UHV Planetary Sampling Array on the surface using the stellar head and oleum. Centrifuge the regolith, then press isotope targets in the Phase Compressor."
+			]
+			id: "6200EB000000003B"
+			title: "Proxima b"
+			tasks: [
+				{
+					id: "6200EB000000003C"
+					dimension: "gcyr:proxima_centauri_b"
+					type: "dimension"
+				}
+				{
+					id: "6200EB000000003D"
+					item: "gtceu:proximian_irradiated_regolith_dust"
+					type: "item"
+				}
+				{
+					id: "6200EB000000003E"
+					item: "kubejs:proximian_isotope_target"
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB0000000037"]
+			description: [
+				"Collect stellar wind with a second UHV array in Proxima b orbit. Feed it metallic hydrogen. Establish a way to export the condensate and resupply both sites."
+			]
+			id: "6200EB000000003F"
+			title: "The Red Dwarf's Wind"
+			tasks: [
+				{
+					id: "6200EB0000000040"
+					dimension: "gcyr:proxima_centauri_b_orbit"
+					type: "dimension"
+				}
+				{
+					id: "6200EB0000000041"
+					fluid: "gtceu:stellar_wind_condensate"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:stellar_wind_condensate" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6200EB000000003B", "6200EB000000003F"]
+			description: [
+				"Research the isotope target, then build the chamber with Quantium Pressure Casings, fusion coils and fusion glass. Energize the wind with an isotope target and use that plasma to seed neutron condensate or produce spin memory."
+			]
+			id: "6200EB0000000042"
+			title: "Stellar Nucleosynthesis"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6200EB0000000043"
+					item: "gtceu:stellar_nucleosynthesis_chamber"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000044"
+					item: "kubejs:neutron_seed"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0000000042"]
+			description: [
+				"Press neutron seeds, Quantium and UHV superconductor into a new UEV-rated conductor. Use its wire on the high side of the next step-up transformer."
+			]
+			id: "6200EB0000000045"
+			title: "Stellar Flux Conductor"
+			tasks: [
+				{
+					id: "6200EB0000000046"
+					item: "gtceu:stellar_flux_conductor_ingot"
+					type: "item"
+				}
+				{
+					id: "6200EB0000000047"
+					item: "gtceu:stellar_flux_conductor_single_wire"
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB0000000042", "6200EB0000000045"]
+			description: [
+				"Make spin-sensitive dies from isotope targets, photoelectron chips and neutron-rich plasma. Combine them with the spintronic boards and SMDs in a UHV Circuit Assembler to produce UHV processors and UEV assemblies."
+			]
+			id: "6200EB0000000048"
+			title: "Spintronic Memory"
+			tasks: [
+				{
+					id: "6200EB0000000049"
+					item: "gtceu:uhv_circuit_assembler"
+					type: "item"
+				}
+				{
+					id: "6200EB000000004A"
+					item: "kubejs:spin_memory_die"
+					type: "item"
+				}
+				{
+					id: "6200EB000000004B"
+					item: "gtnn:spintronic_processor"
+					type: "item"
+				}
+				{
+					id: "6200EB000000004C"
+					item: "gtnn:spintronic_assembly"
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["Beyond the heliopause"]
+	title: "[&4UHV&r] Ultra High Voltage"
+}
