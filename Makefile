@@ -106,6 +106,12 @@ push-kubejs:
 	-rm -rf "${INSTALLPATH}/kubejs"
 	-cp -r pack/kubejs "${INSTALLPATH}/kubejs"
 
+.PHONY: push-quests
+push-quests:
+	mkdir -p "${INSTALLPATH}/config/ftbquests"
+	rm -rf "${INSTALLPATH}/config/ftbquests/quests"
+	cp -r pack/config/ftbquests/quests "${INSTALLPATH}/config/ftbquests/quests"
+
 preBuild:
 	-rm -rf build/config/*
 	-rm -rf build/kubejs/*
