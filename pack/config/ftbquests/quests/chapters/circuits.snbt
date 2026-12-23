@@ -657,27 +657,35 @@
 			y: 2.25d
 		}
 		{
-			dependencies: ["22E98E11F8966F4B", "7686896A5EB9F693", "665101FF22A5A8D5"]
+			dependencies: [
+				"22E98E11F8966F4B"
+				"7686896A5EB9F693"
+				"665101FF22A5A8D5"
+			]
 			description: ["Mix stem cells and Saturn ring silicate with Titan hydrocarbon tholin and sterile growth medium in a ZPM Large Chemical Reactor."]
 			id: "6200EB0100000001"
+			tasks: [{
+				consume_fluid: "FALSE"
+				fluid: "gtceu:protoplasmic_gel"
+				fluids: [{
+					Amount: 1000
+					FluidName: "gtceu:protoplasmic_gel"
+				}]
+				id: "6200EB0100000008"
+				type: "ftbq_better_fluids:fluid_plus"
+			}]
 			title: "Protoplasmic Gel"
-			tasks: [
-				{
-					id: "6200EB0100000008"
-					fluid: "gtceu:protoplasmic_gel"
-					consume_fluid: "FALSE"
-					fluids: [{ Amount: 1000, FluidName: "gtceu:protoplasmic_gel" }]
-					type: "ftbq_better_fluids:fluid_plus"
-				}
-			]
 			x: -4.125d
-			y: 6.750d
+			y: 6.75d
 		}
 		{
-			dependencies: ["6200EB0100000001", "099A22D915371988", "7218EC6E06DE085F"]
+			dependencies: [
+				"6200EB0100000001"
+				"099A22D915371988"
+				"7218EC6E06DE085F"
+			]
 			description: ["Coat a Wetware board in living gel and laminate it with Kapton-E. Etch osmium traces using oleum. Return the recovered acid to your sulfur line."]
 			id: "6200EB0100000002"
-			title: "Gooware Substrate"
 			tasks: [
 				{
 					id: "6200EB0100000009"
@@ -690,6 +698,7 @@
 					type: "item"
 				}
 			]
+			title: "Gooware Substrate"
 			x: -1.875d
 			y: 5.625d
 		}
@@ -697,74 +706,74 @@
 			dependencies: ["6200EB0100000001"]
 			description: ["Suspend an Advanced SoC and stem cells in the gel on a silicon carbide carrier. Make these in parallel with the boards."]
 			id: "6200EB0100000003"
+			tasks: [{
+				id: "6200EB010000000B"
+				item: "gtnn:intravital_soc"
+				type: "item"
+			}]
 			title: "Intravital SoC"
-			tasks: [
-				{
-					id: "6200EB010000000B"
-					item: "gtnn:intravital_soc"
-					type: "item"
-				}
-			]
-			x: 3.750d
-			y: 6.750d
+			x: 3.75d
+			y: 6.75d
 		}
 		{
-			dependencies: ["6200EB0100000002", "6200EB0100000003", "68F17F12F1CA7F41"]
+			dependencies: [
+				"6200EB0100000002"
+				"6200EB0100000003"
+				"68F17F12F1CA7F41"
+			]
 			description: ["Mount the Intravital SoCs alongside a Wetware Processor for the first GT-- Gooware circuit. It is rated for ZPM."]
 			id: "6200EB0100000004"
+			tasks: [{
+				id: "6200EB010000000C"
+				item: "gtnn:gooware_processor"
+				type: "item"
+			}]
 			title: "Gooware Processor"
-			tasks: [
-				{
-					id: "6200EB010000000C"
-					item: "gtnn:gooware_processor"
-					type: "item"
-				}
-			]
-			x: 8.250d
+			x: 8.25d
 			y: 5.625d
 		}
 		{
 			dependencies: ["6200EB0100000004"]
 			description: ["Join four processors using fiber and another dose of gel. This UV circuit can be made at ZPM and provides the control stage for optical IMC boards."]
 			id: "6200EB0100000005"
+			tasks: [{
+				id: "6200EB010000000D"
+				item: "gtnn:gooware_assembly"
+				type: "item"
+			}]
 			title: "Gooware Assembly"
-			tasks: [
-				{
-					id: "6200EB010000000D"
-					item: "gtnn:gooware_assembly"
-					type: "item"
-				}
-			]
 			x: 9.375d
 			y: 5.625d
 		}
 		{
-			dependencies: ["6200EB0100000005", "345EB2C11A6B5C8E"]
+			dependencies: [
+				"6200EB0100000005"
+				"345EB2C11A6B5C8E"
+			]
 			description: ["Research the assembly. A UV Assembly Line can produce this UHV circuit for recipes that accept any UHV circuit."]
 			id: "6200EB0100000006"
+			tasks: [{
+				id: "6200EB010000000E"
+				item: "gtnn:gooware_computer"
+				type: "item"
+			}]
 			title: "Gooware Computer"
-			tasks: [
-				{
-					id: "6200EB010000000E"
-					item: "gtnn:gooware_computer"
-					type: "item"
-				}
-			]
-			x: 10.500d
+			x: 10.5d
 			y: 5.625d
 		}
 		{
-			dependencies: ["6200EB0100000006", "6200EB000000002B"]
+			dependencies: [
+				"6200EB0100000006"
+				"6200EB000000002B"
+			]
 			description: ["Research the computer. A UHV Assembly Line can make this UEV circuit using Phase-Lock Cells and Quantium."]
 			id: "6200EB0100000007"
+			tasks: [{
+				id: "6200EB010000000F"
+				item: "gtnn:gooware_mainframe"
+				type: "item"
+			}]
 			title: "Gooware Mainframe"
-			tasks: [
-				{
-					id: "6200EB010000000F"
-					item: "gtnn:gooware_mainframe"
-					type: "item"
-				}
-			]
 			x: 11.625d
 			y: 5.625d
 		}

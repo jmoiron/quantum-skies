@@ -28,24 +28,24 @@
 		{
 			id: "6200EB010000003F"
 			linked_quest: "6200EB010000001A"
-			x: 3.000d
-			y: 6.000d
+			x: -0.5d
+			y: 1.5d
 		}
 		{
 			id: "6200EB0100000040"
 			linked_quest: "6200EB010000001B"
-			x: 2.000d
-			y: -2.000d
+			x: -0.5d
+			y: -1.5d
 		}
 	]
 	quests: [
 		{
-			dependencies: ["6200EB0000000045", "6200EB0000000048"]
-			description: [
-				"Build a UEV energy hatch and a UHV transformer on your UHV line. Put the transformer in step-up mode and give it four UHV amps. One way to supply it is four independently fed UV step-up transformers on a UHV-rated trunk. Use Stellar Flux Conductor on the UEV side. Add a UEV hatch to the chamber, compressor, assembly line, and eventually the observatory."
+			dependencies: [
+				"6200EB0000000045"
+				"6200EB0000000048"
 			]
+			description: ["Build a UEV energy hatch and a UHV transformer on your UHV line. Put the transformer in step-up mode and give it four UHV amps. One way to supply it is four independently fed UV step-up transformers on a UHV-rated trunk. Use Stellar Flux Conductor on the UEV side. Add a UEV hatch to the chamber, compressor, assembly line, and eventually the observatory."]
 			id: "6200EB0000000052"
-			title: "Four UHV Amps"
 			shape: "gear"
 			size: 1.5d
 			tasks: [
@@ -65,20 +65,26 @@
 					type: "item"
 				}
 			]
-			x: 0.000d
-			y: 0.000d
+			title: "Four UHV Amps"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6200EB0000000052", "6200EB010000001B"]
+			dependencies: [
+				"6200EB0000000052"
+				"6200EB010000001B"
+			]
 			description: ["Sustain the first UEV reaction with neutron seeds, neutronium, metallic hydrogen and fresh plasma. Keep the degenerate fluid in its own line."]
 			id: "6200EB0000000056"
-			title: "Degenerate Matter"
 			tasks: [
 				{
-					id: "6200EB0000000057"
-					fluid: "gtceu:degenerate_neutron_fluid"
 					consume_fluid: "FALSE"
-					fluids: [{ Amount: 1000, FluidName: "gtceu:degenerate_neutron_fluid" }]
+					fluid: "gtceu:degenerate_neutron_fluid"
+					fluids: [{
+						Amount: 1000
+						FluidName: "gtceu:degenerate_neutron_fluid"
+					}]
+					id: "6200EB0000000057"
 					type: "ftbq_better_fluids:fluid_plus"
 				}
 				{
@@ -87,16 +93,14 @@
 					type: "item"
 				}
 			]
-			x: 3.000d
-			y: 0.000d
+			title: "Degenerate Matter"
+			x: 1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6200EB0000000056"]
-			description: [
-				"Stabilize the degenerate fluid in the UEV-powered compressor with both superionic phases. Reserve some unquenched fluid for the circuit line and observatory."
-			]
+			description: ["Stabilize the degenerate fluid in the UEV-powered compressor with both superionic phases. Reserve some unquenched fluid for the circuit line and observatory."]
 			id: "6200EB0000000059"
-			title: "Cosmic Neutronium"
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -111,29 +115,34 @@
 					type: "item"
 				}
 			]
-			x: 6.000d
-			y: 0.000d
+			title: "Cosmic Neutronium"
+			x: 3.0d
+			y: -1.5d
 		}
 		{
-			dependencies: ["6200EB0100000037", "6200EB0100000038"]
+			dependencies: [
+				"6200EB0100000037"
+				"6200EB0100000038"
+			]
 			description: ["Assemble cosmic dies and SMDs onto printed spintronic boards. Each run yields eight UEV processors."]
 			id: "6200EB000000005C"
+			tasks: [{
+				id: "6200EB000000005F"
+				item: "gtnn:cosmic_processor"
+				type: "item"
+			}]
 			title: "Cosmic Computing"
-			tasks: [
-				{
-					id: "6200EB000000005F"
-					item: "gtnn:cosmic_processor"
-					type: "item"
-				}
-			]
-			x: 10.000d
-			y: -2.500d
+			x: 4.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["6200EB0100000039", "6200EB010000003A", "6200EB010000003B"]
+			dependencies: [
+				"6200EB0100000039"
+				"6200EB010000003A"
+				"6200EB010000003B"
+			]
 			description: ["The three precision components come from separate research jobs and can run in parallel."]
 			id: "6200EB0000000060"
-			title: "Precision at UEV"
 			tasks: [
 				{
 					id: "6200EB0000000061"
@@ -151,103 +160,106 @@
 					type: "item"
 				}
 			]
-			x: 12.000d
-			y: -0.500d
+			title: "Precision at UEV"
+			x: 6.0d
+			y: -4.5d
 		}
 		{
-			dependencies: ["6200EB0100000039", "6200EB0100000038"]
-			description: [
-				"Phase-match a bank of UEV sensors and fusion glass to open a clean measurement window."
+			dependencies: [
+				"6200EB0100000039"
+				"6200EB0100000038"
 			]
+			description: ["Phase-match a bank of UEV sensors and fusion glass to open a clean measurement window."]
 			id: "6200EB0000000064"
+			tasks: [{
+				id: "6200EB0000000065"
+				item: "kubejs:observatory_aperture"
+				type: "item"
+			}]
 			title: "Gravitational Aperture"
-			tasks: [
-				{
-					id: "6200EB0000000065"
-					item: "kubejs:observatory_aperture"
-					type: "item"
-				}
-			]
-			x: 15.000d
-			y: -5.000d
+			x: 9.0d
+			y: -4.5d
 		}
 		{
-			dependencies: ["6200EB010000003A", "6200EB0100000037", "6200EB0100000038"]
-			description: [
-				"Lock the interferometer clock to a bank of UEV emitters and cosmic logic dies."
+			dependencies: [
+				"6200EB010000003A"
+				"6200EB0100000037"
+				"6200EB0100000038"
 			]
+			description: ["Lock the interferometer clock to a bank of UEV emitters and cosmic logic dies."]
 			id: "6200EB0000000066"
+			tasks: [{
+				id: "6200EB0000000067"
+				item: "kubejs:observatory_clock"
+				type: "item"
+			}]
 			title: "Gravitational Clock"
-			tasks: [
-				{
-					id: "6200EB0000000067"
-					item: "kubejs:observatory_clock"
-					type: "item"
-				}
-			]
-			x: 15.000d
-			y: 0.000d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["6200EB010000003B", "6200EB0100000038"]
-			description: [
-				"Use UEV fields to hold the reference baseline steady long enough to measure a displacement."
+			dependencies: [
+				"6200EB010000003B"
+				"6200EB0100000038"
 			]
+			description: ["Use UEV fields to hold the reference baseline steady long enough to measure a displacement."]
 			id: "6200EB0000000068"
+			tasks: [{
+				id: "6200EB0000000069"
+				item: "kubejs:observatory_baseline"
+				type: "item"
+			}]
 			title: "Gravitational Baseline"
-			tasks: [
-				{
-					id: "6200EB0000000069"
-					item: "kubejs:observatory_baseline"
-					type: "item"
-				}
-			]
-			x: 15.000d
-			y: 5.000d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6200EB0000000064", "6200EB0000000066", "6200EB0000000068", "6200EB010000003C"]
+			dependencies: [
+				"6200EB0000000064"
+				"6200EB0000000066"
+				"6200EB0000000068"
+				"6200EB010000003C"
+			]
 			description: ["Research the logic die and spend one set of instruments on the controller. Form the interferometer in Proxima orbit with the open baseline between the two raised stations. Place the three fluid input hatches and the UEV power hatch in its service casing."]
 			id: "6200EB000000006A"
-			title: "Gravitational Observatory"
 			shape: "gear"
 			size: 1.5d
-			tasks: [
-				{
-					id: "6200EB000000006B"
-					item: "gtceu:gravitational_observatory"
-					type: "item"
-				}
-			]
-			x: 18.000d
-			y: 0.000d
+			tasks: [{
+				id: "6200EB000000006B"
+				item: "gtceu:gravitational_observatory"
+				type: "item"
+			}]
+			title: "Gravitational Observatory"
+			x: 8.25d
+			y: -2.25d
 		}
 		{
-			dependencies: ["6200EB000000006A", "6200EB010000003D", "6200EB010000003E"]
+			dependencies: [
+				"6200EB000000006A"
+				"6200EB010000003D"
+				"6200EB010000003E"
+			]
 			description: [
 				"Load a blank data module, cosmic processors, the three instrument modules and 16 buckets each of neutron-rich plasma, superionic water and superionic ammonia. Maintain UEV for five minutes."
 				""
 				"The displacement trace points to the same sky you remember and a gravitational well beyond Proxima. You now have a bearing for a future expedition."
 			]
 			id: "6200EB000000006D"
-			title: "The Homeward Ephemeris"
 			shape: "heart"
 			size: 1.5d
-			tasks: [
-				{
-					id: "6200EB000000006E"
-					item: "kubejs:homeward_ephemeris"
-					type: "item"
-				}
-			]
-			x: 20.500d
-			y: 1.500d
+			tasks: [{
+				id: "6200EB000000006E"
+				item: "kubejs:homeward_ephemeris"
+				type: "item"
+			}]
+			title: "The Homeward Ephemeris"
+			x: 12.0d
+			y: -2.25d
 		}
 		{
 			dependencies: ["6200EB0000000056"]
 			description: ["Recover part of the Isotope and Neutronium feed from the collapse residue in a centrifuge."]
 			id: "6200EB0100000036"
-			title: "Close the Isotope Loop"
 			tasks: [
 				{
 					id: "6200EB0100000041"
@@ -260,29 +272,27 @@
 					type: "item"
 				}
 			]
-			x: 5.000d
-			y: -3.000d
+			title: "Close the Isotope Loop"
+			x: 1.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6200EB0000000059"]
 			description: ["Write spin memory into Cosmic Neutronium foil using the Stellar Nucleosynthesis Chamber."]
 			id: "6200EB0100000037"
+			tasks: [{
+				id: "6200EB0100000043"
+				item: "kubejs:cosmic_logic_die"
+				type: "item"
+			}]
 			title: "Cosmic Logic Die"
-			tasks: [
-				{
-					id: "6200EB0100000043"
-					item: "kubejs:cosmic_logic_die"
-					type: "item"
-				}
-			]
-			x: 8.000d
-			y: -4.000d
+			x: 3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6200EB0000000059"]
 			description: ["Upgrade Spintronic SMDs with Cosmic Neutronium and other collapse products. Fit a UEV Circuit Assembler for the processor run."]
 			id: "6200EB0100000038"
-			title: "Cosmic Surface Mounts"
 			tasks: [
 				{
 					id: "6200EB0100000044"
@@ -305,74 +315,71 @@
 					type: "item"
 				}
 			]
-			x: 8.000d
-			y: 1.750d
+			title: "Cosmic Surface Mounts"
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6200EB000000005C"]
 			description: ["Research the UHV sensor and produce the upgraded sensor bank for the aperture."]
 			id: "6200EB0100000039"
+			tasks: [{
+				id: "6200EB0100000048"
+				item: "gtceu:uev_sensor"
+				type: "item"
+			}]
 			title: "UEV Sensor"
-			tasks: [
-				{
-					id: "6200EB0100000048"
-					item: "gtceu:uev_sensor"
-					type: "item"
-				}
-			]
-			x: 12.000d
-			y: -5.000d
+			x: 4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6200EB000000005C"]
 			description: ["Research the UHV emitter and produce the upgraded emitter bank for the clock."]
 			id: "6200EB010000003A"
+			tasks: [{
+				id: "6200EB0100000049"
+				item: "gtceu:uev_emitter"
+				type: "item"
+			}]
 			title: "UEV Emitter"
-			tasks: [
-				{
-					id: "6200EB0100000049"
-					item: "gtceu:uev_emitter"
-					type: "item"
-				}
-			]
-			x: 12.000d
-			y: 1.750d
+			x: 7.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6200EB000000005C"]
 			description: ["Research the UHV field generator and produce the upgraded field hardware for the baseline."]
 			id: "6200EB010000003B"
+			tasks: [{
+				id: "6200EB010000004A"
+				item: "gtceu:uev_field_generator"
+				type: "item"
+			}]
 			title: "UEV Field Generator"
-			tasks: [
-				{
-					id: "6200EB010000004A"
-					item: "gtceu:uev_field_generator"
-					type: "item"
-				}
-			]
-			x: 12.000d
-			y: 5.000d
+			x: 6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6200EB0000000059"]
 			description: ["Reinforce Quantium Pressure Casings with Cosmic Neutronium and Stellar Flux wire. Stock enough for both the controller recipe and the orbital structure."]
 			id: "6200EB010000003C"
+			tasks: [{
+				id: "6200EB010000004B"
+				item: "kubejs:gravitational_casing"
+				type: "item"
+			}]
 			title: "Gravitational Containment"
-			tasks: [
-				{
-					id: "6200EB010000004B"
-					item: "kubejs:gravitational_casing"
-					type: "item"
-				}
-			]
-			x: 13.000d
-			y: 7.500d
+			x: 6.0d
+			y: 1.5d
 		}
 		{
-			dependencies: ["6200EB0000000064", "6200EB0000000066", "6200EB0000000068", "6200EB000000006A"]
+			dependencies: [
+				"6200EB0000000064"
+				"6200EB0000000066"
+				"6200EB0000000068"
+				"6200EB000000006A"
+			]
 			description: ["Once the controller is built, have a second set of instruments ready for its input bus. The observation run keeps these instruments intact."]
 			id: "6200EB010000003D"
-			title: "Keep the Instruments"
 			tasks: [
 				{
 					id: "6200EB010000004C"
@@ -390,39 +397,52 @@
 					type: "item"
 				}
 			]
-			x: 17.500d
-			y: 3.000d
+			title: "Keep the Instruments"
+			x: 9.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6200EB0000000052", "6200EB010000001A"]
+			dependencies: [
+				"6200EB0000000052"
+				"6200EB010000001A"
+			]
 			description: ["Bring the plasma and both superionic streams to Proxima orbit. Stage 16 buckets of each in separate tanks before starting the observation."]
 			id: "6200EB010000003E"
-			title: "Orbital Fluid Manifold"
 			tasks: [
 				{
-					id: "6200EB010000004F"
+					consume_fluid: "FALSE"
 					fluid: "gtceu:neutron_rich_plasma"
-					consume_fluid: "FALSE"
-					fluids: [{ Amount: 1000, FluidName: "gtceu:neutron_rich_plasma" }]
+					fluids: [{
+						Amount: 1000
+						FluidName: "gtceu:neutron_rich_plasma"
+					}]
+					id: "6200EB010000004F"
 					type: "ftbq_better_fluids:fluid_plus"
 				}
 				{
-					id: "6200EB0100000050"
+					consume_fluid: "FALSE"
 					fluid: "gtceu:superionic_water"
-					consume_fluid: "FALSE"
-					fluids: [{ Amount: 1000, FluidName: "gtceu:superionic_water" }]
+					fluids: [{
+						Amount: 1000
+						FluidName: "gtceu:superionic_water"
+					}]
+					id: "6200EB0100000050"
 					type: "ftbq_better_fluids:fluid_plus"
 				}
 				{
-					id: "6200EB0100000051"
-					fluid: "gtceu:superionic_ammonia"
 					consume_fluid: "FALSE"
-					fluids: [{ Amount: 1000, FluidName: "gtceu:superionic_ammonia" }]
+					fluid: "gtceu:superionic_ammonia"
+					fluids: [{
+						Amount: 1000
+						FluidName: "gtceu:superionic_ammonia"
+					}]
+					id: "6200EB0100000051"
 					type: "ftbq_better_fluids:fluid_plus"
 				}
 			]
-			x: 16.500d
-			y: 6.000d
+			title: "Orbital Fluid Manifold"
+			x: 9.0d
+			y: 1.5d
 		}
 	]
 	subtitle: ["A bearing for home"]
