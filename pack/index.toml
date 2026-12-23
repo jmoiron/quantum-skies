@@ -150,11 +150,11 @@ hash = "6c21545dfd52209ad53ecfc3015bff74a0aedd10b9735c8e1afd7f899012ffd3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/circuits.snbt"
-hash = "1a86ab0382a3dd113c0868253af8c21cbdc9ca2e47ae47a6e9b66b3bd8e0556d"
+hash = "e271b64719c0fa056f7bb5f15ca80953c4420392ec58097fdb39256aef9fe1e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/czpmr_zero_point_module.snbt"
-hash = "f82d403b0d5be319c668f0fd3eea13bb3a12e703bc679cd495694e8e925f5bc2"
+hash = "1e37fd5173ce88625ab56f28734404499a0537bb82e5218655d01ea5ac05a049"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital.snbt"
@@ -170,7 +170,7 @@ hash = "285297ae10e71d354174ecf3176c710563049fa362ba7772dc3d281a81fd49e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ice_giant_survey.snbt"
-hash = "9dc741c2ce8eb0a57fee17d3e7c6a99bf94c41b09d78d804de962dfa9ecb8083"
+hash = "545155c16c2428dad1df4eed9a3720c9b3c406ccd6693283b88d309a8ac68039"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/introduction.snbt"
@@ -214,11 +214,11 @@ hash = "70f674e20cdf4578d5833c8e39cc28a50b39320e1e36be2a747d105222837491"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/uev_ultra_excessive_voltage.snbt"
-hash = "117021295ddfa3172f6a172969c9d79a327cc59f38f1252a4975f1a3fb49893d"
+hash = "4e7bf55a2bd9b82e60f8a565fe02f88b11fa2ee0d81f90bb96c2b4049af94a88"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/uhv_ultra_high_voltage.snbt"
-hash = "df248452a2d3d899f7e0d4ae5dab3550af6eeb68069ae81ffb06c98ce18ccd52"
+hash = "63fc2f748b2df7ff4d71beaa2b508a2b9f5f931329f1f3f8e26380f403dec762"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wooden.snbt"
@@ -529,6 +529,154 @@ file = "kubejs/assets/gtceu/lang/en_us.json"
 hash = "d380effedc1f0b16658b45ea7de56d1250231c0efba06adb2f8814db52259688"
 
 [[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.degenerate_neutron_fluid.png"
+hash = "6934cbbd58cda199ecb3c8ed867a6293a045145d837812cec436ccacc573332d"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.metallic_hydrogen.png"
+hash = "b149b7fff7a994c0c6f644bb86e56fbcb7f7f3733ab07c7d90096b798bd9f2b3"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.neptunian_cloud_condensate.png"
+hash = "ec781f956669372b686786052ad48abc98fd60671ba623ba71b27b2f0e089c18"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.neutron_rich_plasma.png"
+hash = "1021e4cc5d3380fb9446b6d160692563c8898b9d201b00821cbd7cfd84983c36"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.protoplasmic_gel.png"
+hash = "533dc95cbbf572471cbcf3aaa417e17d2a65670e2e7fd1abf22af1009057e38a"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.stellar_wind_condensate.png"
+hash = "ac5b08f5408eeec0eeef76162d32c8eb97e60e8be3804cb92dd6ddd87939596b"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.superionic_ammonia.png"
+hash = "41fc4bcb3a0f3935b81198eee1f054e844ab57c3c137fffd8b04ad97f7a9e913"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.superionic_water.png"
+hash = "0b9f2b8df9dfc3d75c052e4f6f51ba3ee881b761a2abf30fad6b0742c180ce65"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/block/fluids/fluid.uranian_cloud_condensate.png"
+hash = "63b79d123a0cfe036d39450896ed5783ca98e8b86abf8a12df6e7cc96d01331d"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_cryogenic/dust.png"
+hash = "bf90f7f4a0aca5a994676c6701e1f27510587c903826a63ae0c52768dd4d5837"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_cryogenic/dust_small.png"
+hash = "3db8bf76be73d0a0dc2640be77399f06729d580fefe98059b14f9904b39e1385"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_cryogenic/dust_tiny.png"
+hash = "a5b144e330ed62968d06cc80d64962fda455b5829cf0e0fe8a666af96e1101b2"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_flux_metal/dust.png"
+hash = "2693c6f4f15667e540c729650dfb35045adf70a7690171ea982f3cefe2f4491d"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_flux_metal/dust_small.png"
+hash = "95aaec0d365d51659090e55354bafab1784d261871975c044fb60af7c5dcdf9c"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_flux_metal/dust_tiny.png"
+hash = "8cdbe0296de4d1e8c2af289b8e95502937d634d1a594d121276545f2258d1007"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_flux_metal/ingot.png"
+hash = "7505db25e811da8e87e14a693a1bf99c2639d819398b484edc504d318756b8fb"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_flux_metal/nugget.png"
+hash = "55a5b30b717b442c6940216c67455220b9280226f43cd334990fa59e4da997e7"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_neutron_lattice/dust.png"
+hash = "2693c6f4f15667e540c729650dfb35045adf70a7690171ea982f3cefe2f4491d"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_neutron_lattice/dust_small.png"
+hash = "95aaec0d365d51659090e55354bafab1784d261871975c044fb60af7c5dcdf9c"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_neutron_lattice/dust_tiny.png"
+hash = "8cdbe0296de4d1e8c2af289b8e95502937d634d1a594d121276545f2258d1007"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_neutron_lattice/foil.png"
+hash = "aea3e8291f658c32fe55f47f61d02e2215de139568ea7865c745dc2127f5a89a"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_neutron_lattice/ingot.png"
+hash = "7505db25e811da8e87e14a693a1bf99c2639d819398b484edc504d318756b8fb"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_neutron_lattice/nugget.png"
+hash = "55a5b30b717b442c6940216c67455220b9280226f43cd334990fa59e4da997e7"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_neutron_lattice/plate.png"
+hash = "5fd6f97a0f94ad468514d940c3b49c44f3d81b68ccbb0c19eef797fb10bd7f92"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_phase_metal/dust.png"
+hash = "2693c6f4f15667e540c729650dfb35045adf70a7690171ea982f3cefe2f4491d"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_phase_metal/dust_small.png"
+hash = "95aaec0d365d51659090e55354bafab1784d261871975c044fb60af7c5dcdf9c"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_phase_metal/dust_tiny.png"
+hash = "8cdbe0296de4d1e8c2af289b8e95502937d634d1a594d121276545f2258d1007"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_phase_metal/foil.png"
+hash = "aea3e8291f658c32fe55f47f61d02e2215de139568ea7865c745dc2127f5a89a"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_phase_metal/ingot.png"
+hash = "b488f21f4c72469d2fd27e98540a3d75d8923af7dbec92e8b9cf429013b52b93"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_phase_metal/nugget.png"
+hash = "55a5b30b717b442c6940216c67455220b9280226f43cd334990fa59e4da997e7"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_phase_metal/plate.png"
+hash = "aea3e8291f658c32fe55f47f61d02e2215de139568ea7865c745dc2127f5a89a"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_regolith/dust.png"
+hash = "1e45dffa1074b16c75ec5a0b495191d7bbff072047925527378648da3c12ba9f"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_regolith/dust_small.png"
+hash = "2a6fcd13aaf6f19a51c5175fa264bc0da5a844c18c619b5e7695d46d855aacdf"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_regolith/dust_tiny.png"
+hash = "f14f0b793f4b79eeaecfd3c5249c9461e745c427b45f7d94af197b1d7946f29a"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_residue/dust.png"
+hash = "2693c6f4f15667e540c729650dfb35045adf70a7690171ea982f3cefe2f4491d"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_residue/dust_small.png"
+hash = "95aaec0d365d51659090e55354bafab1784d261871975c044fb60af7c5dcdf9c"
+
+[[files]]
+file = "kubejs/assets/gtceu/textures/item/material_sets/qs_residue/dust_tiny.png"
+hash = "8cdbe0296de4d1e8c2af289b8e95502937d634d1a594d121276545f2258d1007"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/hot_chalcogenide_glass_plate.json"
 hash = "46d86b67f220945a1d7741ad717f4a73051e4f974c56eb7229756139f73e78c4"
 
@@ -559,6 +707,70 @@ hash = "7d02eb71d3119a9545b23ecd6a9e9098225b6459fb9ed2e24d37b0ec0c4e0830"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/cryo_sulfur_deposit.png"
 hash = "f8cfcdf92998f4e854f52bdda92fd8e3d527b8ffcb39ba3215042113f4616fe3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/compressor/overlay_front.png"
+hash = "ed6ee5f41df939b5d9deb6667585efbd1f3fab9f8a3f975d0f668113775a545b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/compressor/overlay_front_active.png"
+hash = "937d55f64969e67806965a90b3e16d1ea034078d75f4261d47fa77be8de2e8f0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/compressor/overlay_front_paused.png"
+hash = "4d31565564f47705318e4b075c91f6c77fcc516e04597622c2fe607539ba7d01"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/gravitational_casing.png"
+hash = "e1e81a76433a7cb02937d98388aa370598219c1f3e265c566ec931dc1314716f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/nucleosynthesis/overlay_front.png"
+hash = "8c0a31a8641a471e728a8b930dede077d6e206f963fce7f37e3cccf87e9c7998"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/nucleosynthesis/overlay_front_active.png"
+hash = "8745ec82f63e399fbc803ebb8a5ec2b75dd104cf695877bf1184d62ffabf71c6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/nucleosynthesis/overlay_front_paused.png"
+hash = "b587e64b308212096dac612871577b8cfd1ca73bbaaf781fcd4df6f68893096b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/observatory/overlay_front.png"
+hash = "047f09f87fcf783788887580c58302bd4857a5c8d858302577c663bcbd9d4cef"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/observatory/overlay_front_active.png"
+hash = "300621f27080df68ab39e1120a3bb16075d3f7a977270e12e108aa839c5b1e88"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/observatory/overlay_front_paused.png"
+hash = "300621f27080df68ab39e1120a3bb16075d3f7a977270e12e108aa839c5b1e88"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/phase_compressor.png"
+hash = "4cfcc9668b2e9d05930a08a10a52f03ac50b8117fe39de46ac7dcf8246f101c9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/phase_pressure_casing.png"
+hash = "dbc7c4b25bff39ad35571f75d15ea199288abf3492da6fb163d8950baedbe9e2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/sampler/overlay_front.png"
+hash = "12937a97140e00fd6409f63b658c12040e2d29a848563c48ab907092e7ba74db"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/sampler/overlay_front_active.png"
+hash = "ce56e9dddcc0123fcf5e392659a27ef31e65dd54515f9ac799a5d12bf905f06d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/sampler/overlay_front_paused.png"
+hash = "e4d263c528e86008427326f18890f9d02256d51367e88e5674cdcd510cfeb90f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/sampling_array.png"
+hash = "c68a8154566492ebcbded01c5e4e1cec0731ae93000bd7e11943dfe8d148701d"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/europa_ice_block.png"
@@ -693,6 +905,50 @@ file = "kubejs/assets/kubejs/textures/item/aluminium_mesh.png"
 hash = "3aa231929fd56b2d6f6b98f2f931da53c408f967cba82af5f0d979da11f9f615"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/cosmic_logic_die.png"
+hash = "598029d2a3ec03fd46fbcd1a2070fb3ec3903af107803f2ea3adaf7dabde4485"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/cryogenic_sampler.png"
+hash = "ce50bb84a333c3a8ed123312c5bcabc71093e2d193fbac3cb21d2a703b0de33c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/homeward_ephemeris.png"
+hash = "a98f0e5cef06353fd5ce2d53b541088d1315a8c01a0e8e24800ac4b8c93d99fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/neutron_seed.png"
+hash = "86860db75cd36b691fd76ecfe9f6f652f1d8e774cda6aa694b5b20dd3ed08653"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/observatory_aperture.png"
+hash = "6ead98238f5a510ca453a884191b7cdb9e9e274a67c78d675331ec6c999c6ff0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/observatory_baseline.png"
+hash = "a387ff2e83c324eb7fd5f1e2bceb86741a423cae11335b1da8b1cacfe47c2192"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/observatory_clock.png"
+hash = "4efacc7dbff63ea8aee08630e5f939c1369f4cc2b2e974fed61697d4cc1bd938"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/phase_lock_cell.png"
+hash = "84146207c9215178694b38567c2a261d8bc3f0ce6a8cab078e7d8bb7eac5c666"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/proximian_isotope_target.png"
+hash = "651497ea9feb724a96b001bfb6a183c8c821f7a998d51d085ec2b75dcf81c5e5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/spin_memory_die.png"
+hash = "af8d3d7be5a27350644c4e4fca7d0d31533ca80cca727bd5df0ce38dcca85088"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/stellar_sampling_head.png"
+hash = "baee9f83ae64cc844e26e7625947796ddb95b29d3cdd2d9f85c07fe027bd33a1"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/hot_plate_overlay.png"
 hash = "9cc491ae2021382f7bd6f1706c78fd909f095b2dbfd2df2f643ac1e576e19384"
 
@@ -742,7 +998,7 @@ hash = "bcd0ec7172561ae13e21a89749427f0848154ac847a46ac452e0021eb67562d5"
 
 [[files]]
 file = "kubejs/client_scripts/endgame_lang.js"
-hash = "1a04173c52f0daef653c91ce0acba6c08e927a75fa7b77d2020be171100a89f6"
+hash = "9c2ce6c6c89ee83507cd634d1d0b9f78c6b32a630b41482296a02302dc4b7b6f"
 
 [[files]]
 file = "kubejs/client_scripts/example.js"
@@ -1154,7 +1410,11 @@ hash = "4c94cc9742bc8fd2bb9b0d9db460c89a65066e9e9b906f6d599bf915dac29967"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/circuits.js"
-hash = "2560cb35ceb17b2d36ba053faff839466d37e825e5117248342e64fbfb82bd44"
+hash = "5193d611b663c76dce07e23a887054bd076779068ce2dc2f19334825c5a366a9"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/gooware.js"
+hash = "fd6cdf3d0a140426bb77574a00d45ede6c3d4494236f8f63a51e60c3dfa17f3f"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/infrastructure.js"
@@ -1378,11 +1638,11 @@ hash = "4e297a3cd15c5ed594aeba88360d97444f96a9df89f49c8378ab80aa7cae0f2d"
 
 [[files]]
 file = "kubejs/startup_scripts/endgame/machines.js"
-hash = "e6a39eb9ceabfe1fc17b6ab96fd23ce4a228a52016b519a816a2fbdea82a4caf"
+hash = "ba25542d2f2a65ec85410b2bccbd274a14f31295b8931b19dd750983f4919745"
 
 [[files]]
 file = "kubejs/startup_scripts/endgame/materials.js"
-hash = "1ee56271461194955a71d847eb04891ae8efa6f3da9a01dddb542b40613fb4c8"
+hash = "6039950975f93df519f25126685b8a0270ed1776cb71c8ce1f529b9d50e36f92"
 
 [[files]]
 file = "kubejs/startup_scripts/fluxnet.js"

@@ -1,9 +1,9 @@
 StartupEvents.registry("block", event => {
     event.create("phase_pressure_casing").displayName("Quantium Pressure Casing")
-        .textureAll("gtceu:block/casings/solid/machine_casing_stable_titanium")
+        .textureAll("kubejs:block/endgame/phase_pressure_casing")
         .hardness(5).requiresTool(true).tagBlock("minecraft:mineable/pickaxe");
     event.create("gravitational_casing").displayName("Gravitational Containment Casing")
-        .textureAll("gtceu:block/casings/solid/machine_casing_robust_tungstensteel")
+        .textureAll("kubejs:block/endgame/gravitational_casing")
         .hardness(6).requiresTool(true).tagBlock("minecraft:mineable/pickaxe");
 });
 
@@ -22,8 +22,7 @@ GTCEuStartupEvents.registry("gtceu:machine", event => {
     const titanium = "gtceu:stable_machine_casing";
     const quantium = "kubejs:phase_pressure_casing";
     const gravity = "kubejs:gravitational_casing";
-    const titaniumModel = "gtceu:block/casings/solid/machine_casing_stable_titanium";
-    const gravityModel = "gtceu:block/casings/solid/machine_casing_robust_tungstensteel";
+    const casingTextures = "kubejs:block/endgame/";
 
     function shell(casing) {
         return Predicates.blocks(casing).setMinGlobalLimited(12)
@@ -34,66 +33,77 @@ GTCEuStartupEvents.registry("gtceu:machine", event => {
             .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(2).setPreviewCount(1));
     }
 
-    function machine(id, name, recipeType, tier, casing, model, overlay) {
+    function machine(id, name, recipeType, tier, texture, overlay, appearance) {
         return event.create(id, "multiblock").langValue(name)
             .rotationState(RotationState.NON_Y_AXIS).recipeType(recipeType).tier(tier)
-            .appearanceBlock(casing === gravity ? GTBlocks.CASING_TUNGSTENSTEEL_ROBUST : GTBlocks.CASING_TITANIUM_STABLE)
-            .workableCasingModel(model, `gtceu:block/multiblock/${overlay}`);
+            .appearanceBlock(appearance)
+            .workableCasingModel(casingTextures + texture, `kubejs:block/endgame/${overlay}`);
     }
 
+    // Tripod intake with a raised boom and twin outboard intakes.
     machine("planetary_sampling_array", "Planetary Sampling Array", "planetary_sampling",
-        GTValues.UV, titanium, titaniumModel, "bedrock_ore_miner")
+        GTValues.UV, "sampling_array", "sampler", GTBlocks.CASING_TITANIUM_STABLE)
         .pattern(definition => FactoryBlockPattern.start()
-            .aisle("CCC", "CSC", "CCC")
-            .aisle("CCC", "RGR", "CCC")
-            .aisle("CCC", "CAC", "CCC")
-            .aisle("CCC", "CRC", "CCC")
+            .aisle("  CCC  ", "   S   ", "       ", "       ", "       ")
+            .aisle(" CCCCC ", "  CGC  ", "   R   ", "       ", "       ")
+            .aisle("CC   CC", "RC . CR", " R G R ", "  RRR  ", "   R   ")
+            .aisle("CC   CC", " C . C ", "R  G  R", "RRRRRRR", "  GGG  ")
+            .aisle("  CCC  ", "   R   ", "   R   ", "   R   ", "       ")
             .where("S", Predicates.controller(Predicates.blocks(definition.get())))
             .where("C", shell(titanium))
             .where("R", Predicates.blocks("gtceu:titanium_frame"))
             .where("G", Predicates.blocks("gtceu:titanium_gearbox"))
-            .where("A", Predicates.air()).build());
+            .where(".", Predicates.air()).where(" ", Predicates.any()).build());
 
+    // Two pressure columns with an open service bay and a crosshead above it.
     machine("phase_compressor", "Superionic Phase Compressor", "phase_compression",
-        GTValues.UV, titanium, titaniumModel, "implosion_compressor")
+        GTValues.UV, "phase_compressor", "compressor", GTBlocks.CASING_TITANIUM_STABLE)
         .pattern(definition => FactoryBlockPattern.start()
-            .aisle("CCCCC", "CCSCC", "CCCCC")
-            .aisle("CCCCC", "CGAGC", "CCCCC")
-            .aisle("CCCCC", "CGPGC", "CCCCC")
-            .aisle("CCCCC", "CGAGC", "CCCCC")
-            .aisle("CCCCC", "CCCCC", "CCCCC")
+            .aisle("  CCC  ", "   S   ", "       ", "       ", "       ", "       ")
+            .aisle("CCCCCCC", "CC . CC", "CG . GC", "CP . PC", "CCC CCC", "  CCC  ")
+            .aisle("CC   CC", "CG . GC", "CP . PC", "CP . PC", "CR . RC", "CCCCCCC")
+            .aisle("CC   CC", "CC . CC", "CG . GC", "CP . PC", "CR . RC", " R   R ")
+            .aisle(" C   C ", " R   R ", " R   R ", "       ", "       ", "       ")
             .where("S", Predicates.controller(Predicates.blocks(definition.get())))
             .where("C", shell(titanium))
             .where("G", Predicates.blocks("gtceu:fusion_glass"))
             .where("P", Predicates.blocks("gtceu:fusion_coil"))
-            .where("A", Predicates.air()).build());
+            .where("R", Predicates.blocks("gtceu:titanium_frame"))
+            .where(".", Predicates.air()).where(" ", Predicates.any()).build());
 
+    // A horizontal fusion ring around an open core, with injector and service spurs.
     machine("stellar_nucleosynthesis_chamber", "Stellar Nucleosynthesis Chamber",
-        "stellar_nucleosynthesis", GTValues.UHV, quantium, titaniumModel, "fusion_reactor")
+        "stellar_nucleosynthesis", GTValues.UHV, "phase_pressure_casing", "nucleosynthesis",
+        () => Block.getBlock(quantium))
         .pattern(definition => FactoryBlockPattern.start()
-            .aisle("CCCCC", "CCSCC", "CCCCC")
-            .aisle("CCCCC", "CGPGC", "CCCCC")
-            .aisle("CPPPC", "CPAPC", "CPPPC")
-            .aisle("CCCCC", "CGPGC", "CCCCC")
-            .aisle("CCCCC", "CCCCC", "CCCCC")
+            .aisle("   CCC   ", "    S    ", "         ", "         ", "         ")
+            .aisle("  CCCCC  ", "   CGC   ", "    P    ", "         ", "         ")
+            .aisle(" CC   CC ", " CG...GC ", "  P...P  ", "  R   R  ", "         ")
+            .aisle("CC     CC", "CG.....GC", "PP.....PP", " R     R ", " R     R ")
+            .aisle("CC     CC", "CG.....GC", "PP.....PP", " R     R ", " R     R ")
+            .aisle(" CC   CC ", " CG...GC ", "  P...P  ", "  R   R  ", "         ")
+            .aisle("  CCCCC  ", "   CGC   ", "    P    ", "         ", "         ")
+            .aisle("    C    ", "    R    ", "    R    ", "    R    ", "         ")
             .where("S", Predicates.controller(Predicates.blocks(definition.get())))
             .where("C", shell(quantium))
             .where("G", Predicates.blocks("gtceu:fusion_glass"))
             .where("P", Predicates.blocks("gtceu:fusion_coil"))
-            .where("A", Predicates.air()).build());
+            .where("R", Predicates.blocks("gtceu:neutronium_frame"))
+            .where(".", Predicates.air()).where(" ", Predicates.any()).build());
 
+    // An open interferometer with a transverse baseline and two elevated end stations.
     machine("gravitational_observatory", "Gravitational Observatory", "gravitational_observation",
-        GTValues.UEV, gravity, gravityModel, "assembly_line")
+        GTValues.UEV, "gravitational_casing", "observatory", () => Block.getBlock(gravity))
         .pattern(definition => FactoryBlockPattern.start()
-            .aisle("CCCCC", "CCSCC", "CCCCC")
-            .aisle("CCCCC", "GRARG", "CCCCC")
-            .aisle("CRRRC", "GRARG", "CRRRC")
-            .aisle("CRRRC", "GRARG", "CRRRC")
-            .aisle("CRRRC", "GRARG", "CRRRC")
-            .aisle("CCCCC", "CGGGC", "CCCCC")
+            .aisle("    CCC    ", "     S     ", "           ", "           ", "           ", "           ")
+            .aisle("   CCCCC   ", "    CGC    ", "     G     ", "           ", "           ", "           ")
+            .aisle("CC   C   CC", "CC   G   CC", "RG   .   GR", "GG   .   GG", " R   G   R ", " G       G ")
+            .aisle("CCCCCCCCCCC", "CRRRRGRRRRC", "RG...G...GR", "GG...G...GG", "GG   G   GG", " G   G   G ")
+            .aisle("CC   C   CC", "CC   G   CC", "RG   .   GR", "GG   .   GG", " R   G   R ", " G       G ")
+            .aisle("    CCC    ", "     C     ", "     R     ", "     G     ", "     G     ", "           ")
             .where("S", Predicates.controller(Predicates.blocks(definition.get())))
             .where("C", shell(gravity))
             .where("G", Predicates.blocks("gtceu:fusion_glass"))
-            .where("R", Predicates.blocks("kubejs:phase_pressure_casing"))
-            .where("A", Predicates.air()).build());
+            .where("R", Predicates.blocks(quantium))
+            .where(".", Predicates.air()).where(" ", Predicates.any()).build());
 });

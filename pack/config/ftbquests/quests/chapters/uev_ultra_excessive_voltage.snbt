@@ -25,6 +25,18 @@
 			x: -2.0d
 			y: 1.5d
 		}
+		{
+			id: "6200EB010000003F"
+			linked_quest: "6200EB010000001A"
+			x: 3.000d
+			y: 6.000d
+		}
+		{
+			id: "6200EB0100000040"
+			linked_quest: "6200EB010000001B"
+			x: 2.000d
+			y: -2.000d
+		}
 	]
 	quests: [
 		{
@@ -53,14 +65,12 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 0.000d
+			y: 0.000d
 		}
 		{
-			dependencies: ["6200EB0000000052", "6200EB0000000042"]
-			description: [
-				"Use neutron seeds, neutronium, a fresh charge of plasma and metallic hydrogen to sustain the chamber's first UEV reaction. Split the degenerate fluid from the mass-defect residue. Centrifuge the residue to recover a fraction of the isotope and neutronium feed."
-			]
+			dependencies: ["6200EB0000000052", "6200EB010000001B"]
+			description: ["Sustain the first UEV reaction with neutron seeds, neutronium, metallic hydrogen and fresh plasma. Keep the degenerate fluid in its own line."]
 			id: "6200EB0000000056"
 			title: "Degenerate Matter"
 			tasks: [
@@ -77,8 +87,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 3.000d
+			y: 0.000d
 		}
 		{
 			dependencies: ["6200EB0000000056"]
@@ -101,41 +111,27 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 6.000d
+			y: 0.000d
 		}
 		{
-			dependencies: ["6200EB0000000059"]
-			description: [
-				"Write logic into the Cosmic Neutronium lattice, then use cosmic SMDs and a spintronic board to assemble an eight-chip batch of UEV processors."
-			]
+			dependencies: ["6200EB0100000037", "6200EB0100000038"]
+			description: ["Assemble cosmic dies and SMDs onto printed spintronic boards. Each run yields eight UEV processors."]
 			id: "6200EB000000005C"
 			title: "Cosmic Computing"
 			tasks: [
-				{
-					id: "6200EB000000005D"
-					item: "gtceu:uev_circuit_assembler"
-					type: "item"
-				}
-				{
-					id: "6200EB000000005E"
-					item: "kubejs:cosmic_logic_die"
-					type: "item"
-				}
 				{
 					id: "6200EB000000005F"
 					item: "gtnn:cosmic_processor"
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -2.0d
+			x: 10.000d
+			y: -2.500d
 		}
 		{
-			dependencies: ["6200EB000000005C"]
-			description: [
-				"Upgrade UHV hardware using Cosmic Neutronium and native Cosmic Processors. Research each UHV part before loading the UEV assembly line."
-			]
+			dependencies: ["6200EB0100000039", "6200EB010000003A", "6200EB010000003B"]
+			description: ["The three precision components come from separate research jobs and can run in parallel."]
 			id: "6200EB0000000060"
 			title: "Precision at UEV"
 			tasks: [
@@ -155,11 +151,11 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -2.0d
+			x: 12.000d
+			y: -0.500d
 		}
 		{
-			dependencies: ["6200EB0000000060"]
+			dependencies: ["6200EB0100000039", "6200EB0100000038"]
 			description: [
 				"Phase-match a bank of UEV sensors and fusion glass to open a clean measurement window."
 			]
@@ -172,11 +168,11 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -3.0d
+			x: 15.000d
+			y: -5.000d
 		}
 		{
-			dependencies: ["6200EB0000000060"]
+			dependencies: ["6200EB010000003A", "6200EB0100000037", "6200EB0100000038"]
 			description: [
 				"Lock the interferometer clock to a bank of UEV emitters and cosmic logic dies."
 			]
@@ -189,11 +185,11 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 15.000d
+			y: 0.000d
 		}
 		{
-			dependencies: ["6200EB0000000060"]
+			dependencies: ["6200EB010000003B", "6200EB0100000038"]
 			description: [
 				"Use UEV fields to hold the reference baseline steady long enough to measure a displacement."
 			]
@@ -206,14 +202,12 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 3.0d
+			x: 15.000d
+			y: 5.000d
 		}
 		{
-			dependencies: ["6200EB0000000064", "6200EB0000000066", "6200EB0000000068"]
-			description: [
-				"Research the cosmic logic die and assemble the controller with one of each instrument. Make a second set for the observation run. Build the observatory in Proxima b orbit. Supply three independent fluid inputs, a UEV power line, and an item bus."
-			]
+			dependencies: ["6200EB0000000064", "6200EB0000000066", "6200EB0000000068", "6200EB010000003C"]
+			description: ["Research the logic die and spend one set of instruments on the controller. Form the interferometer in Proxima orbit with the open baseline between the two raised stations. Place the three fluid input hatches and the UEV power hatch in its service casing."]
 			id: "6200EB000000006A"
 			title: "Gravitational Observatory"
 			shape: "gear"
@@ -224,17 +218,12 @@
 					item: "gtceu:gravitational_observatory"
 					type: "item"
 				}
-				{
-					id: "6200EB000000006C"
-					item: "kubejs:gravitational_casing"
-					type: "item"
-				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 18.000d
+			y: 0.000d
 		}
 		{
-			dependencies: ["6200EB000000006A"]
+			dependencies: ["6200EB000000006A", "6200EB010000003D", "6200EB010000003E"]
 			description: [
 				"Load a blank data module, cosmic processors, the three instrument modules and 16 buckets each of neutron-rich plasma, superionic water and superionic ammonia. Maintain UEV for five minutes."
 				""
@@ -251,8 +240,189 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 20.500d
+			y: 1.500d
+		}
+		{
+			dependencies: ["6200EB0000000056"]
+			description: ["Recover part of the Isotope and Neutronium feed from the collapse residue in a centrifuge."]
+			id: "6200EB0100000036"
+			title: "Close the Isotope Loop"
+			tasks: [
+				{
+					id: "6200EB0100000041"
+					item: "gtceu:proximian_isotope_concentrate_dust"
+					type: "item"
+				}
+				{
+					id: "6200EB0100000042"
+					item: "gtceu:neutronium_dust"
+					type: "item"
+				}
+			]
+			x: 5.000d
+			y: -3.000d
+		}
+		{
+			dependencies: ["6200EB0000000059"]
+			description: ["Write spin memory into Cosmic Neutronium foil using the Stellar Nucleosynthesis Chamber."]
+			id: "6200EB0100000037"
+			title: "Cosmic Logic Die"
+			tasks: [
+				{
+					id: "6200EB0100000043"
+					item: "kubejs:cosmic_logic_die"
+					type: "item"
+				}
+			]
+			x: 8.000d
+			y: -4.000d
+		}
+		{
+			dependencies: ["6200EB0000000059"]
+			description: ["Upgrade Spintronic SMDs with Cosmic Neutronium and other collapse products. Fit a UEV Circuit Assembler for the processor run."]
+			id: "6200EB0100000038"
+			title: "Cosmic Surface Mounts"
+			tasks: [
+				{
+					id: "6200EB0100000044"
+					item: "gtnn:cosmic_smd_diode"
+					type: "item"
+				}
+				{
+					id: "6200EB0100000045"
+					item: "gtnn:cosmic_smd_resistor"
+					type: "item"
+				}
+				{
+					id: "6200EB0100000046"
+					item: "gtnn:cosmic_smd_inductor"
+					type: "item"
+				}
+				{
+					id: "6200EB0100000047"
+					item: "gtceu:uev_circuit_assembler"
+					type: "item"
+				}
+			]
+			x: 8.000d
+			y: 1.750d
+		}
+		{
+			dependencies: ["6200EB000000005C"]
+			description: ["Research the UHV sensor and produce the upgraded sensor bank for the aperture."]
+			id: "6200EB0100000039"
+			title: "UEV Sensor"
+			tasks: [
+				{
+					id: "6200EB0100000048"
+					item: "gtceu:uev_sensor"
+					type: "item"
+				}
+			]
+			x: 12.000d
+			y: -5.000d
+		}
+		{
+			dependencies: ["6200EB000000005C"]
+			description: ["Research the UHV emitter and produce the upgraded emitter bank for the clock."]
+			id: "6200EB010000003A"
+			title: "UEV Emitter"
+			tasks: [
+				{
+					id: "6200EB0100000049"
+					item: "gtceu:uev_emitter"
+					type: "item"
+				}
+			]
+			x: 12.000d
+			y: 1.750d
+		}
+		{
+			dependencies: ["6200EB000000005C"]
+			description: ["Research the UHV field generator and produce the upgraded field hardware for the baseline."]
+			id: "6200EB010000003B"
+			title: "UEV Field Generator"
+			tasks: [
+				{
+					id: "6200EB010000004A"
+					item: "gtceu:uev_field_generator"
+					type: "item"
+				}
+			]
+			x: 12.000d
+			y: 5.000d
+		}
+		{
+			dependencies: ["6200EB0000000059"]
+			description: ["Reinforce Quantium Pressure Casings with Cosmic Neutronium and Stellar Flux wire. Stock enough for both the controller recipe and the orbital structure."]
+			id: "6200EB010000003C"
+			title: "Gravitational Containment"
+			tasks: [
+				{
+					id: "6200EB010000004B"
+					item: "kubejs:gravitational_casing"
+					type: "item"
+				}
+			]
+			x: 13.000d
+			y: 7.500d
+		}
+		{
+			dependencies: ["6200EB0000000064", "6200EB0000000066", "6200EB0000000068", "6200EB000000006A"]
+			description: ["Once the controller is built, have a second set of instruments ready for its input bus. The observation run keeps these instruments intact."]
+			id: "6200EB010000003D"
+			title: "Keep the Instruments"
+			tasks: [
+				{
+					id: "6200EB010000004C"
+					item: "kubejs:observatory_aperture"
+					type: "item"
+				}
+				{
+					id: "6200EB010000004D"
+					item: "kubejs:observatory_clock"
+					type: "item"
+				}
+				{
+					id: "6200EB010000004E"
+					item: "kubejs:observatory_baseline"
+					type: "item"
+				}
+			]
+			x: 17.500d
+			y: 3.000d
+		}
+		{
+			dependencies: ["6200EB0000000052", "6200EB010000001A"]
+			description: ["Bring the plasma and both superionic streams to Proxima orbit. Stage 16 buckets of each in separate tanks before starting the observation."]
+			id: "6200EB010000003E"
+			title: "Orbital Fluid Manifold"
+			tasks: [
+				{
+					id: "6200EB010000004F"
+					fluid: "gtceu:neutron_rich_plasma"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:neutron_rich_plasma" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+				{
+					id: "6200EB0100000050"
+					fluid: "gtceu:superionic_water"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:superionic_water" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+				{
+					id: "6200EB0100000051"
+					fluid: "gtceu:superionic_ammonia"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:superionic_ammonia" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 16.500d
+			y: 6.000d
 		}
 	]
 	subtitle: ["A bearing for home"]

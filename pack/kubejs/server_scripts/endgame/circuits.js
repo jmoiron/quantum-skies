@@ -53,8 +53,8 @@ ServerEvents.recipes(event => {
         .itemOutputs("4x gtnn:optical_printed_circuit_board").EUt(uv).duration(240);
 
     gt.assembler("qs_optical_imc")
-        .itemInputs("gtnn:optical_printed_circuit_board", "gtceu:highly_advanced_soc",
-            "4x gtceu:normal_optical_pipe", "4x gtnn:optical_smd_diode")
+        .itemInputs("gtnn:optical_printed_circuit_board", "gtnn:intravital_soc",
+            "gtnn:gooware_assembly", "4x gtceu:normal_optical_pipe", "4x gtnn:optical_smd_diode")
         .inputFluids("gtceu:kapton_e 144").itemOutputs("2x gtnn:optical_imc_board").EUt(uv).duration(260);
 
     gt.laser_engraver("qs_photoelectron_soc")

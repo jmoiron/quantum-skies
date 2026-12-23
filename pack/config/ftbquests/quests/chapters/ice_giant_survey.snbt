@@ -47,9 +47,7 @@
 		}
 		{
 			dependencies: ["6200EB0000000002", "345EB2C11A6B5C8E"]
-			description: [
-				"Copy this array to each destination and give it a &3UV&r energy hatch, item and fluid hatches, and a cryogenic sampling head. Supply liquid helium and export the returned helium. The array checks its own dimension."
-			]
+			description: ["Build the array as a tripod with a raised boom and twin outboard intakes. Check the structure preview, fit UV power and item and fluid hatches, and fuel each site with liquid helium. Export the returned helium."]
 			id: "6200EB0000000005"
 			title: "Planetary Sampling Array"
 			tasks: [
@@ -64,8 +62,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 0.000d
+			y: 2.000d
 		}
 		{
 			dependencies: ["6200EB0000000005"]
@@ -90,11 +88,11 @@
 					type: "ftbq_better_fluids:fluid_plus"
 				}
 			]
-			x: 4.0d
-			y: -3.0d
+			x: -3.000d
+			y: 4.000d
 		}
 		{
-			dependencies: ["6200EB0000000008"]
+			dependencies: ["6200EB0000000005"]
 			description: [
 				"Core ice provides the seed structure for superionic water. The same flight hardware can reach Titania from Uranus."
 			]
@@ -112,11 +110,11 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -1.5d
+			x: -1.500d
+			y: 6.000d
 		}
 		{
-			dependencies: ["6200EB0000000008"]
+			dependencies: ["6200EB0000000005"]
 			description: [
 				"Oberon's sand contains a magnetic fraction. Leach it with Ionian oleum for alloying and spin-sensitive electronics."
 			]
@@ -134,8 +132,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -4.5d
+			x: 0.000d
+			y: 7.500d
 		}
 		{
 			dependencies: ["6200EB0000000005"]
@@ -160,11 +158,11 @@
 					type: "ftbq_better_fluids:fluid_plus"
 				}
 			]
-			x: 4.0d
-			y: 3.0d
+			x: 3.000d
+			y: 4.000d
 		}
 		{
-			dependencies: ["6200EB0000000011"]
+			dependencies: ["6200EB0000000005"]
 			description: [
 				"Triton's ice and Neptune's condensate supply different fractions of the ammonia pressure cycle."
 			]
@@ -182,8 +180,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.0d
+			x: 1.500d
+			y: 6.000d
 		}
 	]
 	subtitle: ["The Ice-Giant Survey"]
