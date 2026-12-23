@@ -55,10 +55,10 @@ ServerEvents.recipes(event => {
         .itemOutputs("gtceu:uv_fusion_reactor").EUt(uv).duration(1400)
         .stationResearch(b => b.researchStack(Item.of("gtceu:zpm_fusion_reactor")).CWUt(64).EUt(uv));
 
-    // The smallest possible feed of >640 MEU requires Mk III with at least nine UV hatches.
-    gt.fusion("qs_dilithium")
+    // Mk II caps at 320 MEU. Nine Mk III energy hatches can store 360 MEU.
+    gt.fusion_reactor("qs_dilithium")
         .inputFluids("gtceu:lithium 2304").outputFluids("gtceu:dilithium_melt 576")
-        .fusionStartEU(720000000).EUt(uv).duration(480);
+        .fusionStartEU(360000000).EUt(uv).duration(480);
 
     gt.vacuum_freezer("qs_dilithium_crystals")
         .inputFluids("gtceu:dilithium_melt 576", "gtceu:liquid_helium 1000")

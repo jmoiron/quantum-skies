@@ -338,7 +338,7 @@
 		}
 		{
 			dependencies: ["345EB2C11A6B5C8E"]
-			description: ["Charge a Fusion Mk III with at least nine UV energy hatches for the 720 MEU lithium reaction. Quench the melt in a Vacuum Freezer with liquid helium."]
+			description: ["Charge a Fusion Mk III with at least nine UV energy hatches for the 360 MEU lithium reaction. Quench the melt in a Vacuum Freezer with liquid helium."]
 			id: "6200EB0200000008"
 			title: "Lithium Fusion"
 			shape: "gear"

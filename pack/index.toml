@@ -114,7 +114,7 @@ hash = "6041f61860f2f186cc52f35e450e7b18592b4e83caa935fd467482186bcbbf1a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3uvr_ultimate_voltage.snbt"
-hash = "4aadc70576194fe25804bc2eaccdc004bd7b4b9caa577ed0d24c6b9077695ff5"
+hash = "c0f5f914c405714206412d2e83c1d3d018ed6c162d0b25410dcf1100dd773af1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5evr_extreme_voltage.snbt"
@@ -1554,7 +1554,7 @@ hash = "6c3abb6b148cb39300bc4acd01954c59d523412fab1ef0b71ae3b3cfd3c7f62e"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/ice_giant_industry.js"
-hash = "e71f14cc4ed568458dda62191214b6a91339d6a309645c8fcc4a48b13195f9bd"
+hash = "3c33da6c8fedfee78446d02d7e600acd64c060d7459887625a18f87b97fa4023"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/infrastructure.js"
