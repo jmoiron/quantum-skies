@@ -9,7 +9,7 @@ ServerEvents.recipes(event => {
 
     gt.assembly_line("qs_stellar_observatory")
         .itemInputs("gtceu:phase_compressor", "4x gtnn:optical_assembly", "8x kubejs:superionic_pressure_liner",
-            "8x gtceu:fusion_glass", "2x gtceu:computation_data_hatch", "4x gtceu:zpm_sensor")
+            "8x gtceu:fusion_glass", "2x gtceu:computation_receiver_hatch", "4x gtceu:zpm_sensor")
         .inputFluids(`${solder} 2880`, "gtceu:superionic_water 4000")
         .itemOutputs("gtceu:stellar_observatory").EUt(uv).duration(1400)
         .stationResearch(b => b.researchStack(Item.of("gtnn:optical_assembly")).CWUt(48).EUt(uv));

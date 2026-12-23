@@ -117,7 +117,7 @@ ServerEvents.recipes(event => {
     gt.assembly_line("qs_black_hole_harvester")
         .itemInputs("gtceu:uxv_machine_hull", "gtceu:stellar_nucleosynthesis_chamber", "kubejs:singularity_lens",
             "32x kubejs:horizon_casing", "16x gtceu:infinity_plate", "16x gtnn:cosmic_assembly",
-            "8x gtceu:computation_data_hatch")
+            "8x gtceu:computation_receiver_hatch")
         .inputFluids(`${solder} 9216`, "gtceu:degenerate_neutron_fluid 8000")
         .itemOutputs("gtceu:black_hole_harvester").EUt(uxv).duration(2800)
         .stationResearch(b => b.researchStack(Item.of("kubejs:singularity_lens")).CWUt(96).EUt(uxv));

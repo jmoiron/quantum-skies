@@ -1550,7 +1550,7 @@ hash = "3e6d596c644a48ba9aa81c945d8192fb083c34657a4225f1c73e362d52711687"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/horizon.js"
-hash = "21e3c3991f13aa6b12eb1a071f03a7ef842a6d9ab848d1f14c6164c5e3082cf2"
+hash = "6c3abb6b148cb39300bc4acd01954c59d523412fab1ef0b71ae3b3cfd3c7f62e"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/ice_giant_industry.js"
@@ -1574,7 +1574,7 @@ hash = "d2eaf52636792d08078712675330ea854fa0a494683148e38321cc4a66890c17"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/warp_and_dyson.js"
-hash = "5d5bab9fbacaf83f510c144fdcc6dd1ab201dfc2678953e9027ee603a126abf3"
+hash = "19f0bf7d075a541b9b08c266c2bf5fa155bbbdb0b0c127d2994539724296aaa6"
 
 [[files]]
 file = "kubejs/server_scripts/enviromats.js"
