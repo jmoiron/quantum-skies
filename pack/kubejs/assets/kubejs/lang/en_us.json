@@ -1,0 +1,40 @@
+{
+    "item.kubejs.aluminium_mesh": "Aluminium Mesh",
+    "item.kubejs.titanium_mesh": "Titanium Mesh",
+    "item.kubejs.qs_icon": "Quantum Skies Icon",
+    "item.kubejs.qs_icon_cropped": "Cropped Quantum Skies Icon",
+
+    "block.kubejs.sulfuric_pumice": "Sulfuric Pumice",
+    "block.kubejs.cryo_sulfur_deposit": "Cryo Sulfur Deposit",
+    "block.kubejs.tidal_fractured_peridotite": "Tidal-Fractured Peridotite",
+    "block.kubejs.plasma_tempered_basalt": "Plasma-Tempered Basalt",
+    "block.kubejs.pyroclastic_regolith": "Pyroclastic Regolith",
+    "block.kubejs.pyroclastic_clean_regolith": "Clean Pyroclastic Regolith",
+    "block.kubejs.io_volcanic_ash": "Io Volcanic Ash",
+    "block.kubejs.lava_skylight_crust": "Lava Skylight Crust",
+
+    "block.kubejs.europa_ice_block": "Europa Ice Block",
+    "block.kubejs.europa_packed_ice": "Europa Packed Ice",
+    "block.kubejs.tholin_ice_light": "Light Tholin Ice",
+    "block.kubejs.tholin_ice_medium": "Medium Tholin Ice",
+    "block.kubejs.tholin_ice_dark": "Dark Tholin Ice",
+    "block.kubejs.tholin_ice_red": "Red Tholin Ice",
+    "block.kubejs.tholin_ice_block": "Tholin Ice Block",
+
+    "block.kubejs.ganymede_compacted_ice": "Ganymede Compacted Ice",
+    "block.kubejs.ganymede_grooved_ice": "Ganymede Grooved Ice",
+    "block.kubejs.ganymede_regolith": "Ganymede Regolith",
+    "block.kubejs.ganymede_dark_dust": "Ganymede Dark Dust",
+
+    "block.kubejs.callisto_regolith": "Callisto Regolith",
+    "block.kubejs.callisto_compact_regolith": "Callisto Compact Regolith",
+    "block.kubejs.callisto_olivine_crust": "Callisto Olivine Crust",
+    "block.kubejs.callisto_light_regolith": "Callisto Light Regolith",
+
+    "block.kubejs.titan_hydrocarbon_sand": "Titan Hydrocarbon Sand",
+    "block.kubejs.titan_hydrocarbon_sandstone": "Titan Hydrocarbon Sandstone",
+    "block.kubejs.titan_dirty_ice": "Titan Dirty Ice",
+    "block.kubejs.methane_clathrate": "Methane Clathrate",
+    "block.kubejs.titan_cryorock": "Titan Cryorock",
+    "block.kubejs.titan_boulder_conglomerate": "Titan Boulder Conglomerate"
+}

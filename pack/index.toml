@@ -530,7 +530,7 @@ hash = "28025753c5bd7ff0396973671453f29a09915d619f48726217e9f388eac13cba"
 
 [[files]]
 file = "kubejs/assets/gtceu/lang/en_us.json"
-hash = "d380effedc1f0b16658b45ea7de56d1250231c0efba06adb2f8814db52259688"
+hash = "bc1e2f354dffd9871852329584046009b794094143215f8c3d8dceefec79c4f2"
 
 [[files]]
 file = "kubejs/assets/gtceu/textures/block/fluids/fluid.degenerate_neutron_fluid.png"
@@ -679,6 +679,10 @@ hash = "95aaec0d365d51659090e55354bafab1784d261871975c044fb60af7c5dcdf9c"
 [[files]]
 file = "kubejs/assets/gtceu/textures/item/material_sets/qs_residue/dust_tiny.png"
 hash = "8cdbe0296de4d1e8c2af289b8e95502937d634d1a594d121276545f2258d1007"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "c6893935fbf403d2eaad90648ff6c8b42f9554ef8f43e9f5454d1c46744c7f73"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/hot_chalcogenide_glass_plate.json"
@@ -1114,7 +1118,7 @@ hash = "586cacd19b68990f205ac049069d1ecca8fcc6d1e98522b77e87d79ef26ae7c3"
 
 [[files]]
 file = "kubejs/client_scripts/endgame_lang.js"
-hash = "04d87bfc1e108bf286d85c3e2a318c0ca1b239bda6ca972dc750241203e4d90a"
+hash = "2b8e4ee420198cbd3e0284efd3f15469649ae2b6e68892d7bbac339651cc8b4f"
 
 [[files]]
 file = "kubejs/client_scripts/example.js"
