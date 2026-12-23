@@ -1,0 +1,268 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "uxv_ultra_extreme_voltage"
+	group: "693226878D58638A"
+	icon: "gtceu:uxv_machine_hull"
+	id: "6200EB020000003C"
+	order_index: 11
+	quest_links: [
+		{
+			id: "6200EB020000003D"
+			linked_quest: "6200EB0200000010"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "6200EB020000003E"
+			linked_quest: "6200EB020000000F"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			id: "6200EB020000003F"
+			linked_quest: "6200EB020000000D"
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["6200EB0200000010", "6200EB0000000052"]
+			description: ["Build the first UIV hatch and UEV step-up transformer at UEV. Use Stellar Flux Conductor for the UIV side."]
+			id: "6200EB0200000011"
+			title: "UIV Distribution"
+			tasks: [
+				{
+					id: "6200EB0200000040"
+					item: "gtceu:uiv_energy_input_hatch"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000041"
+					item: "gtceu:uev_transformer_1a"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB0200000011"]
+			description: ["Press Cosmic Neutronium with Stellar Flux Conductor. Horizon wire is rated for UXV."]
+			id: "6200EB0200000012"
+			title: "Horizon Superconductor"
+			tasks: [
+				{
+					id: "6200EB0200000042"
+					item: "gtceu:horizon_superconductor_single_wire"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6200EB0200000012"]
+			description: ["Build the first UXV hull, hatches and UIV step-up transformer on your UIV line."]
+			id: "6200EB0200000013"
+			title: "UXV Distribution"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000043"
+					item: "gtceu:uxv_energy_input_hatch"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000044"
+					item: "gtceu:uiv_transformer_1a"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB020000000F", "6200EB020000000A"]
+			description: ["Charge the ship again and activate the Black Hole Wayfinder from Proxima orbit. Keep the wayfinder for the return route. Bring the sampling array, stellar head and independent UIV power."]
+			id: "6200EB0200000014"
+			title: "Into the Black-Hole Orbit"
+			tasks: [
+				{
+					id: "6200EB0200000045"
+					dimension: "qscore:black_hole"
+					type: "dimension"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6200EB0200000014", "6200EB0200000011"]
+			description: ["Run the Planetary Sampling Array at UIV with circuit 12. Use the condensate and neutron seeds in the Nucleosynthesis Chamber for horizon concentrate and Infinity Catalyst."]
+			id: "6200EB0200000015"
+			title: "Horizon Feedstock"
+			tasks: [
+				{
+					id: "6200EB0200000046"
+					item: "gtceu:horizon_concentrate_dust"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000047"
+					item: "gtceu:infinity_catalyst_dust"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6200EB020000000C", "6200EB0200000014", "6200EB0200000013"]
+			description: ["Switch the Proxima terminal to allocation mode and keep its chunk loaded and supplied. Form a Focused Dyson Receiver in Black Hole orbit with circuit 1 and a UXV output hatch. The terminal owner uses the Black Hole Wayfinder on the receiver to link it. Place it within 64 blocks of the future Harvester."]
+			id: "6200EB0200000019"
+			title: "Focus the Proxima Dyson Beam"
+			tasks: [
+				{
+					id: "6200EB0200000048"
+					item: "gtceu:horizon_receiver"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6200EB0200000013", "6200EB0200000015", "6200EB0200000019"]
+			description: ["Supply local Horizon Concentrate, Cosmic Neutronium and Infinity Catalyst to the Phase Compressor. Stabilize the first Infinity at UXV with both superionic fluids."]
+			id: "6200EB0200000016"
+			title: "Stabilize Infinity"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000049"
+					item: "gtceu:infinity_ingot"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB0200000016"]
+			description: ["Make a Singularity Lens for the controller and a second one to charge the Harvester."]
+			id: "6200EB0200000017"
+			title: "Gravitational Optics"
+			tasks: [
+				{
+					id: "6200EB020000004A"
+					item: "kubejs:singularity_lens"
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6200EB0200000016"]
+			description: ["Reserve enough casing for the full 41 by 41 ring footprint including the service deck and hatch banks. Use the structure preview in orbit."]
+			id: "6200EB0200000018"
+			title: "Horizon Casing"
+			tasks: [
+				{
+					id: "6200EB020000004B"
+					item: "kubejs:horizon_casing"
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6200EB0200000017", "6200EB0200000018", "6200EB0200000019"]
+			description: ["Build the horizontal toroid, four vertical toroids, and conical helix. Use the front banks for UXV power, two coolant drains and a computation reception hatch. The terminal owner uses the Black Hole Wayfinder on the Harvester to link it. Link power through the nearby Focused Dyson Receiver."]
+			id: "6200EB020000001A"
+			title: "Black Hole Harvester"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB020000004C"
+					item: "gtceu:black_hole_harvester"
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB020000001A"]
+			description: ["Circuit 1 condenses a Horizon Seed from a Singularity Lens. Keep the allocation live and feed 64 CWU/t."]
+			id: "6200EB020000001B"
+			title: "Charge the Field"
+			tasks: [
+				{
+					id: "6200EB020000004D"
+					item: "kubejs:horizon_seed"
+					type: "item"
+				}
+			]
+			x: 10.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6200EB020000001B"]
+			description: ["At circuit 2, maintain UXV and 96 CWU/t to turn the seed into a Horizon Matrix. Stock replacement satellites for the long run."]
+			id: "6200EB020000001C"
+			title: "Sustain the Capture"
+			tasks: [
+				{
+					id: "6200EB020000004E"
+					item: "kubejs:horizon_matrix"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6200EB020000001C"]
+			description: ["Circuit 3 writes the Homeward Wayfinder. Put another charged cartridge in the Warp Core barrel and use the new card from the Black Hole orbit."]
+			id: "6200EB020000001D"
+			title: "Set a Course for Home"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB020000004F"
+					item: "kubejs:homeward_wayfinder"
+					type: "item"
+				}
+			]
+			x: 13.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6200EB020000001D"]
+			description: ["Bring the original ship through the last jump. Explore the return beacon and the debris left by the experiment."]
+			id: "6200EB020000001E"
+			title: "Return to Quantum Skies"
+			shape: "heart"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000050"
+					dimension: "qscore:home_debris"
+					type: "dimension"
+				}
+			]
+			x: 14.75d
+			y: 0.0d
+		}
+	]
+	subtitle: ["A way back"]
+	title: "[&eUXV&r] Ultra Extreme Voltage"
+}

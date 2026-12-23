@@ -11,30 +11,26 @@ ServerEvents.recipes(event => {
 
     gt.assembler("qs_cryogenic_sampler")
         .itemInputs("4x kubejs:titan_dirty_ice", "2x gtceu:uv_electric_pump", "8x gtceu:kapton_e_foil",
-            "4x gtceu:neutronium_plate")
+            "4x kubejs:saturn_ring_composite")
         .inputFluids("gtceu:soldering_alloy 576")
         .itemOutputs("kubejs:cryogenic_sampler").EUt(uv).duration(600);
 
     const surveys = [
-        ["uranus_orbit", "gtceu:uranian_cloud_condensate 4000", null],
-        ["titania", null, "8x gtceu:titanian_core_ice_dust"],
-        ["oberon", null, "8x gtceu:oberonian_magnetic_sand_dust"],
-        ["neptune_orbit", "gtceu:neptunian_cloud_condensate 4000", null],
-        ["triton", null, "8x gtceu:triton_nitride_ice_dust"]
+        ["titania", "8x gtceu:titanian_core_ice_dust"],
+        ["oberon", "8x gtceu:oberonian_magnetic_sand_dust"],
+        ["triton", "8x gtceu:triton_nitride_ice_dust"]
     ];
-    surveys.forEach(([world, fluid, powder]) => {
-        const recipe = gt.planetary_sampling(`qs_sample_${world}`).dimension(`gcyr:${world}`)
+    surveys.forEach(([world, powder]) => {
+        gt.planetary_sampling(`qs_sample_${world}`).dimension(`gcyr:${world}`).circuit(1)
             .notConsumable("kubejs:cryogenic_sampler")
             .inputFluids("gtceu:liquid_helium 1000")
-            .outputFluids("gtceu:helium 1000").EUt(uv).duration(400);
-        if (fluid) recipe.outputFluids(fluid);
-        if (powder) recipe.itemOutputs(powder);
+            .outputFluids("gtceu:helium 1000").itemOutputs(powder).EUt(uv).duration(400);
     });
 
     gt.assembly_line("qs_phase_compressor")
         .itemInputs("gtceu:vacuum_freezer", "gtceu:uv_machine_hull", "4x gtceu:uv_electric_piston",
-            "4x gtceu:uv_field_generator", "4x #gtceu:circuits/uv", "8x gtceu:fusion_glass",
-            "16x gtceu:neutronium_plate")
+            "4x gtceu:zpm_field_generator", "4x #gtceu:circuits/uv", "8x gtceu:fusion_glass",
+            "16x kubejs:saturn_ring_composite")
         .inputFluids("gtceu:kapton_e 2304", "gtceu:soldering_alloy 2880")
         .itemOutputs("gtceu:phase_compressor").EUt(uv).duration(1600)
         .stationResearch(b => b.researchStack(Item.of("gtceu:planetary_sampling_array")).CWUt(32).EUt(uv));

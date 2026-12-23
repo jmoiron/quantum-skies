@@ -562,6 +562,43 @@
 			x: 1.5d
 			y: -1.5d
 		}
+		{
+			dependencies: ["0472211411B89514", "0C0D7CDDCDC717FB"]
+			description: ["Use the first Naquadah from the surface chain to build the gas miner. Collect Jovian atmosphere in Jupiter orbit for crystal chemistry and laser ablation."]
+			id: "6200EB0200000001"
+			title: "Orbital Gas Mining"
+			tasks: [
+				{
+					id: "6200EB020000001F"
+					item: "gcyrextras:orbital_gas_miner"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000020"
+					fluid: "gtceu:jovian_atmospheric_mix"
+					consume_fluid: "FALSE"
+					fluids: [{ Amount: 1000, FluidName: "gtceu:jovian_atmospheric_mix" }]
+					type: "ftbq_better_fluids:fluid_plus"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6200EB0200000001"]
+			description: ["The laser uses Jovian gas as an ablation medium. It supplies alternate bulk routes for earlier ores and Naquadah after you have refined your first metal."]
+			id: "6200EB0200000002"
+			title: "Orbital Laser Mining"
+			tasks: [
+				{
+					id: "6200EB0200000021"
+					item: "gcyrextras:orbital_mining_laser"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
 	]
 	subtitle: ["Great Red Spot"]
 	title: "&6Galileo&r and &9Juno&r"

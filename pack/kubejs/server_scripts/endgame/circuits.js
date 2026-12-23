@@ -6,6 +6,7 @@ ServerEvents.recipes(event => {
     const water = "gtceu:superionic_water";
     const ammonia = "gtceu:superionic_ammonia";
     const hydrogen = "gtceu:metallic_hydrogen";
+    const orbit = Java.loadClass("argent_matter.gcyr.common.recipe.condition.OrbitCondition").INSTANCE;
 
     // Keep the native GT-- items and circuit tags while giving them pack-specific recipes.
     const outputs = [
@@ -67,6 +68,7 @@ ServerEvents.recipes(event => {
         .inputFluids("gtceu:soldering_alloy 144").itemOutputs("2x gtnn:optical_processor").EUt(uv).duration(320);
 
     gt.circuit_assembler("qs_optical_assembly")
+        .addCondition(orbit)
         .itemInputs("4x gtnn:optical_processor", "2x gtnn:optical_imc_board", "8x gtnn:optical_smd_capacitor",
             "8x gtnn:optical_smd_inductor", "4x gtceu:normal_optical_pipe")
         .inputFluids("gtceu:soldering_alloy 576").itemOutputs("2x gtnn:optical_assembly").EUt(uv).duration(600);
@@ -99,6 +101,7 @@ ServerEvents.recipes(event => {
         .inputFluids("gtceu:soldering_alloy 288").itemOutputs("4x gtnn:spintronic_processor").EUt(uhv).duration(360);
 
     gt.circuit_assembler("qs_spintronic_assembly")
+        .addCondition(orbit)
         .itemInputs("4x gtnn:spintronic_processor", "2x kubejs:spin_memory_die", "8x gtnn:spintronic_smd_capacitor",
             "8x gtnn:spintronic_smd_inductor", "4x gtceu:stellar_flux_conductor_single_wire")
         .inputFluids("gtceu:soldering_alloy 576").itemOutputs("4x gtnn:spintronic_assembly").EUt(uhv).duration(600);
@@ -109,6 +112,7 @@ ServerEvents.recipes(event => {
         .itemOutputs("4x kubejs:cosmic_logic_die").EUt(uev).duration(480);
 
     gt.circuit_assembler("qs_cosmic_processor")
+        .addCondition(orbit)
         .itemInputs("gtnn:spintronic_printed_circuit_board", "kubejs:cosmic_logic_die",
             "4x gtnn:cosmic_smd_transistor", "4x gtnn:cosmic_smd_resistor",
             "4x gtnn:cosmic_smd_diode", "2x gtceu:stellar_flux_conductor_single_wire")

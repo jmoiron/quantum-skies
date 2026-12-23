@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
     });
 
     gt.large_chemical_reactor("qs_protoplasmic_gel")
-        .itemInputs("8x gtceu:stem_cells", "4x gtceu:saturn_ring_silicate_dust")
+        .itemInputs("8x gtceu:stem_cells", "4x gtceu:saturn_ring_silicate_dust", "4x minecraft:sculk")
         .inputFluids("gtceu:sterilized_growth_medium 2000", "gtceu:hydrocarbon_tholin 2000")
         .outputFluids(`${gel} 4000`).EUt(zpm).duration(500);
 
@@ -26,7 +26,7 @@ ServerEvents.recipes(event => {
         .outputFluids("gtceu:sulfuric_acid 750").EUt(zpm).duration(300);
 
     gt.assembler("qs_intravital_soc")
-        .itemInputs("4x gtceu:advanced_soc", "4x gtceu:stem_cells", "4x gtceu:silicon_carbide_plate")
+        .itemInputs("4x gtceu:advanced_soc", "4x minecraft:echo_shard", "4x gtceu:stem_cells", "4x gtceu:silicon_carbide_plate")
         .inputFluids(`${gel} 1000`).itemOutputs("4x gtnn:intravital_soc").EUt(zpm).duration(400);
 
     gt.circuit_assembler("qs_gooware_processor")

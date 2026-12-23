@@ -1,0 +1,15 @@
+{
+  "translation": "level.qscore.black_hole",
+  "galaxy": "gcyr:milky_way",
+  "solar_system": "qscore:black_hole",
+  "world": "qscore:black_hole_body",
+  "orbit_world": "qscore:black_hole",
+  "rocket_tier": 99,
+  "gravity": 0.0,
+  "has_atmosphere": false,
+  "days_in_year": 1,
+  "temperature": 30,
+  "solar_power": 0,
+  "has_oxygen": false,
+  "button_color": 3884139
+}

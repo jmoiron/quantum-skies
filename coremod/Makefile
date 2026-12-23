@@ -1,9 +1,7 @@
+.PHONY: all clean
 
 all:
-	gradlew build
-
-data:
-	gradlew runData
+	./gradlew build
 
 clean:
-	gradlew clean
+	./gradlew clean

@@ -114,7 +114,7 @@ hash = "6041f61860f2f186cc52f35e450e7b18592b4e83caa935fd467482186bcbbf1a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3uvr_ultimate_voltage.snbt"
-hash = "b6282f4a79443544afb7b44c05c0573275ec0f5858b783da7f4544648abbf2d4"
+hash = "4aadc70576194fe25804bc2eaccdc004bd7b4b9caa577ed0d24c6b9077695ff5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5evr_extreme_voltage.snbt"
@@ -134,7 +134,7 @@ hash = "3629cba4a9d8312ff5acd26d19c77fafe557b7c9bf21c0226a20eae100242d11"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/9cassinir_and_8huygensr.snbt"
-hash = "6a94bc48fc53683dc08c15e560f48e12bec34c28b4f2f485389962c6b8538305"
+hash = "2a9a5212cc9fc5abb16786e1b97f204ebbfb863a5d8ea7d4cb40636cbec1eecc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/age_of_steam.snbt"
@@ -150,11 +150,11 @@ hash = "6c21545dfd52209ad53ecfc3015bff74a0aedd10b9735c8e1afd7f899012ffd3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/circuits.snbt"
-hash = "e271b64719c0fa056f7bb5f15ca80953c4420392ec58097fdb39256aef9fe1e7"
+hash = "00bfcb1a78c63b1329f4c222bcee0ae296d7ecfe13a0b310af61cb5306ffa331"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/czpmr_zero_point_module.snbt"
-hash = "1e37fd5173ce88625ab56f28734404499a0537bb82e5218655d01ea5ac05a049"
+hash = "070f98d4556318aa165d6ef7e327ce596bd4405e232cd0832aa917e4f20b5f49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital.snbt"
@@ -170,7 +170,7 @@ hash = "285297ae10e71d354174ecf3176c710563049fa362ba7772dc3d281a81fd49e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ice_giant_survey.snbt"
-hash = "545155c16c2428dad1df4eed9a3720c9b3c406ccd6693283b88d309a8ac68039"
+hash = "878cb0410c9c00d243d7d2e9842d41405d55e1d57a2679b3f6cab9107ac14bfb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/introduction.snbt"
@@ -190,7 +190,7 @@ hash = "5beac5d9daee219fb987f50074080d1f172d99f482ee4dbcd38cce60d933c03b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pioneer_and_voyager.snbt"
-hash = "83daa2d960da9359adfc5d2d20ad2a7350865cb862690d932d8f2f5969a6bbc9"
+hash = "d90bec7c18f19e6799fce1feaf3af88198efea820d91ccac947094f6c6e5c452"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sieving.snbt"
@@ -214,11 +214,15 @@ hash = "70f674e20cdf4578d5833c8e39cc28a50b39320e1e36be2a747d105222837491"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/uev_ultra_excessive_voltage.snbt"
-hash = "4e7bf55a2bd9b82e60f8a565fe02f88b11fa2ee0d81f90bb96c2b4049af94a88"
+hash = "dc3c7a2f07901bec739646b624332dac24483a554fc779d6039b48aba89cde80"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/uhv_ultra_high_voltage.snbt"
-hash = "63fc2f748b2df7ff4d71beaa2b508a2b9f5f931329f1f3f8e26380f403dec762"
+hash = "682c1533767787a886fc48cafd5caf2d5a621bda2072eae9a37d47fecaf71ba0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/uxv_ultra_extreme_voltage.snbt"
+hash = "8abafef7977b571bb27a9db297446f075fad839554c796c1cb7c78ab7b0390c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wooden.snbt"
@@ -721,8 +725,16 @@ file = "kubejs/assets/kubejs/textures/block/endgame/compressor/overlay_front_pau
 hash = "4d31565564f47705318e4b075c91f6c77fcc516e04597622c2fe607539ba7d01"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/dyson_terminal.png"
+hash = "f8370bec294fb1efcf1b79f735e6f3920824544e622826415c753e559bd8cf82"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/endgame/gravitational_casing.png"
 hash = "e1e81a76433a7cb02937d98388aa370598219c1f3e265c566ec931dc1314716f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/horizon_casing.png"
+hash = "1248d152501181ac81e3af8e67d9b62c71462fecd0779b3268b7ddd4cf3cbfe2"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/endgame/nucleosynthesis/overlay_front.png"
@@ -771,6 +783,14 @@ hash = "e4d263c528e86008427326f18890f9d02256d51367e88e5674cdcd510cfeb90f"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/endgame/sampling_array.png"
 hash = "c68a8154566492ebcbded01c5e4e1cec0731ae93000bd7e11943dfe8d148701d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/warp_core.png"
+hash = "55b18eb7c09ea75053c0e4808135d4fc1f98572f696398bf497dfdaecb9da1d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/endgame/warp_hull.png"
+hash = "9f594af9f48fa04b46440dda1dc2162a10e9c82bf68ae97902b7a84d10980489"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/europa_ice_block.png"
@@ -905,6 +925,10 @@ file = "kubejs/assets/kubejs/textures/item/aluminium_mesh.png"
 hash = "3aa231929fd56b2d6f6b98f2f931da53c408f967cba82af5f0d979da11f9f615"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/black_hole_wayfinder.png"
+hash = "86e0b8d97b46dfe2065751ede12d49c8270e2395d0081c31e051dea3abb5c26b"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/endgame/cosmic_logic_die.png"
 hash = "598029d2a3ec03fd46fbcd1a2070fb3ec3903af107803f2ea3adaf7dabde4485"
 
@@ -913,8 +937,40 @@ file = "kubejs/assets/kubejs/textures/item/endgame/cryogenic_sampler.png"
 hash = "ce50bb84a333c3a8ed123312c5bcabc71093e2d193fbac3cb21d2a703b0de33c"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/dilithium_charge.png"
+hash = "3549cdfcea882fdeb004234af640345390e72475f3c8346f07eff0f0e9451633"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/dilithium_crystal.png"
+hash = "85447c5b5b4f30fdb038571be32b5b9eeb58d8662890f80b2bd4ace89c140d5f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/dyson_alignment_satellite.png"
+hash = "b29a706588d5accee9bfb8cec24d98da61b3ce06037be138ed6afdd90b3ecf61"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/dyson_collector_satellite.png"
+hash = "487b264145570081fe12983fb9de68213ab27cf5770d4e899f64b9d4123d43db"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/dyson_relay_satellite.png"
+hash = "b216556bd703f38a312de9823690cc5af52a0fe069d987f2364cbae977078db1"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/endgame/homeward_ephemeris.png"
 hash = "a98f0e5cef06353fd5ce2d53b541088d1315a8c01a0e8e24800ac4b8c93d99fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/homeward_wayfinder.png"
+hash = "2de44868b0d5bf9d47664b4d4095f98a796d4ddcf4d821637f07d0e159172352"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/horizon_matrix.png"
+hash = "2aa39ed7dc8158c341b62130bbf8f243e42bd96beb63c3957f59ebfea0dfdb6a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/horizon_seed.png"
+hash = "8d65c7a6abd39c146fd9722127c94eaaa7bd7b602ad4856f785bf830c74c08e0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/endgame/neutron_seed.png"
@@ -937,8 +993,20 @@ file = "kubejs/assets/kubejs/textures/item/endgame/phase_lock_cell.png"
 hash = "84146207c9215178694b38567c2a261d8bc3f0ce6a8cab078e7d8bb7eac5c666"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/proxima_wayfinder.png"
+hash = "f1a60f9ecd234d6b1005346c3563faadd2b713b0aac76c772bedbc59075dadb5"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/endgame/proximian_isotope_target.png"
 hash = "651497ea9feb724a96b001bfb6a183c8c821f7a998d51d085ec2b75dcf81c5e5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/saturn_ring_composite.png"
+hash = "7cebad13ccace8a1d689a97ef066d8b98e7d50d2ff2d1689c7d7fb424bfdf913"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/singularity_lens.png"
+hash = "b000ffeadf18a9b98cc4151dbdc6408c962e84fff49a7cfbbcb1d021e50a29cc"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/endgame/spin_memory_die.png"
@@ -947,6 +1015,14 @@ hash = "af8d3d7be5a27350644c4e4fca7d0d31533ca80cca727bd5df0ce38dcca85088"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/endgame/stellar_sampling_head.png"
 hash = "baee9f83ae64cc844e26e7625947796ddb95b29d3cdd2d9f85c07fe027bd33a1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/superionic_pressure_liner.png"
+hash = "cb6e79ba632199f320bbe6d7f2b4a2a47df8cf33c6822eb473b914396a8c90dd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/endgame/triton_sculk_ice.png"
+hash = "ce2a24a5cc5f7e338b700cc311ef7ae9c5dc9665e3ff9ab815ddac5c84577e4e"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/hot_plate_overlay.png"
@@ -997,8 +1073,48 @@ file = "kubejs/assets/kubejs/textures/sky/titan.png"
 hash = "bcd0ec7172561ae13e21a89749427f0848154ac847a46ac452e0021eb67562d5"
 
 [[files]]
+file = "kubejs/assets/qscore/blockstates/dyson_terminal.json"
+hash = "bba2843891c49f5e683c5007e70c2991e166301a5747498499bb63a6f0daf513"
+
+[[files]]
+file = "kubejs/assets/qscore/gcyr/planet_assets/sky_renderers/black_hole.json"
+hash = "f3174e2d0aff896380085ff25cb7fed06bcfbb498c5be3fd6279bf559cc88b36"
+
+[[files]]
+file = "kubejs/assets/qscore/gcyr/planet_assets/sky_renderers/home_debris.json"
+hash = "73e0cc43d79465267dc6f7bdea279b65e910c74b66f71ee7d457173b82c65e70"
+
+[[files]]
+file = "kubejs/assets/qscore/gcyr/planet_assets/solar_systems/black_hole.json"
+hash = "e22c2998d8594cd2b9ded15730d68cf6f30854b25757de1a24913579976acc37"
+
+[[files]]
+file = "kubejs/assets/qscore/gcyr/planet_assets/solar_systems/home_debris.json"
+hash = "b968f38760229a0a0621ed1116974e2647be4088f7416a3f184b19a7b99ea7a1"
+
+[[files]]
+file = "kubejs/assets/qscore/lang/en_us.json"
+hash = "6b7801c890862bea7a52be4dc1761ba826aa98a7b5330d586fcc46818df034ea"
+
+[[files]]
+file = "kubejs/assets/qscore/models/block/dyson_terminal.json"
+hash = "77b03bc77c32b0974026cf9684464fd102cfdf8dee9cc0d8b8a1daaecce021c6"
+
+[[files]]
+file = "kubejs/assets/qscore/models/item/dyson_terminal.json"
+hash = "6611f89d097db403f0448c8cf1b6d9c36b8ad463243125119e0dd554b07b2ba7"
+
+[[files]]
+file = "kubejs/assets/qscore/textures/sky/black_hole.png"
+hash = "e7f50386fa417aa15e6d8717be1367f49c5ba7f34a74a82a65dd201a52e4f6ea"
+
+[[files]]
+file = "kubejs/assets/qscore/textures/sky/home_debris.png"
+hash = "586cacd19b68990f205ac049069d1ecca8fcc6d1e98522b77e87d79ef26ae7c3"
+
+[[files]]
 file = "kubejs/client_scripts/endgame_lang.js"
-hash = "9c2ce6c6c89ee83507cd634d1d0b9f78c6b32a630b41482296a02302dc4b7b6f"
+hash = "04d87bfc1e108bf286d85c3e2a318c0ca1b239bda6ca972dc750241203e4d90a"
 
 [[files]]
 file = "kubejs/client_scripts/example.js"
@@ -1118,7 +1234,7 @@ hash = "8660b0cd10a4f10feba37775126c56d69a30e708a309fac2e5ac97bdd3e466dd"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/proxima_centauri_b.json"
-hash = "b076cd873fc8171cf145eab317056223d2d806fdfaf87af6162e19040559d705"
+hash = "7a9b23d02cafed0a1e033e42310c931536a2860b0c3954edc26b043027bda938"
 
 [[files]]
 file = "kubejs/data/gcyr/gcyr/planets/saturn.json"
@@ -1313,6 +1429,22 @@ file = "kubejs/data/pack.mcmeta"
 hash = "4a8d56bad4ed37a61396611a97c6c932dc295d3b7618e3babbf3753a100f1d78"
 
 [[files]]
+file = "kubejs/data/qscore/dimension/black_hole.json"
+hash = "a616d38296854ee437b299bad517415b425cab549d6ef72e46b44803ca5a1ce9"
+
+[[files]]
+file = "kubejs/data/qscore/dimension/home_debris.json"
+hash = "a616d38296854ee437b299bad517415b425cab549d6ef72e46b44803ca5a1ce9"
+
+[[files]]
+file = "kubejs/data/qscore/gcyr/planets/black_hole.json"
+hash = "b6a94095041db728bddb1701b112d8e6883897d84a054aa9346fe6df4d57b057"
+
+[[files]]
+file = "kubejs/data/qscore/gcyr/planets/home_debris.json"
+hash = "fe19fc9e7197e11e25ce8eb3339cd7aba9e577192d9eaafdb513d27731b492da"
+
+[[files]]
 file = "kubejs/jsconfig.json"
 hash = "121ec9d7902090c050b096aa83792aeb7580946392785f5bae5f8e4bc6dbcce4"
 
@@ -1410,11 +1542,19 @@ hash = "4c94cc9742bc8fd2bb9b0d9db460c89a65066e9e9b906f6d599bf915dac29967"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/circuits.js"
-hash = "5193d611b663c76dce07e23a887054bd076779068ce2dc2f19334825c5a366a9"
+hash = "81e0eb71d55b7af9b71582e2f30f9b96e5ed47ef87f1b75e31c2388cd3ca88bc"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/gooware.js"
-hash = "fd6cdf3d0a140426bb77574a00d45ede6c3d4494236f8f63a51e60c3dfa17f3f"
+hash = "3e6d596c644a48ba9aa81c945d8192fb083c34657a4225f1c73e362d52711687"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/horizon.js"
+hash = "21e3c3991f13aa6b12eb1a071f03a7ef842a6d9ab848d1f14c6164c5e3082cf2"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/ice_giant_industry.js"
+hash = "e71f14cc4ed568458dda62191214b6a91339d6a309645c8fcc4a48b13195f9bd"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/infrastructure.js"
@@ -1430,7 +1570,11 @@ hash = "44fd34e9127fde19f6af1364ba634742dd7dd29d18ae76c931ece3610b0c2cf0"
 
 [[files]]
 file = "kubejs/server_scripts/endgame/outer_system.js"
-hash = "e60681b811a84105874180adb3e31b95058bf8df96108aa865887187a093a6cb"
+hash = "d2eaf52636792d08078712675330ea854fa0a494683148e38321cc4a66890c17"
+
+[[files]]
+file = "kubejs/server_scripts/endgame/warp_and_dyson.js"
+hash = "5d5bab9fbacaf83f510c144fdcc6dd1ab201dfc2678953e9027ee603a126abf3"
 
 [[files]]
 file = "kubejs/server_scripts/enviromats.js"
@@ -1458,7 +1602,7 @@ hash = "e408f5a947b0c3fbd80a6edb42f12b801946fdf9531409c9f91e7e4c226dabc7"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/jovian_chem.js"
-hash = "38306b75263ba4b735b81fd5b74024e61bb04849f41d54550769db6c6dd2fb65"
+hash = "d1e5c7fa0ff1365092345cba0342d506fc4bb189d251336d174afed4d1561b19"
 
 [[files]]
 file = "kubejs/server_scripts/gcyr/lunar_chem.js"
@@ -1637,12 +1781,20 @@ file = "kubejs/startup_scripts/brine-chain.js"
 hash = "4e297a3cd15c5ed594aeba88360d97444f96a9df89f49c8378ab80aa7cae0f2d"
 
 [[files]]
+file = "kubejs/startup_scripts/endgame/expedition_materials.js"
+hash = "1064ab3e9a10f80bf9843e92779ecf950d4b5c84f21e1391d7481b3534900481"
+
+[[files]]
 file = "kubejs/startup_scripts/endgame/machines.js"
-hash = "ba25542d2f2a65ec85410b2bccbd274a14f31295b8931b19dd750983f4919745"
+hash = "86a70116d6dcf3cf17cae55971a49217b31d774b31f37b4f916d278218bd1e33"
 
 [[files]]
 file = "kubejs/startup_scripts/endgame/materials.js"
-hash = "6039950975f93df519f25126685b8a0270ed1776cb71c8ce1f529b9d50e36f92"
+hash = "f0ead035a6898029cf3509177fce03f598c8b5477b6ebb5f0d76053cb5ef30e4"
+
+[[files]]
+file = "kubejs/startup_scripts/endgame/terminal_machines.js"
+hash = "2afac18031bb1f01c146928c5c2f01520dbd20172ac93713be3b4e4138aeb88e"
 
 [[files]]
 file = "kubejs/startup_scripts/fluxnet.js"

@@ -345,6 +345,38 @@
 			x: 4.5d
 			y: -1.5d
 		}
+		{
+			dependencies: ["665101FF22A5A8D5", "7218EC6E06DE085F"]
+			description: ["Leach the ring solids with Ionian oleum. Recover a ceramic fraction for pressure laminates and silica for glass."]
+			id: "6200EB0200000003"
+			title: "Ring Silicate Ceramic"
+			tasks: [
+				{
+					id: "6200EB0200000022"
+					item: "gtceu:saturnian_ceramic_dust"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6200EB0200000003", "3466D60F841927B8", "7686896A5EB9F693", "272F13DDF3B1FF86"]
+			description: ["Laminate Saturn ceramic with Titan selenium, tholin and Kapton-E. Use the composite for ZPM casings, UV survey heads and the Mk III pressure hardware."]
+			id: "6200EB0200000004"
+			title: "Saturn Ring Composite"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000023"
+					item: "kubejs:saturn_ring_composite"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.0d
+		}
 	]
 	subtitle: ["Rings around the world"]
 	title: "&9Cassini&r and &2Huygens&r"

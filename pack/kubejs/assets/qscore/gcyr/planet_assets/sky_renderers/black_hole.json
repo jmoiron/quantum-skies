@@ -1,0 +1,29 @@
+{
+  "world": "qscore:black_hole",
+  "stars": {
+    "fancy_count": 7000,
+    "fast_count": 3500,
+    "colored_stars": true,
+    "daylight_visible": true
+  },
+  "dimension_effects": {
+    "type": "none"
+  },
+  "cloud_effects": "none",
+  "weather_effects": "none",
+  "horizon_angle": 0,
+  "full_sky": true,
+  "sky_objects": [
+    {
+      "texture": "qscore:textures/sky/black_hole.png",
+      "blending": true,
+      "render_type": "static",
+      "scale": 32.0,
+      "rotation": [
+        20,
+        -35,
+        12
+      ]
+    }
+  ]
+}

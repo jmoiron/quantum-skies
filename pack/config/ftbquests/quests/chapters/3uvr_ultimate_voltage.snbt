@@ -68,13 +68,8 @@
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"3EB41A9A7098448F"
-				"59C4026AA0F4C06C"
-				"155BDB5D3874474A"
-				"09C2A0D7F7BCE9E4"
-				"73C8A46FCF27377F"
-			]
+			description: ["Use both ice-giant pressure streams and Saturn laminates for the liners. Research the Mk II controller and assemble Mk III with UV circuits."]
+			dependencies: ["6200EB0200000006", "73C8A46FCF27377F", "59C4026AA0F4C06C"]
 			id: "345EB2C11A6B5C8E"
 			tasks: [{
 				id: "196C2CD8C67221C9"
@@ -310,7 +305,7 @@
 				""
 				"The &bHerschel and Le Verrier&r survey takes Stellar rockets beyond Saturn. What you bring back from the ice giants will open &4UHV&r and eventually point the way to Proxima."
 				""
-				"The outer-system survey can begin as soon as you have UV fusion and a Titan sampling site."
+				"The outer-system survey can begin with UV power and a Titan sampling site, before Fusion Mk III."
 			]
 			icon: "ftbquests:barrier"
 			id: "7BCCEC70A21F946E"
@@ -325,6 +320,63 @@
 			title: "Beyond Ultimate"
 			x: 13.5d
 			y: -3.0d
+		}
+		{
+			dependencies: ["6200EB000000001C", "6200EB000000001E", "6200EB0200000004"]
+			description: ["Press Saturn composite with both ice-giant pressure fluids. The pre-Mk-III Phase Compressor makes the liners for the new reactor."]
+			id: "6200EB0200000006"
+			title: "Superionic Pressure Liners"
+			tasks: [
+				{
+					id: "6200EB0200000028"
+					item: "kubejs:superionic_pressure_liner"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["345EB2C11A6B5C8E"]
+			description: ["Charge a Fusion Mk III with at least nine UV energy hatches for the 720 MEU lithium reaction. Quench the melt in a Vacuum Freezer with liquid helium."]
+			id: "6200EB0200000008"
+			title: "Lithium Fusion"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000029"
+					item: "kubejs:dilithium_crystal"
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6200EB0200000008", "6200EB000000000E", "6200EB0000000014"]
+			description: ["Keep a dilithium crystal in the Phase Compressor. Use oleum and the separate Jovian-era infrastructure to press Oberonian, Titanian and Triton feed into duranium, tritanium and neutronium."]
+			id: "6200EB0200000007"
+			title: "Ice-Giant Metal Recovery"
+			tasks: [
+				{
+					id: "6200EB020000002A"
+					item: "gtceu:duranium_dust"
+					type: "item"
+				}
+				{
+					id: "6200EB020000002B"
+					item: "gtceu:tritanium_dust"
+					type: "item"
+				}
+				{
+					id: "6200EB020000002C"
+					item: "gtceu:neutronium_dust"
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -8.0d
 		}
 	]
 	subtitle: ["The &3Ultimate Voltage&r"]

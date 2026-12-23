@@ -282,7 +282,7 @@ ServerEvents.recipes(event => {
     .inputFluids("gtceu:ionized_sulfur_dioxide 1000")
     .inputFluids("gtceu:sulfuric_acid 1000")
     .outputFluids("gtceu:oleum 2000")
-    .EUt(GTValues.VA[GTValues.LuV])
+    .EUt(GTValues.VA[GTValues.ZPM])
     .duration(20 * 10);
 
   // Europa air collection and separation

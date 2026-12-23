@@ -43,7 +43,7 @@ GTCEuStartupEvents.registry("gtceu:material", event => {
         .flags(flags.GENERATE_PLATE, flags.GENERATE_FOIL, flags.DISABLE_DECOMPOSITION);
     event.create("stellar_flux_conductor").ingot().color(0xDF8FFC).iconSet(conductor)
         .flags(flags.DISABLE_DECOMPOSITION)
-        .cableProperties(GTValues.V[GTValues.UEV], 4, 0, true);
+        .cableProperties(GTValues.V[GTValues.UIV], 4, 0, true);
 });
 
 StartupEvents.registry("item", event => {

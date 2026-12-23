@@ -1,0 +1,8 @@
+{
+  "galaxy": "gcyr:milky_way",
+  "solar_system": "qscore:home_debris",
+  "sun": "qscore:textures/sky/home_debris.png",
+  "sun_scale": 65,
+  "button_color": 4077896,
+  "ring_color": 8167712
+}

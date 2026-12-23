@@ -64,11 +64,8 @@
 	]
 	quests: [
 		{
-			dependencies: [
-				"6200EB0000000005"
-				"4C73AD46B5A75CAE"
-			]
-			description: ["Research the Sampling Array. Build the two pressure columns from titanium casing, fusion glass and coils, with an open bay under the crosshead. Use separate fluid outputs and upgrade the input hatch as higher voltages become available."]
+			dependencies: ["6200EB0000000005", "4C73AD46B5A75CAE", "6200EB0200000004"]
+			description: ["Build the twin pressure columns with Saturn composite instead of neutronium. They make the liners for Fusion Mk III, then take UHV power later for metallic hydrogen."]
 			id: "6200EB000000001A"
 			shape: "hexagon"
 			size: 1.5d
@@ -177,7 +174,7 @@
 				"6200EB0100000014"
 				"6200EB0100000015"
 			]
-			description: ["Assemble the Photonic SoC on an etched board. Use the IMC board and optical SMDs to turn UV processors into UHV assemblies."]
+			description: ["Fabricate substrates and SMDs on the surface. Finish the Optical Assembly with a UV Circuit Assembler in any registered orbit."]
 			id: "6200EB0000000026"
 			tasks: [
 				{
@@ -276,7 +273,7 @@
 				"6200EB0000000031"
 				"6200EB0100000017"
 			]
-			description: ["Upgrade Stellar hardware in a UHV-powered Vehicle Assembly Building. Load the Galactic rocket with UDMH. Prepare the stellar head in parallel."]
+			description: ["Galactic rockets reach Proxima b from its own orbit. Take the Warp Core to get the station there. A Stellar rocket also meets the local flight requirement."]
 			id: "6200EB0000000037"
 			shape: "gear"
 			size: 1.5d
@@ -297,10 +294,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"6200EB0000000037"
-				"6200EB0100000018"
-			]
+			dependencies: ["6200EB020000000A", "6200EB0100000018", "6200EB0000000037"]
 			description: ["Run a UHV Planetary Sampling Array on the surface using the stellar head and oleum. Ship the regolith to your isotope works."]
 			id: "6200EB000000003B"
 			tasks: [
@@ -320,10 +314,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"6200EB0000000037"
-				"6200EB0100000018"
-			]
+			dependencies: ["6200EB020000000A", "6200EB0100000018"]
 			description: ["Collect stellar wind with a second UHV array in Proxima b orbit. Feed it metallic hydrogen. Establish a way to export the condensate and resupply both sites."]
 			id: "6200EB000000003F"
 			tasks: [
@@ -647,6 +638,140 @@
 			]
 			title: "Spintronic Components"
 			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6200EB0000000026", "6200EB0200000006"]
+			description: ["Build the Stellar Observatory in the Overworld. Supply 32 CWU/t through a computation hatch, UV power and superionic water. The resulting wayfinder routes the Warp Core between Sol and Proxima."]
+			id: "6200EB0200000009"
+			title: "Find Proxima"
+			tasks: [
+				{
+					id: "6200EB020000002D"
+					item: "gtceu:stellar_observatory"
+					type: "item"
+				}
+				{
+					id: "6200EB020000002E"
+					item: "kubejs:proxima_wayfinder"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6200EB0200000008", "6200EB0000000022"]
+			description: ["Build a 7 by 9 Warp Hull deck one block beneath the core with three Warp Hull blocks above each corner. Put a station core within the hull and a charged-cartridge barrel directly south of the Warp Core. The transferred envelope is seven wide, nine long and four blocks high, counting the deck. Carry other machinery as items in barrels."]
+			id: "6200EB020000000B"
+			title: "Build a Warp Ship"
+			tasks: [
+				{
+					id: "6200EB020000002F"
+					item: "kubejs:warp_core"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000030"
+					item: "kubejs:warp_hull"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000031"
+					item: "gcyrextras:spacestation_core"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000032"
+					item: "kubejs:dilithium_charge"
+					type: "item"
+				}
+				{
+					id: "6200EB0200AD0001"
+					item: "gcyr:space_station_packager"
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6200EB0200000009", "6200EB020000000B"]
+			description: ["Use the GCYR Space Station Packager and launch the station package in a rocket to a registered Sol orbit berth. After arrival, build a landing platform eight blocks north of the core and use an ID Chip on the core to record that approach. Sneak-use the empty Warp Core to claim it. Stand on the deck with your passengers and use the Proxima Wayfinder on the core. One cartridge powers the trip."]
+			id: "6200EB020000000A"
+			title: "Warp to Proxima"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000033"
+					dimension: "gcyr:proxima_centauri_b_orbit"
+					type: "dimension"
+				}
+			]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6200EB0000000048", "6200EB0000000045"]
+			description: ["Launch collector, alignment and relay payloads through the Space Elevator in orbit. Feed all three into the barrel under the Dyson Terminal. North, east and south signal the respective demand."]
+			id: "6200EB020000000E"
+			title: "Launch the Dyson Payloads"
+			tasks: [
+				{
+					id: "6200EB0200000034"
+					item: "gcyr:space_elevator"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000035"
+					item: "kubejs:dyson_collector_satellite"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000036"
+					item: "kubejs:dyson_alignment_satellite"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000037"
+					item: "kubejs:dyson_relay_satellite"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6200EB020000000E", "6200EB020000000A"]
+			description: ["Place the terminal in Proxima orbit and sneak-use it empty-handed to claim the array. Supply all three payloads. Another sneak-use switches between local power generation and Harvester allocation. While the array operates, it dims Proxima."]
+			id: "6200EB020000000C"
+			title: "Commission the Proxima Dyson Array"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000038"
+					item: "qscore:dyson_terminal"
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6200EB020000000C"]
+			description: ["Keep the Dyson Power Receiver within 64 blocks of the terminal. Use circuit 1 and four amps of UHV output capacity. In generation mode it draws steady power while the terminals stay loaded and supplied."]
+			id: "6200EB020000000D"
+			title: "Proxima Solar Grid"
+			tasks: [
+				{
+					id: "6200EB0200000039"
+					item: "gtceu:dyson_receiver"
+					type: "item"
+				}
+			]
+			x: 20.5d
 			y: 3.0d
 		}
 	]

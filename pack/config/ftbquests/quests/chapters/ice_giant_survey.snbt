@@ -19,6 +19,12 @@
 			x: 0.0d
 			y: -2.0d
 		}
+		{
+			id: "6200EB0200000027"
+			linked_quest: "6200EB0200000004"
+			x: 2.0d
+			y: 0.0d
+		}
 	]
 	quests: [
 		{
@@ -44,11 +50,8 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"6200EB0000000002"
-				"345EB2C11A6B5C8E"
-			]
-			description: ["Build the array as a tripod with a raised boom and twin outboard intakes. Check the structure preview, fit UV power and item and fluid hatches, and fuel each site with liquid helium. Export the returned helium."]
+			dependencies: ["6200EB0000000002", "6200EB0200000004", "4C73AD46B5A75CAE"]
+			description: ["Build the tripod with a raised boom. Supply a UV hatch, a cryogenic sampler and liquid helium. Fit circuit 1 for ice and rock. The orbital gas miner collects the two gas giant cloud fractions."]
 			id: "6200EB0000000005"
 			tasks: [
 				{
@@ -67,8 +70,8 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6200EB0000000005"]
-			description: ["Fly a tier 4 Stellar rocket to Uranus orbit. Put the sampler on an orbital platform to collect the cloud fraction."]
+			dependencies: ["6200EB0200000001", "6200EB0000000005"]
+			description: ["Fly a Stellar rocket to Uranus orbit. Set the orbital gas miner to circuit 8 for Uranian clouds."]
 			id: "6200EB0000000008"
 			shape: "gear"
 			size: 1.5d
@@ -134,8 +137,8 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["6200EB0000000005"]
-			description: ["Run a second orbital sampling site at Neptune. Keep its output separate from the Uranian condensate."]
+			dependencies: ["6200EB0200000001", "6200EB0000000005"]
+			description: ["Set the orbital gas miner to circuit 9 in Neptune orbit. Reserve the condensate for the ammonia pressure line."]
 			id: "6200EB0000000011"
 			shape: "gear"
 			size: 1.5d
@@ -179,6 +182,33 @@
 			title: "Triton Nitride Ice"
 			x: 1.5d
 			y: 6.0d
+		}
+		{
+			dependencies: ["6200EB0000000014", "6200EB000000001E"]
+			description: ["On Triton use sampler circuit 10, then centrifuge the sculk ice with superionic ammonia. The first batch guarantees echo shards. Make more sculk for the Gooware gel."]
+			id: "6200EB0200000005"
+			title: "Sculk Under the Nitride Ice"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB0200000024"
+					item: "kubejs:triton_sculk_ice"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000025"
+					item: "minecraft:sculk"
+					type: "item"
+				}
+				{
+					id: "6200EB0200000026"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 7.5d
 		}
 	]
 	subtitle: ["The Ice-Giant Survey"]

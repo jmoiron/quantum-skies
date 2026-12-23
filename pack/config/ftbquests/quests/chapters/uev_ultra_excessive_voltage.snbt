@@ -220,7 +220,7 @@
 				"6200EB0000000068"
 				"6200EB010000003C"
 			]
-			description: ["Research the logic die and spend one set of instruments on the controller. Form the interferometer in Proxima orbit with the open baseline between the two raised stations. Place the three fluid input hatches and the UEV power hatch in its service casing."]
+			description: ["Form the interferometer in Proxima orbit. Fit its computation reception hatch when you are ready for the Hubble survey."]
 			id: "6200EB000000006A"
 			shape: "gear"
 			size: 1.5d
@@ -239,11 +239,7 @@
 				"6200EB010000003D"
 				"6200EB010000003E"
 			]
-			description: [
-				"Load a blank data module, cosmic processors, the three instrument modules and 16 buckets each of neutron-rich plasma, superionic water and superionic ammonia. Maintain UEV for five minutes."
-				""
-				"The displacement trace points to the same sky you remember and a gravitational well beyond Proxima. You now have a bearing for a future expedition."
-			]
+			description: ["Record the displacement trace at Proxima. The resulting ephemeris is the input to Hubble’s black-hole observation."]
 			id: "6200EB000000006D"
 			shape: "heart"
 			size: 1.5d
@@ -443,6 +439,38 @@
 			title: "Orbital Fluid Manifold"
 			x: 9.0d
 			y: 1.5d
+		}
+		{
+			dependencies: ["6200EB000000006D"]
+			description: ["Feed the orbital interferometer the ephemeris, 64 CWU/t, coolant, and UEV power. Keep its three instruments installed. The survey makes a card that routes between Proxima orbit and the Black Hole."]
+			id: "6200EB020000000F"
+			title: "Hubble Black-Hole Survey"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200EB020000003A"
+					item: "kubejs:black_hole_wayfinder"
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["6200EB000000005C"]
+			description: ["Finish the UIV-rated Cosmic Assembly in orbit at UEV. It supplies the circuit step for the final power ladder."]
+			id: "6200EB0200000010"
+			title: "Cosmic Assembly"
+			tasks: [
+				{
+					id: "6200EB020000003B"
+					item: "gtnn:cosmic_assembly"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
 		}
 	]
 	subtitle: ["A bearing for home"]

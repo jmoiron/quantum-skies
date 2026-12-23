@@ -657,12 +657,8 @@
 			y: 2.25d
 		}
 		{
-			dependencies: [
-				"22E98E11F8966F4B"
-				"7686896A5EB9F693"
-				"665101FF22A5A8D5"
-			]
-			description: ["Mix stem cells and Saturn ring silicate with Titan hydrocarbon tholin and sterile growth medium in a ZPM Large Chemical Reactor."]
+			dependencies: ["22E98E11F8966F4B", "7686896A5EB9F693", "665101FF22A5A8D5", "6200EB0200000005"]
+			description: ["Run the gel recipe with stem cells, ring silicate, Titan tholin, sterile growth medium and Triton sculk. Bring echo shards back for the Intravital SoC."]
 			id: "6200EB0100000001"
 			tasks: [{
 				consume_fluid: "FALSE"

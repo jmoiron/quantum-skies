@@ -30,7 +30,7 @@ endif
 
 default: build
 
-build: refresh preBuild
+build: refresh preBuild core
 	-rm -rf build/config/*
 	-rm -rf build/kubejs/*
 	-mkdir -p build/mods
@@ -51,7 +51,7 @@ build: refresh preBuild
 	# move the build into the top directory
 	mv build/quantum*.zip ./
 
-server: refresh preBuild
+server: refresh preBuild core
 	-rm -rf server-files
 	-rm -f quantum-skies-${VERSION}-server.zip
 	-mkdir -p server-files/mods/
@@ -72,14 +72,14 @@ server: refresh preBuild
 	mv quantum-skies-${VERSION} server-files
 
 
-cf: refresh preBuild
+cf: refresh preBuild core
 	-./setversion.py
 	-rm -rf cfbuild
 	-mkdir cfbuild
 	-cp -r pack/* cfbuild/
 	-cp LICENSE cfbuild/
 	# package any embedded mods we need to provide
-	# -cp cache/mods/*.jar cfbuild/mods/
+	cp cache/mods/quantum-skies-core-*.jar cfbuild/mods/
 	# remove probejs
 	-rm cfbuild/mods/probejs*
 	# export
@@ -117,6 +117,12 @@ clean:
 dos2unix:
 	-cd pack && ../eoffix.sh
 	-./sort.sh pack/config/skyblockbuilder/data/dimensions.txt
+
+.PHONY: core
+core:
+	cd coremod && ./gradlew --no-daemon build
+	mkdir -p cache/mods
+	cp coremod/build/libs/quantum-skies-core-0.1.0.jar cache/mods/
 
 refresh:
 	cd pack && packwiz refresh

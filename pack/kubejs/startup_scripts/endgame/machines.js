@@ -7,6 +7,8 @@ StartupEvents.registry("block", event => {
         .hardness(6).requiresTool(true).tagBlock("minecraft:mineable/pickaxe");
 });
 
+const QS_ObservationCWU = Java.loadClass("com.gregtechceu.gtceu.api.capability.recipe.CWURecipeCapability").CAP;
+
 GTCEuStartupEvents.registry("gtceu:recipe_type", event => {
     event.create("planetary_sampling").category("planetary_sampling").setEUIO("in")
         .setMaxIOSize(3, 2, 2, 2).setSound(GTSoundEntries.MINER);
@@ -15,7 +17,7 @@ GTCEuStartupEvents.registry("gtceu:recipe_type", event => {
     event.create("stellar_nucleosynthesis").category("stellar_nucleosynthesis").setEUIO("in")
         .setMaxIOSize(5, 2, 3, 2).setSound(GTSoundEntries.ASSEMBLER);
     event.create("gravitational_observation").category("gravitational_observation").setEUIO("in")
-        .setMaxIOSize(5, 1, 3, 1).setSound(GTSoundEntries.ASSEMBLER);
+        .setMaxIOSize(5, 1, 3, 1).setMaxSize("in", QS_ObservationCWU, 1).setSound(GTSoundEntries.ASSEMBLER);
 });
 
 GTCEuStartupEvents.registry("gtceu:machine", event => {
@@ -100,10 +102,12 @@ GTCEuStartupEvents.registry("gtceu:machine", event => {
             .aisle("CC   C   CC", "CC   G   CC", "RG   .   GR", "GG   .   GG", " R   G   R ", " G       G ")
             .aisle("CCCCCCCCCCC", "CRRRRGRRRRC", "RG...G...GR", "GG...G...GG", "GG   G   GG", " G   G   G ")
             .aisle("CC   C   CC", "CC   G   CC", "RG   .   GR", "GG   .   GG", " R   G   R ", " G       G ")
-            .aisle("    CCC    ", "     C     ", "     R     ", "     G     ", "     G     ", "           ")
+            .aisle("    CCC    ", "     H     ", "     R     ", "     G     ", "     G     ", "           ")
             .where("S", Predicates.controller(Predicates.blocks(definition.get())))
             .where("C", shell(gravity))
             .where("G", Predicates.blocks("gtceu:fusion_glass"))
             .where("R", Predicates.blocks(quantium))
+            .where("H", Predicates.blocks(gravity)
+                .or(Predicates.abilities(PartAbility.COMPUTATION_DATA_RECEPTION).setMaxGlobalLimited(1).setPreviewCount(1)))
             .where(".", Predicates.air()).where(" ", Predicates.any()).build());
 });

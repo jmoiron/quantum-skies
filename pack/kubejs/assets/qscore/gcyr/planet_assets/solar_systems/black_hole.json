@@ -1,0 +1,8 @@
+{
+  "galaxy": "gcyr:milky_way",
+  "solar_system": "qscore:black_hole",
+  "sun": "qscore:textures/sky/black_hole.png",
+  "sun_scale": 65,
+  "button_color": 4077896,
+  "ring_color": 8167712
+}
